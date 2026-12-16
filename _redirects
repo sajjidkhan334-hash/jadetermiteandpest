@@ -25,8 +25,8 @@
 /mosquito-treatment/ /mosquito-control/ 301
 /flea-treatment/ /flea-control/ 301
 /silverfish-control/ /other-pests/ 301
-/pricing/ / 301
-/prices/ / 301
+/pricing/ /#pricing 301
+/prices/ /#pricing 301
 /faq/ /#services 301
 /reviews/ /#reviews 301
 /testimonials/ /#reviews 301

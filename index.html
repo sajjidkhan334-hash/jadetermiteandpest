@@ -479,24 +479,6 @@ svc.addEventListener('change',upd);size.addEventListener('change',upd);upd();
 <p>Postwar ranch homes, mature trees, block walls, patio covers, pools and year-round irrigation create perfect pest habitat, and mild winters mean activity rarely stops. Argentine ants surge in summer heat, termites swarm after warm rains, and rodents move into attics when nights cool.</p>
 <p>We know which Downey neighborhoods see roof rats along fence lines, where drywood termites hit eaves hardest, and how Aedes mosquitoes breed in the smallest standing water. That is the advantage of a company based at 11259 Regentview Ave.</p>
 <a class="btn" href="tel:+15625550147" data-phone-click>Call (562) 555-0147</a></div>
-<form class="quote" id="quote-form">
-<h2>Request a Free Inspection</h2>
-<label for="q-name">Your name</label><input id="q-name" name="name" autocomplete="name" required>
-<label for="q-phone">Phone number</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required>
-<label for="q-service">Service needed</label><select id="q-service" name="service"><option>General Pest Control</option><option>Termite Control</option><option>Bed Bug Control</option><option>Rodent Control</option><option>Ant Control</option><option>Cockroach Control</option><option>Spider Control</option><option>Wasp &amp; Hornet Control</option><option>Mosquito Control</option><option>Flea Control</option><option>Other Pests</option><option>Not sure / other pest</option></select>
-<label for="q-msg">What are you seeing?</label><textarea id="q-msg" name="message" rows="3" placeholder="Pest, where you see it, and how long it has been going on"></textarea>
-<button class="btn" type="submit">Text Us This Request</button>
-<p class="fine">Submitting opens your messaging app with the request addressed to (562) 555-0147. Prefer to talk? <a class="" href="tel:+15625550147" data-phone-click>Call us instead</a>.</p>
-</form>
-<script>
-document.getElementById('quote-form').addEventListener('submit',function(e){
-e.preventDefault();
-var n=document.getElementById('q-name').value,p=document.getElementById('q-phone').value,
-s=document.getElementById('q-service').value,m=document.getElementById('q-msg').value;
-var body='Free inspection request: '+s+'. Name: '+n+'. Callback: '+p+'. '+m;
-window.location.href='sms:+15625550147?&body='+encodeURIComponent(body);
-});
-</script>
 </div></div></section>
 
 </main>

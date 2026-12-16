@@ -29,22 +29,26 @@ svg{width:1.1em;height:1.1em;vertical-align:-.18em;flex:none}
 .btn.amber{background:var(--amber);border-color:var(--amber);color:#3a2b00}.btn.amber:hover{background:#d9a42c}
 .btn.ghost{background:transparent;color:var(--jade)}.btn.ghost:hover{background:var(--mint)}
 .btn svg{width:18px;height:18px}
-/* topbar + header */
-.topbar{background:var(--deep);color:#dff2e6;font-size:.9rem}
-.topbar .wrap{display:flex;justify-content:space-between;gap:1em;padding:.45em 0;flex-wrap:wrap}
-.topbar a{color:#fff;font-weight:700;text-decoration:none}
-.topbar span{display:inline-flex;align-items:center;gap:.45em}
-.topbar svg{width:15px;height:15px;color:var(--amber);flex:none}
-header.site{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-header.site .wrap{display:flex;align-items:center;gap:1.2em;padding:.65em 0}
-.brand{display:flex;align-items:center;gap:.6em;text-decoration:none;color:var(--deep);font-family:Georgia,serif;font-weight:700;font-size:1.12rem;line-height:1.15}
-.brand small{display:block;font-family:system-ui,sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--jade2)}
-.logo-mark{width:44px;height:44px;flex:none}
-nav.main{margin-left:auto;display:flex;gap:1.25em;align-items:center}
-nav.main a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.97rem}
-nav.main a:hover{color:var(--jade)}
-nav.main .btn{padding:.55em 1.15em;color:#fff}
-.burger{display:none;margin-left:auto;background:none;border:2px solid var(--jade);border-radius:10px;padding:.35em .7em;font-weight:700;color:var(--jade);cursor:pointer}
+/* header (single clean bar, no topbar) */
+header.site{position:sticky;top:0;z-index:50;background:rgba(253,251,246,.94);border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(6,52,42,.07);backdrop-filter:blur(10px)}
+header.site .wrap{display:flex;align-items:center;gap:1.4em;padding:.8em 0}
+.brand{display:flex;align-items:center;gap:.7em;text-decoration:none;color:var(--deep);font-family:Georgia,serif;font-weight:700;font-size:1.22rem;line-height:1.12;flex:none}
+.brand small{display:block;font-family:system-ui,sans-serif;font-weight:700;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--jade2);margin-top:.18em}
+.logo-badge{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:linear-gradient(145deg,#eef8f1,#dcefe2);border:1px solid #cfe4d6;box-shadow:inset 0 1px 0 #fff,0 4px 12px rgba(6,52,42,.08);flex:none}
+.logo-mark{width:42px;height:42px;flex:none}
+.header-right{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:.42em}
+.header-meta{display:flex;align-items:center;gap:.5em;font-size:.82rem;color:var(--mut);font-weight:600;letter-spacing:.01em}
+.header-meta svg{width:14px;height:14px;color:var(--jade2)}
+.header-meta .dot{width:4px;height:4px;border-radius:50%;background:var(--amber);flex:none}
+.header-meta .trust{color:var(--jade);font-weight:700}
+nav.main{display:flex;gap:.25em;align-items:center}
+nav.mobile-nav{display:none}
+nav.main a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.97rem;padding:.45em .8em;border-radius:999px;transition:.15s}
+nav.main a:hover{color:var(--deep);background:var(--mint)}
+nav.main a.call-btn{display:inline-flex;align-items:center;gap:.5em;background:linear-gradient(180deg,#f2c14e,var(--amber));color:#3a2b00;font-weight:800;padding:.62em 1.25em;margin-left:.7em;box-shadow:0 6px 16px rgba(232,179,60,.35)}
+nav.main a.call-btn:hover{background:linear-gradient(180deg,#eab63c,#dda62a);color:#3a2b00}
+nav.main a.call-btn svg{width:17px;height:17px}
+.burger{display:none;margin-left:auto;background:var(--mint);border:1px solid #cfe4d6;border-radius:12px;padding:.5em .9em;font-weight:700;color:var(--deep);cursor:pointer;font-size:.95rem}
 /* hero */
 .hero{background:linear-gradient(135deg,var(--deep) 0%,var(--jade) 78%);color:#eafaf1;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6em;align-items:center;padding:58px 0 64px}
@@ -156,8 +160,12 @@ footer.site address{font-style:normal;line-height:1.7}
  .grid.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}
  .trustbar .wrap{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:1fr}
  footer.site .wrap{grid-template-columns:1fr 1fr}
- nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;align-items:flex-start;padding:1em 4%;border-bottom:1px solid var(--line);gap:.9em}
- nav.main.open{display:flex}.burger{display:block}
+ .header-right{display:none}
+ nav.mobile-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fdfbf6;flex-direction:column;align-items:stretch;padding:.8em 4% 1.1em;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(6,52,42,.12);gap:.2em}
+ nav.mobile-nav a{padding:.7em .9em;font-size:1.02rem}
+ nav.mobile-nav a.call-btn{justify-content:center;margin:.6em 0 0;padding:.85em}
+ nav.mobile-nav.open{display:flex}.burger{display:block}
+ header.site .wrap{padding:.65em 0}.logo-badge{width:48px;height:48px;border-radius:14px}.logo-mark{width:36px;height:36px}.brand{font-size:1.08rem}
  .sticky-call{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--jade);color:#fff;text-decoration:none;font-weight:800;justify-content:center;gap:.5em;padding:.95em;font-size:1.05rem}
  .sticky-call svg{width:20px;height:20px}body{padding-bottom:54px}
 }
@@ -238,13 +246,14 @@ footer.site address{font-style:normal;line-height:1.7}
 }</script>
 </head>
 <body>
-<div class="topbar"><div class="wrap">
-<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> 11259 Regentview Ave, Downey, CA &middot; Family owned &amp; licensed</span>
-<span>Mon-Sat 7:00 AM - 7:00 PM &middot; Call <a class="" href="tel:+15625550147" data-phone-click>(562) 555-0147</a></span></div></div>
 <header class="site"><div class="wrap">
-<a class="brand" href="/"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 40 8v14c0 11-7 19-16 23C15 41 8 33 8 22V8Z" fill="#0c6b4f"/><path d="M24 6.5 37 11v11c0 9-5.6 15.6-13 19C16.6 37.6 11 31 11 22V11Z" fill="#12a150" opacity=".55"/><path d="M14 25 24 16l10 9M17.5 23v10h13V23" fill="none" stroke="#fbf8f1" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 32c4-1 6-4 6-8-4 0-7 2-8 6-.4 1.6.6 2.6 2 2Z" fill="#e8b33c"/></svg><span>Jade Termite<small>&amp; Pest Control &middot; Downey, CA</small></span></a>
+<a class="brand" href="/"><span class="logo-badge"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 40 8v14c0 11-7 19-16 23C15 41 8 33 8 22V8Z" fill="#0c6b4f"/><path d="M24 6.5 37 11v11c0 9-5.6 15.6-13 19C16.6 37.6 11 31 11 22V11Z" fill="#12a150" opacity=".55"/><path d="M14 25 24 16l10 9M17.5 23v10h13V23" fill="none" stroke="#fbf8f1" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 32c4-1 6-4 6-8-4 0-7 2-8 6-.4 1.6.6 2.6 2 2Z" fill="#e8b33c"/></svg></span><span>Jade Termite<small>&amp; Pest Control &middot; Downey, CA</small></span></a>
 <button class="burger" aria-label="Open menu">Menu</button>
-<nav class="main"><a href="/#services">Services</a><a href="/termite-control/">Termite</a><a href="/#pricing">Pricing</a><a href="/service-areas/">Service Areas</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="btn" href="tel:+15625550147" data-phone-click>Call (562) 555-0147</a></nav>
+<div class="header-right">
+<div class="header-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>11259 Regentview Ave, Downey, CA</span><span class="dot"></span><span>Mon-Sat 7:00 AM - 7:00 PM</span><span class="dot"></span><span class="trust">Family owned &amp; licensed since 2011</span></div>
+<nav class="main"><a href="/#services">Services</a><a href="/termite-control/">Termite</a><a href="/#pricing">Pricing</a><a href="/service-areas/">Service Areas</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="call-btn" href="tel:+15625550147" data-phone-click><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="currentColor"/></svg> Call (562) 555-0147</a></nav>
+</div>
+<nav class="main mobile-nav"><a href="/#services">Services</a><a href="/termite-control/">Termite</a><a href="/#pricing">Pricing</a><a href="/service-areas/">Service Areas</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="call-btn" href="tel:+15625550147" data-phone-click><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="currentColor"/></svg> Call (562) 555-0147</a></nav>
 </div></header>
 <main>
 <section class="page-hero"><div class="wrap"><div>
@@ -281,7 +290,7 @@ document.addEventListener('click',function(e){
   if(typeof window.gtag==='function'){window.gtag('event','phone_click',{phone_number:payload.phone_number,page_path:payload.page_path});}
 });
 var burger=document.querySelector('.burger');
-if(burger){burger.addEventListener('click',function(){document.querySelector('nav.main').classList.toggle('open');});}
+if(burger){burger.addEventListener('click',function(){document.querySelector('nav.mobile-nav').classList.toggle('open');});}
 document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>

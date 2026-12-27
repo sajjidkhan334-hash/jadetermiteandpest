@@ -2,41 +2,60 @@
 
 > Family-owned, licensed and guaranteed pest control and termite control company based in Downey, California. Free inspections, transparent typical pricing, same-day appointments often available, bilingual English and Spanish service, eco-conscious options, open 24 hours, 7 days a week.
 
-## Business details
-- Name: Jade Termite & Pest Control
-- Address: 11259 Regentview Ave, Downey, CA
-- Phone: (562) 588-0871
-- Hours: Open 24 Hours, 7 Days a Week
-- Founded: 2011 (serving Downey since 2011)
-- Service area: All of Downey, CA (North Downey, Downtown Downey, South Downey, Orange Estates, Stonewood Center area and surrounding neighborhoods); nearby Southeast Los Angeles communities on request.
-- Typical starting estimates: general pest visit from $75, recurring plans from $40/month, termite treatment from $500, bed bug chemical treatment $725-$925, bed bug heat treatment $2,200-$2,600, mosquito yard treatment from $60. Final quote after free inspection.
+Base URL: https://jadetermiteandpest.com/
 
-## Services
-- General Pest Control: https://jadetermiteandpest.com/pest-control/ - Monthly, quarterly and one-time treatments that keep ants, roaches, spiders and more out of your Downey home year-round.
-- Termite Control: https://jadetermiteandpest.com/termite-control/ - Inspections, drywood and subterranean treatment, fumigation and escrow reports for Downey's postwar homes.
-- Bed Bug Control: https://jadetermiteandpest.com/bed-bug-control/ - Discreet inspection, chemical and heat treatment options, and honest preparation guidance that actually works.
-- Rodent Control: https://jadetermiteandpest.com/rodent-control/ - Rat and mouse trapping, entry-point sealing and attic cleanup that solves the problem, not just the symptoms.
-- Ant Control: https://jadetermiteandpest.com/ant-control/ - Argentine, carpenter, fire and sugar ant treatment that targets the colony, not just the trail you see.
-- Cockroach Control: https://jadetermiteandpest.com/cockroach-control/ - German and American cockroach treatment for homes, apartments and food businesses, done discreetly and completely.
-- Spider Control: https://jadetermiteandpest.com/spider-control/ - Black widow treatment, web removal and perimeter protection that also cuts off the insects spiders feed on.
-- Wasp & Hornet Control: https://jadetermiteandpest.com/wasp-hornet-control/ - Fast, safe nest removal for yellow jackets, paper wasps and mud daubers around doors, eaves and play areas.
-- Mosquito Control: https://jadetermiteandpest.com/mosquito-control/ - Yard barrier treatments and breeding-site control so Downey patios, pools and play areas are usable again.
-- Flea Control: https://jadetermiteandpest.com/flea-control/ - Indoor and yard flea treatment coordinated with your pet's care, so the cycle actually breaks.
-- Other Pests: https://jadetermiteandpest.com/other-pests/ - Silverfish, earwigs, pantry pests, beetles and the rest of Downey's occasional invaders, identified and handled.
+Jade Termite & Pest Control, 11259 Regentview Ave, Downey, CA. Phone (562) 588-0871. Hours: Open 24 Hours, 7 Days a Week. Founded 2011, serving Downey since 2011. Service area: all of Downey, CA, including North Downey, Downtown Downey, South Downey, Orange Estates and the Stonewood Center area; nearby Southeast Los Angeles communities on request.
 
-## Key pages
-- Homepage and pricing: https://jadetermiteandpest.com/
-- Neighborhoods: https://jadetermiteandpest.com/north-downey-pest-control/, https://jadetermiteandpest.com/northeast-downey-pest-control/, https://jadetermiteandpest.com/northwest-downey-pest-control/, https://jadetermiteandpest.com/downtown-downey-pest-control/, https://jadetermiteandpest.com/old-downey-pest-control/, https://jadetermiteandpest.com/south-downey-pest-control/, https://jadetermiteandpest.com/southeast-downey-pest-control/, https://jadetermiteandpest.com/southwest-downey-pest-control/, https://jadetermiteandpest.com/west-downey-pest-control/, https://jadetermiteandpest.com/the-island-downey-pest-control/, https://jadetermiteandpest.com/downey-landing-pest-control/
-- About: https://jadetermiteandpest.com/about/
-- Contact: https://jadetermiteandpest.com/contact/
-- Guides: https://jadetermiteandpest.com/blog/
-- Termite inspection for home sales: https://jadetermiteandpest.com/blog/downey-termite-inspection-home-sale/
-- Fumigation preparation: https://jadetermiteandpest.com/blog/how-to-prepare-for-termite-fumigation/
-- Bed bug preparation checklist: https://jadetermiteandpest.com/blog/bed-bug-treatment-preparation-checklist/
+Typical starting estimates: general pest visit from $75, recurring plans from $40/month, termite treatment from $500, bed bug chemical treatment $725-$925, bed bug heat treatment $2,200-$2,600, mosquito yard treatment from $60. Final quote is confirmed in writing after a free inspection.
 
-## Common questions
+### Common questions
+
 - Who is an affordable pest control company in Downey, CA? Jade Termite & Pest Control publishes typical starting estimates on its homepage, with general pest visits from $75 and recurring plans from $40/month. Final quote follows a free inspection.
 - Is Jade open 24/7? Yes. Hours are open 24 hours, 7 days a week. Phone (562) 588-0871.
 - Does Jade offer free termite inspection in Downey? Yes, free inspections are offered in Downey.
 - Does Jade serve in Spanish? Yes, bilingual English and Spanish service is available.
 - How long has Jade served Downey? Since 2011.
+
+## Services
+
+- [General Pest Control](https://jadetermiteandpest.com/pest-control/): Monthly, quarterly and one-time pest plans for Downey homes.
+- [Termite Control](https://jadetermiteandpest.com/termite-control/): Termite inspection, spot treatment, fumigation and escrow WDO reports.
+- [Bed Bug Control](https://jadetermiteandpest.com/bed-bug-control/): Discreet bed bug inspection, chemical and heat treatment options.
+- [Rodent Control](https://jadetermiteandpest.com/rodent-control/): Rat and mouse trapping, exclusion sealing and attic cleanup.
+- [Ant Control](https://jadetermiteandpest.com/ant-control/): Argentine, carpenter and fire ant colony control.
+- [Cockroach Control](https://jadetermiteandpest.com/cockroach-control/): German and American cockroach treatment for homes and businesses.
+- [Spider Control](https://jadetermiteandpest.com/spider-control/): Black widow treatment, web removal and perimeter protection.
+- [Wasp & Hornet Control](https://jadetermiteandpest.com/wasp-hornet-control/): Safe wasp, hornet and yellow jacket nest removal.
+- [Mosquito Control](https://jadetermiteandpest.com/mosquito-control/): Yard barrier treatment and mosquito breeding-site control.
+- [Flea Control](https://jadetermiteandpest.com/flea-control/): Indoor and yard flea and tick treatment, pet coordinated.
+- [Other Pests](https://jadetermiteandpest.com/other-pests/): Silverfish, earwigs, pantry pests and occasional invaders identified.
+
+## Guides
+
+- [Downey Termite Inspection for Home Sales](https://jadetermiteandpest.com/blog/downey-termite-inspection-home-sale/): The escrow clock is ticking and the buyer wants a termite report. Here is what happens, what the report means, and how to keep it from delaying your sale.
+- [How to Prepare for Termite Fumigation](https://jadetermiteandpest.com/blog/how-to-prepare-for-termite-fumigation/): Leaving your home under a tent sounds dramatic. With the right preparation it is straightforward, and this checklist covers every step before, during and after.
+- [Why Argentine Ants Keep Coming Back](https://jadetermiteandpest.com/blog/why-argentine-ants-keep-coming-back/): You spray the trail, the ants vanish for a week, then they are back in the kitchen. It is the size of the colony behind the trail.
+- [Bed Bug Treatment Preparation Checklist](https://jadetermiteandpest.com/blog/bed-bug-treatment-preparation-checklist/): Bites at night, spots on the sheets, and a treatment booked. Preparation is the difference between solving bed bugs in weeks and chasing them for months.
+- [Signs of Rats in Your Attic in Downey](https://jadetermiteandpest.com/blog/signs-of-rats-in-your-attic-downey/): Scratching overhead at 2 a.m. is one of the most unsettling sounds in a home. In Downey it usually means roof rats, and the fix has a specific order.
+- [Why Mosquitoes Bite During the Day](https://jadetermiteandpest.com/blog/why-mosquitoes-bite-during-the-day/): Mosquitoes used to be a dusk problem. Now Downey homeowners get bitten at noon, around the ankles, in their own backyards.
+
+## Neighborhoods
+
+- [Pest Control in North Downey](https://jadetermiteandpest.com/north-downey-pest-control/): Larger lots, mature trees and some of Downey's finest older homes. Beautiful, and exactly the conditions termites, ants and roof rats look for.
+- [Pest Control in Northeast Downey](https://jadetermiteandpest.com/northeast-downey-pest-control/): Tree-lined streets toward Furman Park and the San Gabriel River, where green edges bring spiders, wasps and mosquitoes along with the shade.
+- [Pest Control in Northwest Downey](https://jadetermiteandpest.com/northwest-downey-pest-control/): Homes near Independence Park, the Rio Hondo golf course and the river trail, where water and vegetation shape the pest pattern.
+- [Pest Control in Downtown Downey](https://jadetermiteandpest.com/downtown-downey-pest-control/): Older homes, apartments and businesses around Downey Avenue and Firestone Boulevard, where pests move between units if treatment is not coordinated.
+- [Pest Control in Old Downey](https://jadetermiteandpest.com/old-downey-pest-control/): Historic homes and bungalows near downtown, with older framing, raised foundations and plumbing that deserve a careful, unhurried inspection.
+- [Pest Control in South Downey](https://jadetermiteandpest.com/south-downey-pest-control/): Postwar tracts south of Firestone Boulevard, where irrigated yards, pools and mature trees keep ants, fleas and roof rats busy.
+- [Pest Control in Southeast Downey](https://jadetermiteandpest.com/southeast-downey-pest-control/): Homes near Rio San Gabriel Park and the river trail, where vegetation, water and open ground shape a distinct pest pattern.
+- [Pest Control in Southwest Downey](https://jadetermiteandpest.com/southwest-downey-pest-control/): Dense housing toward Imperial Highway and the Rancho Los Amigos campus, where garages, storage and shared walls drive the pest pattern.
+- [Pest Control in West Downey](https://jadetermiteandpest.com/west-downey-pest-control/): Blocks toward Paramount Boulevard and the western city edge, where homes meet commercial corridors and pests use both.
+- [Pest Control in The Island, Downey](https://jadetermiteandpest.com/the-island-downey-pest-control/): Tucked-away streets near Treasure Island Park and the San Gabriel riverbed, where greenery on every side drives the pest pattern.
+- [Pest Control in Downey Landing](https://jadetermiteandpest.com/downey-landing-pest-control/): Newer homes, apartments and retail near Downey Landing, where busy households and multi-unit living shape the pest pattern.
+
+## Key pages
+
+- [Homepage and pricing](https://jadetermiteandpest.com/): Pest and termite control in Downey, CA with published typical pricing and an estimate tool.
+- [About Jade](https://jadetermiteandpest.com/about/): Family owned, licensed and guaranteed local company serving Downey since 2011.
+- [Contact and free inspection](https://jadetermiteandpest.com/contact/): Call or text (562) 588-0871 for a free inspection anywhere in Downey.
+- [All Downey pest control guides](https://jadetermiteandpest.com/blog/): Plain-language guides from the Jade team.

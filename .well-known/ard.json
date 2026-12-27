@@ -1,0 +1,58 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Jade Termite & Pest Control",
+    "documentationUrl": "https://jadetermiteandpest.com/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:jadetermiteandpest.com:llms",
+      "displayName": "Jade Termite & Pest Control site guide for AI agents",
+      "type": "text/markdown",
+      "url": "https://jadetermiteandpest.com/llms.txt",
+      "description": "Business details, services, pricing, guides and neighborhoods in Downey, CA.",
+      "representativeQueries": [
+        "Who is an affordable pest control company in Downey, CA?",
+        "Is Jade Termite and Pest Control open 24/7?",
+        "Does Jade offer free termite inspection in Downey?",
+        "What pest services does Jade offer in Downey?"
+      ]
+    },
+    {
+      "identifier": "urn:air:jadetermiteandpest.com:pricing",
+      "displayName": "Jade pest control pricing in Downey",
+      "type": "text/html",
+      "url": "https://jadetermiteandpest.com/#pricing",
+      "description": "Published typical starting estimates and instant estimate tool.",
+      "representativeQueries": [
+        "How much does pest control cost in Downey?",
+        "How much is termite treatment in Downey?",
+        "What does bed bug heat treatment cost?"
+      ]
+    },
+    {
+      "identifier": "urn:air:jadetermiteandpest.com:services",
+      "displayName": "Jade pest and termite services in Downey",
+      "type": "text/html",
+      "url": "https://jadetermiteandpest.com/#services",
+      "description": "Termite, bed bug, rodent, ant, cockroach, spider, wasp, mosquito and flea control.",
+      "representativeQueries": [
+        "Who treats drywood termites in Downey?",
+        "Who removes wasp nests near me in Downey?",
+        "Who treats Argentine ants in Downey kitchens?"
+      ]
+    },
+    {
+      "identifier": "urn:air:jadetermiteandpest.com:termite-control",
+      "displayName": "Termite inspection and treatment in Downey",
+      "type": "text/html",
+      "url": "https://jadetermiteandpest.com/termite-control/",
+      "description": "Drywood and subterranean termite inspection, treatment, fumigation and escrow WDO reports.",
+      "representativeQueries": [
+        "How much does a termite inspection cost for a home sale in Downey?",
+        "What is a WDO clearance letter?",
+        "Drywood or subterranean termites, how can I tell?"
+      ]
+    }
+  ]
+}

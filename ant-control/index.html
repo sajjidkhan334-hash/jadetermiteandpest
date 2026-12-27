@@ -77,6 +77,11 @@ nav.main a.call-btn svg{width:17px;height:17px}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
 .card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.micro-list{list-style:none;padding:0;margin:.7em 0 1em;display:flex;flex-wrap:wrap;gap:.35em}
+.micro-list li{margin:0}.micro-list a{display:inline-block;background:var(--mint);border:1px solid var(--line);border-radius:999px;padding:.18em .65em;font-size:.8rem;font-weight:600;text-decoration:none;color:var(--deep)}
+.micro-list a:hover{border-color:var(--jade);background:#fff}
+.card .micro-count{font-size:.85rem;font-weight:700;color:var(--jade2);margin:.4em 0 0;flex:none}
+.sub{scroll-margin-top:110px}
 /* split / termite special */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2.6em;align-items:center}
 .split img{border-radius:20px;width:100%;aspect-ratio:11/8;object-fit:cover}
@@ -263,7 +268,101 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
     "@type": "City",
     "name": "Downey"
    },
-   "url": "https://jadetermiteandpest.com/ant-control/"
+   "url": "https://jadetermiteandpest.com/ant-control/",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Ant Control services in Downey, CA",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Argentine Ant Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#argentine-ant-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Carpenter Ant Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#carpenter-ant-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Fire Ant Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#fire-ant-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Pavement Ant Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#pavement-ant-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Odorous House and Sugar Ant Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#odorous-house-and-sugar-ant-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Acrobat Ant Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#acrobat-ant-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Pharaoh Ant Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#pharaoh-ant-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Velvety Tree Ant and Ghost Ant Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#velvety-tree-ant-and-ghost-ant-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Harvester Ant Control in Downey Yards",
+       "url": "https://jadetermiteandpest.com/ant-control/#harvester-ant-control-in-downey-yards"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Crazy Ant Identification and Control",
+       "url": "https://jadetermiteandpest.com/ant-control/#crazy-ant-identification-and-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Kitchen, Bathroom and Wall Void Ant Treatment",
+       "url": "https://jadetermiteandpest.com/ant-control/#kitchen-bathroom-and-wall-void-ant-treatment"
+      }
+     }
+    ]
+   }
   },
   {
    "@type": "FAQPage",
@@ -314,6 +413,22 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Please do not. Repellent sprays scatter colonies and contaminate bait placements, slowing control. Leave trails active so we can identify the species, find entry points and place bait where workers will carry it home."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why are tiny pale ants in my apartment kitchen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They may be pharaoh or ghost ants nesting in walls and outlets. Repellent spray splits pharaoh ant colonies and spreads them, so baiting and coordination between units is the right treatment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do harvester ants in the yard need treatment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nests near patios, paths and play areas deserve treatment because harvester ants sting. A distant nest in open ground can often be left alone. We identify the nest before treating."
      }
     },
     {
@@ -394,20 +509,20 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <section class="section"><div class="wrap"><div class="content" style="margin:0 auto">
 <p>If you live in Downey, you have met the Argentine ant. These small brown ants form supercolonies across the Los Angeles basin and invade kitchens and bathrooms in long, determined trails, especially during hot, dry spells when they march indoors seeking water around sinks and pet bowls. Homes from Orange Estates to South Downey, with irrigated lawns, mature trees and block walls, give them perfect nesting and travel routes.</p><p>Jade Termite &amp; Pest Control treats ants by species, because the right method for Argentine ants will fail on carpenter ants and can make pharaoh ants worse. We identify what you have, find where colonies are nesting and entering, and combine baiting that workers carry back to the colony with perimeter treatment that cuts off trails. Family owned and licensed, we guarantee the work and explain the timeline honestly: colony-level control takes days to weeks, not minutes.</p>
 <figure class="svc-photo"><img src="/images/svc-ant.webp" alt="Ant trail being treated at a Downey home kitchen entry point" width="1200" height="675" loading="lazy"><figcaption>Ant Control in Downey, CA, by family owned, licensed and guaranteed Jade Termite &amp; Pest Control.</figcaption></figure>
-<div class="signs"><h2>Signs You Need Ant Control</h2><ul><li>Steady trails of small brown ants along counters, baseboards or bathroom plumbing</li><li>Ants swarming pet food, sugary spills or ripe fruit within minutes</li><li>Soil mounds along sidewalks, driveways, block walls or lawn edges</li><li>Large black ants or sawdust-like shavings near damp wood, decks or window frames</li><li>Activity that surges indoors during heat waves or after heavy watering</li></ul></div>
-<h2>Ant Control Services We Provide in Downey</h2>
-<p>Every property is different, so ant control is tailored after inspection. These are the specific services and situations we handle across Downey:</p>
-<div class="sub-grid"><div class="sub"><h3>Argentine Ant Control</h3><p>Downey&#x27;s number one ant. Argentine ants nest outdoors in soil, mulch and wall voids and forage indoors for water and sweets. We bait trails so workers share the material through the colony, treat the exterior perimeter and entry points, and address irrigation and vegetation bridges that sustain them.</p></div><div class="sub"><h3>Carpenter Ant Control</h3><p>Carpenter ants excavate damp or damaged wood for nesting, leaving smooth galleries and sawdust-like frass. They often signal a moisture problem in decks, eaves or bathroom framing. We locate nests, treat them directly and flag the moisture conditions to fix so they do not return.</p></div><div class="sub"><h3>Fire Ant Control</h3><p>Red imported fire ants build mounds in lawns and along sidewalks and sting aggressively when disturbed, a real concern for children and pets in Downey yards. We treat mounds and foraging areas with products and methods that reach the colony, and advise on yard conditions that invite them.</p></div><div class="sub"><h3>Pavement Ant Control</h3><p>Pavement ants nest under driveways, patios and sidewalks, pushing up small soil piles along cracks and wandering indoors for grease and crumbs. Perimeter and crack treatment plus baiting where needed clears them from kitchens and garages.</p></div><div class="sub"><h3>Odorous House and Sugar Ant Control</h3><p>Odorous house ants smell like rotten coconut when crushed and trail to sweets in kitchens. Pharaoh and other sugar ants nest in wall voids and split into new colonies when sprayed with repellent products, which is why bait-based treatment by a licensed technician matters.</p></div><div class="sub"><h3>Acrobat Ant Control</h3><p>Acrobat ants raise their heart-shaped abdomens when disturbed and nest in damp wood, foam insulation and wall voids. Like carpenter ants, they point to moisture issues we help you identify while eliminating the colony.</p></div></div>
-<h2>How Our Ant Control Works</h2>
+<div class="signs"><h2>Which Ant Is Marching Through Your Kitchen</h2><ul><li>Steady trails of small brown ants along counters, baseboards or bathroom plumbing</li><li>Ants swarming pet food, sugary spills or ripe fruit within minutes</li><li>Soil mounds along sidewalks, driveways, block walls or lawn edges</li><li>Large black ants or sawdust-like shavings near damp wood, decks or window frames</li><li>Activity that surges indoors during heat waves or after heavy watering</li></ul></div>
+<h2>Ant Species and Situations We Treat</h2>
+<p>Every property is different, so treatment is tailored after inspection. All 11 related services below are covered on this one page, in the situations Downey customers actually call about:</p>
+<div class="sub-grid"><div class="sub" id="argentine-ant-control"><h3>Argentine Ant Control</h3><p>Downey&#x27;s number one ant. Argentine ants nest outdoors in soil, mulch and wall voids and forage indoors for water and sweets. We bait trails so workers share the material through the colony, treat the exterior perimeter and entry points, and address irrigation and vegetation bridges that sustain them.</p></div><div class="sub" id="carpenter-ant-control"><h3>Carpenter Ant Control</h3><p>Carpenter ants excavate damp or damaged wood for nesting, leaving smooth galleries and sawdust-like frass. They often signal a moisture problem in decks, eaves or bathroom framing. We locate nests, treat them directly and flag the moisture conditions to fix so they do not return.</p></div><div class="sub" id="fire-ant-control"><h3>Fire Ant Control</h3><p>Red imported fire ants build mounds in lawns and along sidewalks and sting aggressively when disturbed, a real concern for children and pets in Downey yards. We treat mounds and foraging areas with products and methods that reach the colony, and advise on yard conditions that invite them.</p></div><div class="sub" id="pavement-ant-control"><h3>Pavement Ant Control</h3><p>Pavement ants nest under driveways, patios and sidewalks, pushing up small soil piles along cracks and wandering indoors for grease and crumbs. Perimeter and crack treatment plus baiting where needed clears them from kitchens and garages.</p></div><div class="sub" id="odorous-house-and-sugar-ant-control"><h3>Odorous House and Sugar Ant Control</h3><p>Odorous house ants smell like rotten coconut when crushed and trail to sweets in kitchens. Pharaoh and other sugar ants nest in wall voids and split into new colonies when sprayed with repellent products, which is why bait-based treatment by a licensed technician matters.</p></div><div class="sub" id="acrobat-ant-control"><h3>Acrobat Ant Control</h3><p>Acrobat ants raise their heart-shaped abdomens when disturbed and nest in damp wood, foam insulation and wall voids. Like carpenter ants, they point to moisture issues we help you identify while eliminating the colony.</p></div><div class="sub" id="pharaoh-ant-control"><h3>Pharaoh Ant Control</h3><p>Pharaoh ants are tiny, pale ants that nest inside walls, cabinets and electrical outlets and spread through apartment buildings and kitchens. Repellent sprays split their colonies and make them worse. Control needs slow-acting bait placed where workers feed, patience over several weeks, and coordination between adjoining units where they share walls.</p></div><div class="sub" id="velvety-tree-ant-and-ghost-ant-control"><h3>Velvety Tree Ant and Ghost Ant Control</h3><p>Velvety tree ants trail from trees and fences onto roofs and into kitchens, biting when disturbed, while ghost ants are so pale they are almost invisible on counters. Both follow moisture and sweet food. We trace trails back to vegetation, wall voids and plumbing, then bait and treat entry points rather than chasing single ants.</p></div><div class="sub" id="harvester-ant-control-in-downey-yards"><h3>Harvester Ant Control in Downey Yards</h3><p>Harvester ants clear bare circles in dry yards, gather seeds, and sting painfully if nests are disturbed by children or pets. Nests near patios, play areas and walkways deserve treatment, while distant nests in open ground may be left alone. We identify the nest, treat it directly, and advise on yard changes that discourage new colonies.</p></div><div class="sub" id="crazy-ant-identification-and-control"><h3>Crazy Ant Identification and Control</h3><p>Crazy ants move fast and erratically, unlike the steady trails of Argentine ants, and they can swarm electrical equipment and wall voids. Because they are still uncommon in Downey, identification comes first: save specimens or a clear video, and we confirm the species before recommending baiting and entry work that fits it.</p></div><div class="sub" id="kitchen-bathroom-and-wall-void-ant-treatment"><h3>Kitchen, Bathroom and Wall Void Ant Treatment</h3><p>Ants at the sink, in the dishwasher, behind bathroom tile or coming from outlets are following water and hidden food inside walls. We inspect plumbing leaks, caulk gaps and appliance voids, place bait where colonies feed, and treat entry points, so treatment reaches the nest instead of only the ants you see on the counter.</p></div></div>
+<h2>Baiting the Colony, Not Just the Trail</h2>
 <h3>Baiting versus spraying: why trails come back</h3><p>Repellent sprays kill the ants you see and scatter the rest, which is why DIY ant control feels endless. Baiting works with ant biology: workers carry slow-acting bait back and share it through the colony, including queens. Combined with a non-repellent perimeter treatment and sealing entry points, baiting produces colony-level control that lasts, though it takes a little patience while trails taper over days to a couple of weeks.</p><h3>Moisture and food: the Downey ant equation</h3><p>In our dry summers, water is the magnet. Leaking hose bibs, air-conditioning condensate, overwatered planters against stucco and pet water bowls draw Argentine ants indoors as surely as sugar. Part of our service is pointing out these attractants, because fixing a drip line can do as much as any product we apply.</p>
-<h2>Preparing for Treatment</h2>
+<h2>Before Ant Treatment</h2>
 <ul class="checklist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Wipe counters and seal sugary foods, pet food and ripe fruit during treatment.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fix obvious drips under sinks and at hose bibs if you can; tell us about ones you cannot.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Do not spray store-bought insecticide on trails after our visit; it interferes with baiting.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Keep children and pets away from bait placements; we place them in cracks and out-of-reach spots.</span></li></ul>
 <h2>Argentine Ants Need Colony Control</h2><p>Argentine ants form large connected colonies across Downey yards, so a spray that kills the trail you see can split the colony and make activity worse. We identify the ant species first, place bait where workers carry it back to the colony, treat entry points, and advise on irrigation, mulch and vegetation touching the house. Fire ants, carpenter ants and odorous house ants each need a different approach, which is why identification comes before treatment.</p>
 <h2>Ant Control Cost in Downey</h2>
 <p>Ant control is usually handled within general pest service, with typical starting estimates around $75 for a visit and recurring plans from about $40 a month, which keep perimeter protection fresh through ant season. Carpenter ant nests inside structures or heavy fire ant yard infestations may be quoted as specialty work after inspection. Your price is confirmed in writing before treatment.</p>
-<h2>Ant Control Across Downey Neighborhoods</h2>
+<h2>Ants Across Downey Yards and Kitchens</h2>
 <p>We treat ants in every part of Downey, from North Downey yards near Stonewood Center to South Downey homes off Imperial Highway and older blocks near Furman Park where mature trees drip honeydew that feeds colonies. Summer heat and Santa Ana conditions drive the biggest surges, and homes along the Rio Hondo side often see pressure after watering and rain push colonies to higher ground.</p>
-<div class="faq"><h2>Ant Control Questions, Answered</h2><details><summary>Why do ants suddenly invade my kitchen in summer?</summary><p>Heat and dry soil push Argentine ants indoors seeking water, especially around sinks, dishwashers and pet bowls. Once a trail finds moisture or food, pheromones recruit thousands more. Baiting plus perimeter treatment breaks the cycle at colony level.</p></details><details><summary>How long does ant treatment take to work?</summary><p>You will usually see trails taper within several days as bait spreads through the colony, with full control in one to three weeks depending on colony size. A temporary increase in activity near bait is normal and a good sign.</p></details><details><summary>Are ant treatments safe for kids and pets?</summary><p>Yes, with licensed application. Baits are placed in cracks and inaccessible spots, and perimeter products are applied outdoors and at entry points. We tell you re-entry timing, and once dry, normal activity can resume.</p></details><details><summary>What is the difference between carpenter ants and termites?</summary><p>Carpenter ants excavate wood for nesting but do not eat it, leaving clean galleries and sawdust-like shavings. Termites eat wood and leave mud tubes or frass pellets. Identification matters because treatments differ; our inspection confirms which you have.</p></details><details><summary>Will ants come back after treatment?</summary><p>Argentine ant supercolonies surround every Downey neighborhood, so ongoing perimeter protection on a recurring plan keeps pressure out far better than one-time treatment. Our guarantee covers re-treatment between scheduled visits if covered ants return.</p></details><details><summary>Should I spray the trail before you arrive?</summary><p>Please do not. Repellent sprays scatter colonies and contaminate bait placements, slowing control. Leave trails active so we can identify the species, find entry points and place bait where workers will carry it home.</p></details><details><summary>Why do Argentine ants keep coming back after spraying?</summary><p>Argentine ants live in large connected colonies. Repellent sprays can split trails without reaching the colony. Baiting plus entry and moisture correction controls the colony itself.</p></details></div>
+<div class="faq"><h2>Ant Questions, Answered</h2><details><summary>Why do ants suddenly invade my kitchen in summer?</summary><p>Heat and dry soil push Argentine ants indoors seeking water, especially around sinks, dishwashers and pet bowls. Once a trail finds moisture or food, pheromones recruit thousands more. Baiting plus perimeter treatment breaks the cycle at colony level.</p></details><details><summary>How long does ant treatment take to work?</summary><p>You will usually see trails taper within several days as bait spreads through the colony, with full control in one to three weeks depending on colony size. A temporary increase in activity near bait is normal and a good sign.</p></details><details><summary>Are ant treatments safe for kids and pets?</summary><p>Yes, with licensed application. Baits are placed in cracks and inaccessible spots, and perimeter products are applied outdoors and at entry points. We tell you re-entry timing, and once dry, normal activity can resume.</p></details><details><summary>What is the difference between carpenter ants and termites?</summary><p>Carpenter ants excavate wood for nesting but do not eat it, leaving clean galleries and sawdust-like shavings. Termites eat wood and leave mud tubes or frass pellets. Identification matters because treatments differ; our inspection confirms which you have.</p></details><details><summary>Will ants come back after treatment?</summary><p>Argentine ant supercolonies surround every Downey neighborhood, so ongoing perimeter protection on a recurring plan keeps pressure out far better than one-time treatment. Our guarantee covers re-treatment between scheduled visits if covered ants return.</p></details><details><summary>Should I spray the trail before you arrive?</summary><p>Please do not. Repellent sprays scatter colonies and contaminate bait placements, slowing control. Leave trails active so we can identify the species, find entry points and place bait where workers will carry it home.</p></details><details><summary>Why are tiny pale ants in my apartment kitchen?</summary><p>They may be pharaoh or ghost ants nesting in walls and outlets. Repellent spray splits pharaoh ant colonies and spreads them, so baiting and coordination between units is the right treatment.</p></details><details><summary>Do harvester ants in the yard need treatment?</summary><p>Nests near patios, paths and play areas deserve treatment because harvester ants sting. A distant nest in open ground can often be left alone. We identify the nest before treating.</p></details><details><summary>Why do Argentine ants keep coming back after spraying?</summary><p>Argentine ants live in large connected colonies. Repellent sprays can split trails without reaching the colony. Baiting plus entry and moisture correction controls the colony itself.</p></details></div>
 <div class="cta-band"><div><h2>Free Ant Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>
 <h2>Related Services</h2>

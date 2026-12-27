@@ -77,6 +77,11 @@ nav.main a.call-btn svg{width:17px;height:17px}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
 .card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.micro-list{list-style:none;padding:0;margin:.7em 0 1em;display:flex;flex-wrap:wrap;gap:.35em}
+.micro-list li{margin:0}.micro-list a{display:inline-block;background:var(--mint);border:1px solid var(--line);border-radius:999px;padding:.18em .65em;font-size:.8rem;font-weight:600;text-decoration:none;color:var(--deep)}
+.micro-list a:hover{border-color:var(--jade);background:#fff}
+.card .micro-count{font-size:.85rem;font-weight:700;color:var(--jade2);margin:.4em 0 0;flex:none}
+.sub{scroll-margin-top:110px}
 /* split / termite special */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2.6em;align-items:center}
 .split img{border-radius:20px;width:100%;aspect-ratio:11/8;object-fit:cover}
@@ -263,7 +268,101 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
     "@type": "City",
     "name": "Downey"
    },
-   "url": "https://jadetermiteandpest.com/wasp-hornet-control/"
+   "url": "https://jadetermiteandpest.com/wasp-hornet-control/",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Wasp & Hornet Control services in Downey, CA",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Wasp Nest Removal",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#wasp-nest-removal"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Yellow Jacket Removal and Control",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#yellow-jacket-removal-and-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Paper Wasp Control",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#paper-wasp-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Hornet Control",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#hornet-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Mud Dauber Control",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#mud-dauber-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Bee Relocation Guidance",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#bee-relocation-guidance"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Carpenter Bee and Bumble Bee Guidance",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#carpenter-bee-and-bumble-bee-guidance"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cicada Killer Wasp Control",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#cicada-killer-wasp-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Ground Nest and Wall Void Nest Removal",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#ground-nest-and-wall-void-nest-removal"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Pool, Patio and Playground Wasp Control",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#pool-patio-and-playground-wasp-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Bald-Faced Hornet Identification",
+       "url": "https://jadetermiteandpest.com/wasp-hornet-control/#bald-faced-hornet-identification"
+      }
+     }
+    ]
+   }
   },
   {
    "@type": "FAQPage",
@@ -314,6 +413,22 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Colonies start small in spring, grow through summer, and become largest and most defensive in late summer and fall. Treating nests early, or catching them on recurring service, prevents the dangerous late-season stage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are carpenter bees damaging my patio cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Carpenter bees drill nesting holes in fascia, patio covers and fence wood, and old holes invite reuse and woodpeckers. We advise on treatment, sealing holes and protecting wood, and separate them from honey bees."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I seal a wasp nest entrance in my wall?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Sealing a wall void nest can drive wasps indoors. The nest should be treated directly first, and the entrance sealed only after activity has ended."
      }
     }
    ]
@@ -386,20 +501,20 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <section class="section"><div class="wrap"><div class="content" style="margin:0 auto">
 <p>A wasp nest over the front door, under the patio cover or inside a block-wall void turns your own yard into a place you hurry through. In Downey, paper wasps build open umbrella nests under eaves, yellow jackets nest in ground burrows and wall voids and turn aggressive around food in late summer, and mud daubers leave mud tubes on stucco and garage walls. For anyone with a sting allergy, and for households with children and pets, nests near doors and play areas need prompt professional removal.</p><p>Jade Termite &amp; Pest Control removes wasp and hornet nests safely across Downey, treating the nest and the wasps defending it, then removing nest material so it does not attract new colonies. Family owned and licensed, we prioritize nests by doorways, schools routes and play areas, and we will tell you honestly when a nest is in a spot that can simply be left alone until season&#x27;s end.</p>
 <figure class="svc-photo"><img src="/images/svc-wasp.webp" alt="Wasp nest under the eave of a Downey home being assessed for removal" width="1200" height="675" loading="lazy"><figcaption>Wasp &amp; Hornet Control in Downey, CA, by family owned, licensed and guaranteed Jade Termite &amp; Pest Control.</figcaption></figure>
-<div class="signs"><h2>Signs You Need Wasp &amp; Hornet Control</h2><ul><li>Paper nests under eaves, patio covers, porch ceilings or play equipment</li><li>Wasps streaming in and out of a wall void, block wall or ground hole</li><li>Mud tubes on stucco, garage walls or window frames</li><li>Aggressive wasps around outdoor food, trash bins and fallen fruit</li><li>Buzzing inside a wall or ceiling void near an exterior entry point</li></ul></div>
-<h2>Wasp &amp; Hornet Control Services We Provide in Downey</h2>
-<p>Every property is different, so wasp &amp; hornet control is tailored after inspection. These are the specific services and situations we handle across Downey:</p>
-<div class="sub-grid"><div class="sub"><h3>Wasp Nest Removal</h3><p>We treat the nest to eliminate defending wasps, remove nest material where accessible, and treat the attachment site to discourage rebuilding. Nests in wall voids are treated at the entry point so returning foragers contact the product, and we explain the timeline for activity to stop.</p></div><div class="sub"><h3>Yellow Jacket Removal and Control</h3><p>Yellow jackets nest underground and in wall voids, scavenge meat and sweets at outdoor gatherings, and sting repeatedly when their nest is disturbed. Late summer colonies are large and defensive. Professional treatment of the nest entrance, done at the right time of day, is far safer than sealing the hole, which can drive them indoors.</p></div><div class="sub"><h3>Paper Wasp Control</h3><p>Paper wasps build open-celled umbrella nests under eaves and patio covers across Downey. They are less aggressive than yellow jackets but sting when nests near doors are bumped. We remove nests and treat attachment points, and recurring exterior service keeps new nests from establishing.</p></div><div class="sub"><h3>Hornet Control</h3><p>True hornets are uncommon in Downey, and most large wasps reported here are yellow jackets or paper wasps. Whatever the species, we identify it during inspection and treat the nest appropriately, so you get the right method rather than guesswork.</p></div><div class="sub"><h3>Mud Dauber Control</h3><p>Mud daubers are solitary, rarely sting, and build mud tubes on walls and in garages, sometimes stocking them with paralyzed spiders. We remove tubes, treat favored sites and advise on sealing gaps, mainly to stop staining and repeat nesting on stucco.</p></div><div class="sub"><h3>Bee Relocation Guidance</h3><p>Honey bees are valuable pollinators and are handled differently from wasps. If what you have is a bee swarm or hive in a wall, we will identify it honestly and point you toward live removal and relocation options rather than treating bees as pests.</p></div></div>
-<h2>How Our Wasp &amp; Hornet Control Works</h2>
+<div class="signs"><h2>Nests That Need a Professional</h2><ul><li>Paper nests under eaves, patio covers, porch ceilings or play equipment</li><li>Wasps streaming in and out of a wall void, block wall or ground hole</li><li>Mud tubes on stucco, garage walls or window frames</li><li>Aggressive wasps around outdoor food, trash bins and fallen fruit</li><li>Buzzing inside a wall or ceiling void near an exterior entry point</li></ul></div>
+<h2>Wasp, Hornet and Bee Situations We Handle</h2>
+<p>Every property is different, so treatment is tailored after inspection. All 11 related services below are covered on this one page, in the situations Downey customers actually call about:</p>
+<div class="sub-grid"><div class="sub" id="wasp-nest-removal"><h3>Wasp Nest Removal</h3><p>We treat the nest to eliminate defending wasps, remove nest material where accessible, and treat the attachment site to discourage rebuilding. Nests in wall voids are treated at the entry point so returning foragers contact the product, and we explain the timeline for activity to stop.</p></div><div class="sub" id="yellow-jacket-removal-and-control"><h3>Yellow Jacket Removal and Control</h3><p>Yellow jackets nest underground and in wall voids, scavenge meat and sweets at outdoor gatherings, and sting repeatedly when their nest is disturbed. Late summer colonies are large and defensive. Professional treatment of the nest entrance, done at the right time of day, is far safer than sealing the hole, which can drive them indoors.</p></div><div class="sub" id="paper-wasp-control"><h3>Paper Wasp Control</h3><p>Paper wasps build open-celled umbrella nests under eaves and patio covers across Downey. They are less aggressive than yellow jackets but sting when nests near doors are bumped. We remove nests and treat attachment points, and recurring exterior service keeps new nests from establishing.</p></div><div class="sub" id="hornet-control"><h3>Hornet Control</h3><p>True hornets are uncommon in Downey, and most large wasps reported here are yellow jackets or paper wasps. Whatever the species, we identify it during inspection and treat the nest appropriately, so you get the right method rather than guesswork.</p></div><div class="sub" id="mud-dauber-control"><h3>Mud Dauber Control</h3><p>Mud daubers are solitary, rarely sting, and build mud tubes on walls and in garages, sometimes stocking them with paralyzed spiders. We remove tubes, treat favored sites and advise on sealing gaps, mainly to stop staining and repeat nesting on stucco.</p></div><div class="sub" id="bee-relocation-guidance"><h3>Bee Relocation Guidance</h3><p>Honey bees are valuable pollinators and are handled differently from wasps. If what you have is a bee swarm or hive in a wall, we will identify it honestly and point you toward live removal and relocation options rather than treating bees as pests.</p></div><div class="sub" id="carpenter-bee-and-bumble-bee-guidance"><h3>Carpenter Bee and Bumble Bee Guidance</h3><p>Carpenter bees drill round holes in fascia, patio covers and fence wood, hovering loudly near eaves in spring. Bumble bees nest in ground cavities and old rodent burrows and are valuable pollinators. We identify which bee you have, advise on protecting wood and sealing old holes, and point honey bee swarms toward relocation rather than extermination.</p></div><div class="sub" id="cicada-killer-wasp-control"><h3>Cicada Killer Wasp Control</h3><p>Cicada killers are huge, solitary wasps that dig burrows in dry lawns and sandy soil, dragging cicadas underground for their young. They look frightening but rarely sting unless handled. Burrows near play areas and paths can be treated, and watering and thickening thin turf makes lawns less attractive for nesting.</p></div><div class="sub" id="ground-nest-and-wall-void-nest-removal"><h3>Ground Nest and Wall Void Nest Removal</h3><p>Yellow jackets nesting underground, in wall voids, or inside soffits and meter boxes are the most dangerous nests around a home, because vibration can trigger defense and indoor entry is possible. Never seal a wall void nest entrance, which can drive wasps indoors. We treat the nest directly and confirm activity has ended before sealing.</p></div><div class="sub" id="pool-patio-and-playground-wasp-control"><h3>Pool, Patio and Playground Wasp Control</h3><p>Wasps visiting pools for water, patio food and playground trash bins ruin outdoor time and sting bare feet. We find and treat nearby nests, advise on trash, drink and pet food management, and treat harborage around pool equipment, umbrellas and play structures so gatherings are safer.</p></div><div class="sub" id="bald-faced-hornet-identification"><h3>Bald-Faced Hornet Identification</h3><p>Bald-faced hornets build large grey paper nests in trees and eaves and defend them aggressively, but they are uncommon in Downey, where paper wasps and yellow jackets cause most calls. If you see a large enclosed nest, keep distance, take a photo from far away, and let us identify it before anyone climbs a ladder.</p></div></div>
+<h2>Safe Nest Treatment and Removal</h2>
 <h3>Why timing and technique matter</h3><p>Wasp nests are safest to treat when foragers are home and activity is low, typically early morning or evening, with protective equipment and products that reach the whole colony. Knocking a nest down with a hose or sealing a wall-void entrance usually makes things worse: surviving wasps become aggressive, and trapped yellow jackets may chew through drywall into living space. Our method treats first, removes second, and monitors the site until activity ends.</p><h3>After removal: preventing the next nest</h3><p>Wasps return to good nesting sites. Treating attachment points, sealing gaps in eaves and block walls, keeping trash bins closed, picking up fallen fruit and reducing outdoor food exposure all lower the odds. Recurring general pest service includes exterior web and nest checks, catching small spring nests before they become late-summer problems.</p>
-<h2>Preparing for Treatment</h2>
+<h2>Keeping Your Family Safe Before We Arrive</h2>
 <ul class="checklist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Keep children and pets indoors and away from the nest area until we clear it.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Do not spray, knock down or seal the nest before our visit; disturbed wasps are far more dangerous.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tell us about sting allergies in the household and where nests or entry holes are located.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Clear access to eaves, patio covers and block walls where nests are suspected.</span></li></ul>
 
-<h2>Wasp &amp; Hornet Control Cost in Downey</h2>
+<h2>Wasp Nest Removal Cost in Downey</h2>
 <p>Wasp nest removal pricing depends on nest location, height, species and whether the colony is inside a wall void or underground. Accessible paper wasp nests are the simplest jobs; wall-void yellow jacket colonies take more time and follow-up. We quote in writing after assessing the nest, and recurring general pest plans include exterior nest checks that prevent many emergency calls.</p>
-<h2>Wasp &amp; Hornet Control Across Downey Neighborhoods</h2>
+<h2>Wasps Around Downey Yards and Pools</h2>
 <p>We remove wasp nests across Downey, from patio covers in Orange Estates to block walls in South Downey and eaves near Furman Park and Apollo Park where trees and irrigation support large colonies. Late summer and fall bring the most aggressive yellow jacket activity around outdoor dining and trash areas, and spring is when small new nests are easiest to stop.</p>
-<div class="faq"><h2>Wasp &amp; Hornet Control Questions, Answered</h2><details><summary>How fast can you remove a yellow jacket nest in Downey?</summary><p>Nests by doors, play areas and walkways get priority, and same-day service is often available when you call early. Tell us the location and whether anyone has a sting allergy so we can schedule appropriately.</p></details><details><summary>Should I seal the hole where wasps enter my wall?</summary><p>No. Sealing a wall-void nest traps live yellow jackets that may chew through drywall into your home. The nest must be treated at the entry point first, and the hole sealed only after activity has fully stopped.</p></details><details><summary>Are wasps going to rebuild in the same spot?</summary><p>They may try, because good sites stay attractive. We treat attachment points and advise on sealing gaps, and recurring exterior service catches new nests while they are small.</p></details><details><summary>What is the difference between wasps, hornets and bees?</summary><p>Paper wasps and yellow jackets are the common stinging pests in Downey; true hornets are uncommon here. Honey bees are pollinators handled by relocation, not extermination. We identify what you have before treating.</p></details><details><summary>Is nest removal safe for my kids and pets?</summary><p>We keep people and pets clear during treatment, use targeted products, and tell you when the area is safe to use again. Nest material is removed where accessible so children and pets do not encounter it.</p></details><details><summary>When is wasp season in Downey?</summary><p>Colonies start small in spring, grow through summer, and become largest and most defensive in late summer and fall. Treating nests early, or catching them on recurring service, prevents the dangerous late-season stage.</p></details></div>
+<div class="faq"><h2>Wasp and Hornet Questions, Answered</h2><details><summary>How fast can you remove a yellow jacket nest in Downey?</summary><p>Nests by doors, play areas and walkways get priority, and same-day service is often available when you call early. Tell us the location and whether anyone has a sting allergy so we can schedule appropriately.</p></details><details><summary>Should I seal the hole where wasps enter my wall?</summary><p>No. Sealing a wall-void nest traps live yellow jackets that may chew through drywall into your home. The nest must be treated at the entry point first, and the hole sealed only after activity has fully stopped.</p></details><details><summary>Are wasps going to rebuild in the same spot?</summary><p>They may try, because good sites stay attractive. We treat attachment points and advise on sealing gaps, and recurring exterior service catches new nests while they are small.</p></details><details><summary>What is the difference between wasps, hornets and bees?</summary><p>Paper wasps and yellow jackets are the common stinging pests in Downey; true hornets are uncommon here. Honey bees are pollinators handled by relocation, not extermination. We identify what you have before treating.</p></details><details><summary>Is nest removal safe for my kids and pets?</summary><p>We keep people and pets clear during treatment, use targeted products, and tell you when the area is safe to use again. Nest material is removed where accessible so children and pets do not encounter it.</p></details><details><summary>When is wasp season in Downey?</summary><p>Colonies start small in spring, grow through summer, and become largest and most defensive in late summer and fall. Treating nests early, or catching them on recurring service, prevents the dangerous late-season stage.</p></details><details><summary>Are carpenter bees damaging my patio cover?</summary><p>Carpenter bees drill nesting holes in fascia, patio covers and fence wood, and old holes invite reuse and woodpeckers. We advise on treatment, sealing holes and protecting wood, and separate them from honey bees.</p></details><details><summary>Should I seal a wasp nest entrance in my wall?</summary><p>No. Sealing a wall void nest can drive wasps indoors. The nest should be treated directly first, and the entrance sealed only after activity has ended.</p></details></div>
 <div class="cta-band"><div><h2>Free Wasp &amp; Hornet Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>
 <h2>Related Services</h2>

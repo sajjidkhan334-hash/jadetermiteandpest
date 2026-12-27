@@ -77,6 +77,11 @@ nav.main a.call-btn svg{width:17px;height:17px}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
 .card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.micro-list{list-style:none;padding:0;margin:.7em 0 1em;display:flex;flex-wrap:wrap;gap:.35em}
+.micro-list li{margin:0}.micro-list a{display:inline-block;background:var(--mint);border:1px solid var(--line);border-radius:999px;padding:.18em .65em;font-size:.8rem;font-weight:600;text-decoration:none;color:var(--deep)}
+.micro-list a:hover{border-color:var(--jade);background:#fff}
+.card .micro-count{font-size:.85rem;font-weight:700;color:var(--jade2);margin:.4em 0 0;flex:none}
+.sub{scroll-margin-top:110px}
 /* split / termite special */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2.6em;align-items:center}
 .split img{border-radius:20px;width:100%;aspect-ratio:11/8;object-fit:cover}
@@ -263,7 +268,93 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
     "@type": "City",
     "name": "Downey"
    },
-   "url": "https://jadetermiteandpest.com/spider-control/"
+   "url": "https://jadetermiteandpest.com/spider-control/",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Spider Control services in Downey, CA",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Black Widow Control",
+       "url": "https://jadetermiteandpest.com/spider-control/#black-widow-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Brown Recluse Information",
+       "url": "https://jadetermiteandpest.com/spider-control/#brown-recluse-information"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Wolf Spider Control",
+       "url": "https://jadetermiteandpest.com/spider-control/#wolf-spider-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cellar Spider and Indoor Spider Control",
+       "url": "https://jadetermiteandpest.com/spider-control/#cellar-spider-and-indoor-spider-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Web Removal and Exterior Spider Treatment",
+       "url": "https://jadetermiteandpest.com/spider-control/#web-removal-and-exterior-spider-treatment"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Brown Widow and False Widow Spider Control",
+       "url": "https://jadetermiteandpest.com/spider-control/#brown-widow-and-false-widow-spider-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Jumping Spider and Orb Weaver Control",
+       "url": "https://jadetermiteandpest.com/spider-control/#jumping-spider-and-orb-weaver-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Sac Spider and Indoor Spider Control",
+       "url": "https://jadetermiteandpest.com/spider-control/#sac-spider-and-indoor-spider-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Garage, Patio and Eave Spider Treatment",
+       "url": "https://jadetermiteandpest.com/spider-control/#garage-patio-and-eave-spider-treatment"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Spider Egg Sac Removal and Prevention",
+       "url": "https://jadetermiteandpest.com/spider-control/#spider-egg-sac-removal-and-prevention"
+      }
+     }
+    ]
+   }
   },
   {
    "@type": "FAQPage",
@@ -314,6 +405,22 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Quarterly general pest service keeps most Downey homes comfortable, with monthly service for heavy vegetation, river-trail proximity or persistent black widow harborage. We recommend frequency after seeing your property."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are brown widow spiders dangerous?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Brown widows can bite if handled or pressed against skin, and their spiky egg sacs identify them around patio furniture and block walls. We remove webs and sacs and treat harborage so encounters are rare."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do spiders keep rebuilding webs on my patio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lights attract insects, and patio covers, eaves and fence lines give shelter. Web and egg sac removal, exterior treatment and lighting changes reduce both spiders and their food."
      }
     }
    ]
@@ -386,20 +493,20 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <section class="section"><div class="wrap"><div class="content" style="margin:0 auto">
 <p>Spiders are a fact of life in Downey yards and garages, and most are harmless helpers that eat other insects. The problem starts when webs cover patio furniture and entryways, when cellar spiders colonize bathroom corners, or when black widows settle into garage clutter, meter boxes and block-wall voids where hands reach without looking. That is when professional spider control earns its place.</p><p>Jade Termite &amp; Pest Control treats spiders as part of a system: remove webs and egg sacs, treat harborage and entry points, and reduce the insect prey that keeps spiders fed and breeding around your home. Family owned, licensed and based in Downey, we will tell you honestly which spiders are a concern, which are not, and what treatment will actually keep your home comfortable.</p>
 <figure class="svc-photo"><img src="/images/svc-spider.webp" alt="Spider web removal and treatment under the eaves of a Downey home" width="1200" height="675" loading="lazy"><figcaption>Spider Control in Downey, CA, by family owned, licensed and guaranteed Jade Termite &amp; Pest Control.</figcaption></figure>
-<div class="signs"><h2>Signs You Need Spider Control</h2><ul><li>Webs rebuilding quickly under eaves, patio covers, windows and entryways</li><li>Shiny black spiders with red markings in garages, meter boxes or woodpiles</li><li>Egg sacs tucked in corners, under furniture or along block walls</li><li>Spiders appearing indoors in bathtubs, sinks and bedroom corners</li><li>Heavy insect activity around porch lights drawing spiders to doorways</li></ul></div>
-<h2>Spider Control Services We Provide in Downey</h2>
-<p>Every property is different, so spider control is tailored after inspection. These are the specific services and situations we handle across Downey:</p>
-<div class="sub-grid"><div class="sub"><h3>Black Widow Control</h3><p>Western black widows favor dark, undisturbed spots: garage corners, storage boxes, meter and irrigation boxes, block-wall voids and patio furniture. We inspect and treat these harborages, remove webs and egg sacs, and advise on storage habits that keep hands safe. Seek medical advice promptly for any suspected bite.</p></div><div class="sub"><h3>Brown Recluse Information</h3><p>True brown recluse spiders are not established in Southern California, though look-alike spiders cause frequent alarm in Downey homes. We identify what you actually have during inspection and treat accordingly, so you get facts instead of fear.</p></div><div class="sub"><h3>Wolf Spider Control</h3><p>Large, fast wolf spiders hunt on the ground and wander indoors through door gaps, especially in fall. Perimeter treatment, door sealing and reducing yard harborage keeps them outside where they belong.</p></div><div class="sub"><h3>Cellar Spider and Indoor Spider Control</h3><p>Cellar spiders build messy webs in bathroom and garage corners and thrive on indoor insects. Interior crack-and-crevice treatment plus reducing prey insects clears them without heavy indoor spraying.</p></div><div class="sub"><h3>Web Removal and Exterior Spider Treatment</h3><p>We sweep down accessible webs and egg sacs under eaves, patio covers, windows and entryways, then treat the surfaces where spiders rebuild. Homes near Furman Park, Wilderness Park and the river trails, with heavy vegetation, benefit most from recurring exterior service.</p></div></div>
-<h2>How Our Spider Control Works</h2>
+<div class="signs"><h2>Spiders Downey Homeowners Actually See</h2><ul><li>Webs rebuilding quickly under eaves, patio covers, windows and entryways</li><li>Shiny black spiders with red markings in garages, meter boxes or woodpiles</li><li>Egg sacs tucked in corners, under furniture or along block walls</li><li>Spiders appearing indoors in bathtubs, sinks and bedroom corners</li><li>Heavy insect activity around porch lights drawing spiders to doorways</li></ul></div>
+<h2>Spider Species and Areas We Treat</h2>
+<p>Every property is different, so treatment is tailored after inspection. All 10 related services below are covered on this one page, in the situations Downey customers actually call about:</p>
+<div class="sub-grid"><div class="sub" id="black-widow-control"><h3>Black Widow Control</h3><p>Western black widows favor dark, undisturbed spots: garage corners, storage boxes, meter and irrigation boxes, block-wall voids and patio furniture. We inspect and treat these harborages, remove webs and egg sacs, and advise on storage habits that keep hands safe. Seek medical advice promptly for any suspected bite.</p></div><div class="sub" id="brown-recluse-information"><h3>Brown Recluse Information</h3><p>True brown recluse spiders are not established in Southern California, though look-alike spiders cause frequent alarm in Downey homes. We identify what you actually have during inspection and treat accordingly, so you get facts instead of fear.</p></div><div class="sub" id="wolf-spider-control"><h3>Wolf Spider Control</h3><p>Large, fast wolf spiders hunt on the ground and wander indoors through door gaps, especially in fall. Perimeter treatment, door sealing and reducing yard harborage keeps them outside where they belong.</p></div><div class="sub" id="cellar-spider-and-indoor-spider-control"><h3>Cellar Spider and Indoor Spider Control</h3><p>Cellar spiders build messy webs in bathroom and garage corners and thrive on indoor insects. Interior crack-and-crevice treatment plus reducing prey insects clears them without heavy indoor spraying.</p></div><div class="sub" id="web-removal-and-exterior-spider-treatment"><h3>Web Removal and Exterior Spider Treatment</h3><p>We sweep down accessible webs and egg sacs under eaves, patio covers, windows and entryways, then treat the surfaces where spiders rebuild. Homes near Furman Park, Wilderness Park and the river trails, with heavy vegetation, benefit most from recurring exterior service.</p></div><div class="sub" id="brown-widow-and-false-widow-spider-control"><h3>Brown Widow and False Widow Spider Control</h3><p>Brown widows are now common around Downey patio furniture, block walls, meters and garage corners, with spiky egg sacs that identify them. False widows look similar and worry homeowners. We remove webs and egg sacs, treat harborage, and show you the difference, because brown widow bites deserve respect but rarely the panic black widows cause.</p></div><div class="sub" id="jumping-spider-and-orb-weaver-control"><h3>Jumping Spider and Orb Weaver Control</h3><p>Jumping spiders hunt on sunny walls and windowsills and turn to look at you, while orb weavers build large round webs between patio posts, trees and eaves that catch faces at night. Both eat insects and are mostly a nuisance. Web removal, lighting changes and exterior treatment around doors and paths solve the problem where it bothers you.</p></div><div class="sub" id="sac-spider-and-indoor-spider-control"><h3>Sac Spider and Indoor Spider Control</h3><p>Sac spiders build small silk retreats in ceiling corners, window frames and bedding areas, and are the spiders most often blamed for unexplained indoor bites. Reducing indoor insect prey, sealing window and door gaps, and targeted treatment of corners and baseboards lowers their numbers without heavy indoor spraying.</p></div><div class="sub" id="garage-patio-and-eave-spider-treatment"><h3>Garage, Patio and Eave Spider Treatment</h3><p>Garages, patio covers, eaves and block walls are spider headquarters in Downey: shelter, insects at lights, and undisturbed corners. We sweep webs and egg sacs, treat eaves, weep screeds, meter boxes and fence lines, and advise on lighting and storage changes so webs do not rebuild within days.</p></div><div class="sub" id="spider-egg-sac-removal-and-prevention"><h3>Spider Egg Sac Removal and Prevention</h3><p>One egg sac can release hundreds of spiderlings, so crushing webs while leaving sacs behind restarts the cycle. We remove sacs from patio furniture, play equipment, garage shelving and eaves during service, then treat the harborage and the insects spiders feed on, which is what keeps numbers down between visits.</p></div></div>
+<h2>Treating Spiders and the Insects They Eat</h2>
 <h3>Treat the prey, not just the spider</h3><p>Spiders stay where food is plentiful. Porch lights drawing moths and flies, dense vegetation against stucco, and general insect pressure around foundations create a buffet that no spider-only spray will overcome. Our service combines web and egg sac removal, harborage treatment, and general pest control of prey insects, which is why recurring plans keep webs from returning week after week.</p><h3>Safety around garages and yards</h3><p>Black widow risk is mostly about surprise contact: reaching into meter boxes, moving stored items, or sliding patio furniture. Gloves for yard and garage work, shaking out stored items, and keeping clutter off garage floors reduce encounters. We treat the harborages themselves so the spiders are gone before you reach in.</p><h3>Seasonal spider patterns in Downey</h3><p>Spider pressure follows insect pressure and weather. Spring brings new webs under eaves as insects emerge, summer supports the largest populations around lights and vegetation, and fall drives wolf spiders and other hunters indoors seeking warmth and mates. Scheduling exterior treatment ahead of these peaks, rather than reacting to webs, keeps patios and entryways presentable through the seasons when Downey families live outdoors.</p>
-<h2>Preparing for Treatment</h2>
+<h2>Before Spider Service</h2>
 <ul class="checklist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Move stored items away from garage walls if you can, and wear gloves when handling long-stored boxes.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Clear patio furniture and children&#x27;s toys from treatment areas on service day.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Trim vegetation touching the house and reduce clutter along block walls between visits.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tell us where you have seen widows or heavy webbing so we inspect those spots first.</span></li></ul>
 
 <h2>Spider Control Cost in Downey</h2>
 <p>Spider control is typically included in general pest service, with starting estimates around $75 for a visit and recurring plans from about $40 a month keeping webs and prey insects down year-round. Heavy black widow harborage in garages or yards is assessed during the free inspection and quoted in writing before treatment.</p>
-<h2>Spider Control Across Downey Neighborhoods</h2>
+<h2>Spiders Around Downey Homes</h2>
 <p>We treat spiders across Downey, from North Downey homes with mature trees near Stonewood Center to South Downey yards backing the San Gabriel River trail, where vegetation and insects support large spider populations. Patio covers, block walls and garage storage are the local hot spots, and late summer through fall brings the heaviest webbing and indoor wandering.</p>
-<div class="faq"><h2>Spider Control Questions, Answered</h2><details><summary>Are black widows common in Downey?</summary><p>Yes, western black widows are common in garages, meter boxes, block walls and stored items across Downey. They are shy and bite mainly when trapped against skin. We inspect and treat harborages and remove egg sacs to reduce risk.</p></details><details><summary>Is that a brown recluse in my house?</summary><p>Almost certainly not. Brown recluse spiders are not established in Southern California. Several harmless local spiders look similar, and our inspection identifies what you have so treatment matches reality.</p></details><details><summary>Why do webs come back so fast after I clean them?</summary><p>If prey insects are plentiful and harborage is untouched, spiders rebuild within days. Professional service removes webs and egg sacs, treats rebuilding surfaces, and reduces the insects feeding the population.</p></details><details><summary>Are spider treatments safe for pets and children?</summary><p>Licensed, targeted application keeps treatments where spiders harbor, not where your family plays. We give re-entry timing, and once products are dry, yards and patios can be used normally.</p></details><details><summary>Do spiders inside mean I have another pest problem?</summary><p>Often, yes. Indoor spiders follow indoor insects, so cellar spiders in bathrooms can signal drain flies, silverfish or other prey. Our inspection checks for the underlying insect activity and treats both.</p></details><details><summary>How often should spider control be done?</summary><p>Quarterly general pest service keeps most Downey homes comfortable, with monthly service for heavy vegetation, river-trail proximity or persistent black widow harborage. We recommend frequency after seeing your property.</p></details></div>
+<div class="faq"><h2>Spider Questions, Answered</h2><details><summary>Are black widows common in Downey?</summary><p>Yes, western black widows are common in garages, meter boxes, block walls and stored items across Downey. They are shy and bite mainly when trapped against skin. We inspect and treat harborages and remove egg sacs to reduce risk.</p></details><details><summary>Is that a brown recluse in my house?</summary><p>Almost certainly not. Brown recluse spiders are not established in Southern California. Several harmless local spiders look similar, and our inspection identifies what you have so treatment matches reality.</p></details><details><summary>Why do webs come back so fast after I clean them?</summary><p>If prey insects are plentiful and harborage is untouched, spiders rebuild within days. Professional service removes webs and egg sacs, treats rebuilding surfaces, and reduces the insects feeding the population.</p></details><details><summary>Are spider treatments safe for pets and children?</summary><p>Licensed, targeted application keeps treatments where spiders harbor, not where your family plays. We give re-entry timing, and once products are dry, yards and patios can be used normally.</p></details><details><summary>Do spiders inside mean I have another pest problem?</summary><p>Often, yes. Indoor spiders follow indoor insects, so cellar spiders in bathrooms can signal drain flies, silverfish or other prey. Our inspection checks for the underlying insect activity and treats both.</p></details><details><summary>How often should spider control be done?</summary><p>Quarterly general pest service keeps most Downey homes comfortable, with monthly service for heavy vegetation, river-trail proximity or persistent black widow harborage. We recommend frequency after seeing your property.</p></details><details><summary>Are brown widow spiders dangerous?</summary><p>Brown widows can bite if handled or pressed against skin, and their spiky egg sacs identify them around patio furniture and block walls. We remove webs and sacs and treat harborage so encounters are rare.</p></details><details><summary>Why do spiders keep rebuilding webs on my patio?</summary><p>Lights attract insects, and patio covers, eaves and fence lines give shelter. Web and egg sac removal, exterior treatment and lighting changes reduce both spiders and their food.</p></details></div>
 <div class="cta-band"><div><h2>Free Spider Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>
 <h2>Related Services</h2>

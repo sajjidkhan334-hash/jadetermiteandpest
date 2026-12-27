@@ -77,6 +77,11 @@ nav.main a.call-btn svg{width:17px;height:17px}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
 .card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.micro-list{list-style:none;padding:0;margin:.7em 0 1em;display:flex;flex-wrap:wrap;gap:.35em}
+.micro-list li{margin:0}.micro-list a{display:inline-block;background:var(--mint);border:1px solid var(--line);border-radius:999px;padding:.18em .65em;font-size:.8rem;font-weight:600;text-decoration:none;color:var(--deep)}
+.micro-list a:hover{border-color:var(--jade);background:#fff}
+.card .micro-count{font-size:.85rem;font-weight:700;color:var(--jade2);margin:.4em 0 0;flex:none}
+.sub{scroll-margin-top:110px}
 /* split / termite special */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2.6em;align-items:center}
 .split img{border-radius:20px;width:100%;aspect-ratio:11/8;object-fit:cover}
@@ -263,7 +268,93 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
     "@type": "City",
     "name": "Downey"
    },
-   "url": "https://jadetermiteandpest.com/mosquito-control/"
+   "url": "https://jadetermiteandpest.com/mosquito-control/",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Mosquito Control services in Downey, CA",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Downey Mosquito Control and Yard Treatment",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#downey-mosquito-control-and-yard-treatment"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Larvicide and Breeding-Site Control",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#larvicide-and-breeding-site-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Pool and Patio Mosquito Protection",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#pool-and-patio-mosquito-protection"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Fly and House Fly Control",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#fly-and-house-fly-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seasonal Mosquito Plans",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#seasonal-mosquito-plans"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Culex Mosquito and West Nile Prevention",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#culex-mosquito-and-west-nile-prevention"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Aedes Ankle Biter Mosquito Control",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#aedes-ankle-biter-mosquito-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Green Pool and Standing Water Cleanup Guidance",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#green-pool-and-standing-water-cleanup-guidance"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Rain Barrels, Gutters and Drain Mosquito Control",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#rain-barrels-gutters-and-drain-mosquito-control"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "One-Time Event Mosquito Treatment",
+       "url": "https://jadetermiteandpest.com/mosquito-control/#one-time-event-mosquito-treatment"
+      }
+     }
+    ]
+   }
   },
   {
    "@type": "FAQPage",
@@ -322,6 +413,22 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Yes, though area-wide pressure means recurring service matters. Barrier treatment and source reduction in your yard substantially cut biting where your family spends time, even when surrounding properties are untreated."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can mosquitoes in Downey carry West Nile virus?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Culex mosquitoes in Los Angeles County can carry West Nile virus, which is why removing standing water, treating drains and green pools, and evening barrier protection matter."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "My neighbor has a green pool. What can I do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We can treat your yard and accessible standing water, and neglected pools should also be reported to the county vector control district, which can address properties you cannot enter."
      }
     }
    ]
@@ -394,20 +501,20 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <section class="section"><div class="wrap"><div class="content" style="margin:0 auto">
 <p>Downey evenings should mean patio dinners and kids in the yard, not a retreat indoors at dusk. Mosquitoes breed in standing water as small as a bottle cap: clogged gutters, plant saucers, pool covers, bird baths, irrigation puddles and the catch basins along our streets. Invasive Aedes mosquitoes, now established across Los Angeles County, bite aggressively during the day and breed in tiny containers around homes, which is why mosquito control starts with your own yard.</p><p>Jade Termite &amp; Pest Control provides mosquito yard treatment across Downey combining barrier application to vegetation where adult mosquitoes rest, larvicide for water that cannot be drained, and a breeding-site inspection that shows you exactly where mosquitoes are coming from. Family owned and licensed, we schedule recurring treatments through the warm season so protection does not lapse between backyard gatherings.</p>
 <figure class="svc-photo"><img src="/images/svc-mosquito.webp" alt="Downey patio protected by mosquito yard treatment" width="1200" height="675" loading="lazy"><figcaption>Mosquito Control in Downey, CA, by family owned, licensed and guaranteed Jade Termite &amp; Pest Control.</figcaption></figure>
-<div class="signs"><h2>Signs You Need Mosquito Control</h2><ul><li>Bites during the day, especially around ankles, suggesting Aedes mosquitoes</li><li>Mosquitoes rising from shrubs, ground cover and shaded patio corners when disturbed</li><li>Wriggling larvae in standing water in saucers, buckets, gutters or pool covers</li><li>Evenings on the patio cut short by biting, even with candles or sprays</li><li>Activity surging a week or two after rain or heavy irrigation</li></ul></div>
-<h2>Mosquito Control Services We Provide in Downey</h2>
-<p>Every property is different, so mosquito control is tailored after inspection. These are the specific services and situations we handle across Downey:</p>
-<div class="sub-grid"><div class="sub"><h3>Downey Mosquito Control and Yard Treatment</h3><p>Barrier treatment applies residual product to shrubs, ground cover, fence lines and shaded resting areas where adult mosquitoes spend the day. Applied on a recurring schedule through the season, it sharply reduces biting pressure in patios, pool areas and play spaces.</p></div><div class="sub"><h3>Larvicide and Breeding-Site Control</h3><p>Water that cannot be drained, such as ornamental ponds, catch basins and persistent low spots, can be treated with larvicide that stops mosquitoes before they fly. We identify breeding sites during inspection and treat or help you eliminate them.</p></div><div class="sub"><h3>Pool and Patio Mosquito Protection</h3><p>Pools, spas and patio covers are where Downey families feel mosquitoes most. We focus barrier treatment on surrounding vegetation and shaded structures, check pool equipment areas and covers for standing water, and time service before gatherings when you tell us dates.</p></div><div class="sub"><h3>Fly and House Fly Control</h3><p>House flies and drain flies often accompany mosquito problems around trash areas, pet waste and damp drains. We treat breeding and resting sites, advise on sanitation and screening, and include fly reduction in general pest programs for homes and businesses.</p></div><div class="sub"><h3>Seasonal Mosquito Plans</h3><p>Mosquito pressure in Downey runs from spring warm-ups through fall, peaking in summer. A seasonal plan schedules barrier treatments at intervals that keep protection continuous, rather than reacting after bites ruin a weekend.</p></div></div>
-<h2>How Our Mosquito Control Works</h2>
+<div class="signs"><h2>Why Mosquitoes Love Your Yard</h2><ul><li>Bites during the day, especially around ankles, suggesting Aedes mosquitoes</li><li>Mosquitoes rising from shrubs, ground cover and shaded patio corners when disturbed</li><li>Wriggling larvae in standing water in saucers, buckets, gutters or pool covers</li><li>Evenings on the patio cut short by biting, even with candles or sprays</li><li>Activity surging a week or two after rain or heavy irrigation</li></ul></div>
+<h2>Mosquito Services for Yards and Events</h2>
+<p>Every property is different, so treatment is tailored after inspection. All 10 related services below are covered on this one page, in the situations Downey customers actually call about:</p>
+<div class="sub-grid"><div class="sub" id="downey-mosquito-control-and-yard-treatment"><h3>Downey Mosquito Control and Yard Treatment</h3><p>Barrier treatment applies residual product to shrubs, ground cover, fence lines and shaded resting areas where adult mosquitoes spend the day. Applied on a recurring schedule through the season, it sharply reduces biting pressure in patios, pool areas and play spaces.</p></div><div class="sub" id="larvicide-and-breeding-site-control"><h3>Larvicide and Breeding-Site Control</h3><p>Water that cannot be drained, such as ornamental ponds, catch basins and persistent low spots, can be treated with larvicide that stops mosquitoes before they fly. We identify breeding sites during inspection and treat or help you eliminate them.</p></div><div class="sub" id="pool-and-patio-mosquito-protection"><h3>Pool and Patio Mosquito Protection</h3><p>Pools, spas and patio covers are where Downey families feel mosquitoes most. We focus barrier treatment on surrounding vegetation and shaded structures, check pool equipment areas and covers for standing water, and time service before gatherings when you tell us dates.</p></div><div class="sub" id="fly-and-house-fly-control"><h3>Fly and House Fly Control</h3><p>House flies and drain flies often accompany mosquito problems around trash areas, pet waste and damp drains. We treat breeding and resting sites, advise on sanitation and screening, and include fly reduction in general pest programs for homes and businesses.</p></div><div class="sub" id="seasonal-mosquito-plans"><h3>Seasonal Mosquito Plans</h3><p>Mosquito pressure in Downey runs from spring warm-ups through fall, peaking in summer. A seasonal plan schedules barrier treatments at intervals that keep protection continuous, rather than reacting after bites ruin a weekend.</p></div><div class="sub" id="culex-mosquito-and-west-nile-prevention"><h3>Culex Mosquito and West Nile Prevention</h3><p>Culex mosquitoes bite at dusk and night, breed in neglected pools, drains and standing water, and can carry West Nile virus in Los Angeles County. Prevention means removing breeding water, treating drains and green pools, and barrier protection for evening yard use. Report dead birds and neglected pools to the county vector control district as well.</p></div><div class="sub" id="aedes-ankle-biter-mosquito-control"><h3>Aedes Ankle Biter Mosquito Control</h3><p>Aedes mosquitoes bite during the day, low around ankles and legs, and breed in containers as small as a bottle cap: plant saucers, toys, buckets and clogged gutters. Downey yards with dense planting and irrigation suit them perfectly. Control combines a container-by-container source hunt, larvicide where water cannot be dumped, and barrier treatment of resting vegetation.</p></div><div class="sub" id="green-pool-and-standing-water-cleanup-guidance"><h3>Green Pool and Standing Water Cleanup Guidance</h3><p>A green, neglected pool can produce thousands of mosquitoes and affect the whole street. We treat accessible standing water, advise on draining, covering or restarting filtration, and explain when the county vector control district should be notified about a neighbor property you cannot access.</p></div><div class="sub" id="rain-barrels-gutters-and-drain-mosquito-control"><h3>Rain Barrels, Gutters and Drain Mosquito Control</h3><p>Rain barrels without screens, sagging gutters holding water, French drains and sump areas quietly breed mosquitoes out of sight. We inspect these hidden sources, treat water that cannot be removed with larvicide, and advise on screens and grading so the problem does not refill after every watering or rain.</p></div><div class="sub" id="one-time-event-mosquito-treatment"><h3>One-Time Event Mosquito Treatment</h3><p>Weddings, birthdays, pool parties and holiday weekends deserve a yard guests can enjoy. A barrier treatment one or two days before the event, plus dumping standing water and trimming resting vegetation, noticeably reduces biting for the gathering. Tell us the date when you call and we schedule around it.</p></div></div>
+<h2>Source Reduction Plus Barrier Treatment</h2>
 <h3>Source reduction: the half that matters most</h3><p>A single neglected plant saucer can produce hundreds of Aedes mosquitoes. Our inspection checks gutters, saucers, buckets, tarps, pool covers, bird baths, irrigation boxes and low spots, and we show you what to dump, drain or screen. Barrier spray without source reduction is a treadmill; together, they produce the backyard relief customers actually notice.</p><h3>How barrier treatment works</h3><p>Adult mosquitoes rest in cool, shaded vegetation during the day and emerge to bite at dawn, dusk, and for Aedes, throughout the day. Residual product applied to the undersides of leaves, shrubs and fence lines kills mosquitoes that land there, reducing the local population between visits. We avoid blooming plants where pollinators feed and apply according to label directions.</p><h3>Protecting gatherings and outdoor living</h3><p>Many Downey customers schedule mosquito service around birthdays, pool parties and holiday weekends. A barrier treatment a day or two before an event, combined with dumping standing water and trimming resting vegetation, makes a noticeable difference for guests. Tell us your dates when you book a seasonal plan and we will align visits so protection is freshest when your yard is fullest.</p>
-<h2>Preparing for Treatment</h2>
+<h2>Your Part Before Treatment</h2>
 <ul class="checklist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dump standing water from saucers, buckets, toys and tarps; refresh bird baths weekly.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Clear clogged gutters and check pool covers for puddled water.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Keep children and pets off treated vegetation until dry; we confirm timing at each visit.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tell us about upcoming gatherings so we can schedule treatment for maximum effect.</span></li></ul>
 
-<h2>Mosquito Control Cost in Downey</h2>
+<h2>Mosquito Treatment Cost in Downey</h2>
 <p>Mosquito yard treatment in the Downey area typically starts around $60 per visit, with seasonal plans priced by yard size, vegetation density and treatment frequency. Larger lots, heavy landscaping and properties near the river trails may need more intensive service. Your written quote follows a free yard inspection, and bundling mosquito service with general pest control usually saves money.</p>
-<h2>Mosquito Control Across Downey Neighborhoods</h2>
+<h2>Mosquitoes Near Downey Parks and River Trails</h2>
 <p>We treat mosquitoes across Downey, from North Downey yards near Stonewood Center to homes near Wilderness Park, Rio San Gabriel Park and the Rio Hondo trail, where vegetation and water support larger populations. South Downey properties with pools and mature landscaping are frequent seasonal-plan customers, and Aedes activity means daytime biting is now a complaint in every neighborhood.</p>
-<div class="faq"><h2>Mosquito Control Questions, Answered</h2><details><summary>How much does mosquito control cost in Downey?</summary><p>Yard treatment typically starts around $60 per visit locally. Seasonal plans depend on yard size and frequency, and bundling with general pest control usually reduces the total. Inspection is free and pricing is confirmed in writing.</p></details><details><summary>How long does a mosquito barrier treatment last?</summary><p>Barrier treatments typically reduce biting for several weeks, depending on rain, irrigation and vegetation growth. Recurring seasonal service keeps protection continuous through Downey&#x27;s long warm season.</p></details><details><summary>Why am I getting bitten during the day?</summary><p>Invasive Aedes mosquitoes bite aggressively in daytime, especially around ankles, and breed in tiny containers of standing water around homes. Source reduction in your own yard plus barrier treatment is the effective combination.</p></details><details><summary>Is mosquito treatment safe for kids, pets and pollinators?</summary><p>We apply EPA-registered products to resting vegetation according to label directions, avoid blooming plants where pollinators feed, and keep children and pets off treated areas until dry. We explain timing at every visit.</p></details><details><summary>When should I start mosquito control in Downey?</summary><p>Start in spring, before populations build, or as soon as daytime ankle bites tell you Aedes mosquitoes are active in your yard. A seasonal plan keeps barrier protection continuous through summer and fall instead of chasing bites after they start.</p></details><details><summary>What can I do between treatments?</summary><p>Dump standing water weekly, clear gutters, refresh bird baths, fix irrigation puddles and keep pool covers drained. Removing breeding sites is the single most effective step homeowners control.</p></details><details><summary>Will treatment help if my neighbors do nothing?</summary><p>Yes, though area-wide pressure means recurring service matters. Barrier treatment and source reduction in your yard substantially cut biting where your family spends time, even when surrounding properties are untreated.</p></details></div>
+<div class="faq"><h2>Mosquito Questions, Answered</h2><details><summary>How much does mosquito control cost in Downey?</summary><p>Yard treatment typically starts around $60 per visit locally. Seasonal plans depend on yard size and frequency, and bundling with general pest control usually reduces the total. Inspection is free and pricing is confirmed in writing.</p></details><details><summary>How long does a mosquito barrier treatment last?</summary><p>Barrier treatments typically reduce biting for several weeks, depending on rain, irrigation and vegetation growth. Recurring seasonal service keeps protection continuous through Downey&#x27;s long warm season.</p></details><details><summary>Why am I getting bitten during the day?</summary><p>Invasive Aedes mosquitoes bite aggressively in daytime, especially around ankles, and breed in tiny containers of standing water around homes. Source reduction in your own yard plus barrier treatment is the effective combination.</p></details><details><summary>Is mosquito treatment safe for kids, pets and pollinators?</summary><p>We apply EPA-registered products to resting vegetation according to label directions, avoid blooming plants where pollinators feed, and keep children and pets off treated areas until dry. We explain timing at every visit.</p></details><details><summary>When should I start mosquito control in Downey?</summary><p>Start in spring, before populations build, or as soon as daytime ankle bites tell you Aedes mosquitoes are active in your yard. A seasonal plan keeps barrier protection continuous through summer and fall instead of chasing bites after they start.</p></details><details><summary>What can I do between treatments?</summary><p>Dump standing water weekly, clear gutters, refresh bird baths, fix irrigation puddles and keep pool covers drained. Removing breeding sites is the single most effective step homeowners control.</p></details><details><summary>Will treatment help if my neighbors do nothing?</summary><p>Yes, though area-wide pressure means recurring service matters. Barrier treatment and source reduction in your yard substantially cut biting where your family spends time, even when surrounding properties are untreated.</p></details><details><summary>Can mosquitoes in Downey carry West Nile virus?</summary><p>Culex mosquitoes in Los Angeles County can carry West Nile virus, which is why removing standing water, treating drains and green pools, and evening barrier protection matter.</p></details><details><summary>My neighbor has a green pool. What can I do?</summary><p>We can treat your yard and accessible standing water, and neglected pools should also be reported to the county vector control district, which can address properties you cannot enter.</p></details></div>
 <div class="cta-band"><div><h2>Free Mosquito Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>
 <h2>Related Services</h2>

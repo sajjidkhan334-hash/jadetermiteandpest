@@ -177,6 +177,21 @@ table.prices td.amt{font-weight:800;color:var(--jade);white-space:nowrap}
 .page-hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}.page-hero .lead{color:#e2f2e8;text-shadow:0 1px 10px rgba(0,0,0,.4)}
 .crumbs{font-size:.9rem;margin-bottom:1em;color:#dff2e6}.crumbs a{color:#fff}
 .content{max-width:820px}
+.with-sidebar{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:2.4em;align-items:start}
+.with-sidebar .content{max-width:none;min-width:0}
+.side-cta{position:sticky;top:96px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--jade2);border-radius:16px;padding:1.4em 1.35em;box-shadow:0 10px 28px rgba(6,52,42,.08)}
+.side-cta h2{font-size:1.28rem;margin-bottom:.35em}.side-cta .price{font-weight:800;color:var(--deep);margin:.2em 0 .8em}
+.side-cta ul{list-style:none;padding:0;margin:.9em 0;display:grid;gap:.45em;font-size:.95rem}
+.side-cta ul li{display:flex;gap:.5em;align-items:flex-start}.side-cta ul svg{color:var(--jade2);margin-top:.2em}
+.side-cta .btn{display:flex;justify-content:center;width:100%;margin:.45em 0}
+.side-cta .side-links{border-top:1px solid var(--line);margin-top:1em;padding-top:.9em}
+.side-cta .side-links b{display:block;color:var(--deep);margin-bottom:.45em}
+.side-cta .side-links a{display:block;padding:.28em 0;text-decoration:none;font-weight:600}
+.uc-card{flex-direction:row;align-items:flex-start;gap:1em;padding:1.25em 1.2em}
+.uc-icon{flex:none;width:56px;height:56px;border-radius:16px;background:var(--mint);color:var(--jade);display:grid;place-items:center}
+.uc-icon svg{width:30px;height:30px}
+.uc-card .pad{padding:0}
+@media(max-width:1020px){.with-sidebar{grid-template-columns:1fr}.side-cta{display:none}}
 .content h2{margin-top:1.5em}.content h2:first-child{margin-top:0}
 .sub-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1em;margin:1.2em 0}
 .sub{background:#fff;border:1px solid var(--line);border-left:5px solid var(--jade2);border-radius:12px;padding:1.1em 1.25em}
@@ -414,22 +429,22 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 </div></div></section>
 <section class="section guides"><div class="wrap">
 <div class="guide-grid"><article class="guide-card">
-<img src="/images/svc-termite.webp" alt="Downey Termite Inspection for Home Sales: Inspector checking wood framing during a Downey termite inspection for a home sale" width="640" height="360" loading="lazy">
+<img src="/images/guide-termite-sale.webp" alt="Downey Termite Inspection for Home Sales: Termite damage holes in wood checked during a Downey home sale inspection" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
 <h3><a href="/blog/downey-termite-inspection-home-sale/">Downey Termite Inspection for Home Sales</a></h3><p class="excerpt">The escrow clock is ticking and the buyer wants a termite report. Here is what happens, what the report means, and how to keep it from delaying your sale.</p></div></article><article class="guide-card">
-<img src="/images/termite-special.webp" alt="How to Prepare for Termite Fumigation: Downey home prepared for termite fumigation treatment" width="640" height="360" loading="lazy">
+<img src="/images/guide-fumigation.webp" alt="How to Prepare for Termite Fumigation: Downey home covered by a termite fumigation tent" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
 <h3><a href="/blog/how-to-prepare-for-termite-fumigation/">How to Prepare for Termite Fumigation</a></h3><p class="excerpt">Leaving your home under a tent sounds dramatic. With the right preparation it is straightforward, and this checklist covers every step before, during and after.</p></div></article><article class="guide-card">
-<img src="/images/svc-ant.webp" alt="Why Argentine Ants Keep Coming Back: Argentine ant trail at a kitchen entry point in a Downey home" width="640" height="360" loading="lazy">
+<img src="/images/guide-ants.webp" alt="Why Argentine Ants Keep Coming Back: Argentine ant trail along a Downey kitchen counter" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
 <h3><a href="/blog/why-argentine-ants-keep-coming-back/">Why Argentine Ants Keep Coming Back</a></h3><p class="excerpt">You spray the trail, the ants vanish for a week, then they are back in the kitchen. It is the size of the colony behind the trail.</p></div></article><article class="guide-card">
-<img src="/images/svc-bed-bug.webp" alt="Bed Bug Treatment Preparation Checklist: Bed bug inspection of mattress seams and headboard in a Downey bedroom" width="640" height="360" loading="lazy">
+<img src="/images/guide-bedbug.webp" alt="Bed Bug Treatment Preparation Checklist: Bed pillows and sheets checked during bed bug preparation in Downey" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
 <h3><a href="/blog/bed-bug-treatment-preparation-checklist/">Bed Bug Treatment Preparation Checklist</a></h3><p class="excerpt">Bites at night, spots on the sheets, and a treatment booked. Preparation is the difference between solving bed bugs in weeks and chasing them for months.</p></div></article><article class="guide-card">
-<img src="/images/svc-rodent.webp" alt="Signs of Rats in Your Attic in Downey: Rodent entry points at the roofline of a Downey home being inspected" width="640" height="360" loading="lazy">
+<img src="/images/guide-rats.webp" alt="Signs of Rats in Your Attic in Downey: Attic insulation and roof framing inspected for rats in Downey" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
 <h3><a href="/blog/signs-of-rats-in-your-attic-downey/">Signs of Rats in Your Attic in Downey</a></h3><p class="excerpt">Scratching overhead at 2 a.m. is one of the most unsettling sounds in a home. In Downey it usually means roof rats, and the fix has a specific order.</p></div></article><article class="guide-card">
-<img src="/images/svc-mosquito.webp" alt="Why Mosquitoes Bite During the Day: Downey patio and yard being treated for daytime biting mosquitoes" width="640" height="360" loading="lazy">
+<img src="/images/guide-mosquito.webp" alt="Why Mosquitoes Bite During the Day: Downey backyard patio in the evening where mosquitoes bite" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
 <h3><a href="/blog/why-mosquitoes-bite-during-the-day/">Why Mosquitoes Bite During the Day</a></h3><p class="excerpt">Mosquitoes used to be a dusk problem. Now Downey homeowners get bitten at noon, around the ankles, in their own backyards.</p></div></article></div>
 </div></section>

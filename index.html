@@ -177,6 +177,21 @@ table.prices td.amt{font-weight:800;color:var(--jade);white-space:nowrap}
 .page-hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}.page-hero .lead{color:#e2f2e8;text-shadow:0 1px 10px rgba(0,0,0,.4)}
 .crumbs{font-size:.9rem;margin-bottom:1em;color:#dff2e6}.crumbs a{color:#fff}
 .content{max-width:820px}
+.with-sidebar{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:2.4em;align-items:start}
+.with-sidebar .content{max-width:none;min-width:0}
+.side-cta{position:sticky;top:96px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--jade2);border-radius:16px;padding:1.4em 1.35em;box-shadow:0 10px 28px rgba(6,52,42,.08)}
+.side-cta h2{font-size:1.28rem;margin-bottom:.35em}.side-cta .price{font-weight:800;color:var(--deep);margin:.2em 0 .8em}
+.side-cta ul{list-style:none;padding:0;margin:.9em 0;display:grid;gap:.45em;font-size:.95rem}
+.side-cta ul li{display:flex;gap:.5em;align-items:flex-start}.side-cta ul svg{color:var(--jade2);margin-top:.2em}
+.side-cta .btn{display:flex;justify-content:center;width:100%;margin:.45em 0}
+.side-cta .side-links{border-top:1px solid var(--line);margin-top:1em;padding-top:.9em}
+.side-cta .side-links b{display:block;color:var(--deep);margin-bottom:.45em}
+.side-cta .side-links a{display:block;padding:.28em 0;text-decoration:none;font-weight:600}
+.uc-card{flex-direction:row;align-items:flex-start;gap:1em;padding:1.25em 1.2em}
+.uc-icon{flex:none;width:56px;height:56px;border-radius:16px;background:var(--mint);color:var(--jade);display:grid;place-items:center}
+.uc-icon svg{width:30px;height:30px}
+.uc-card .pad{padding:0}
+@media(max-width:1020px){.with-sidebar{grid-template-columns:1fr}.side-cta{display:none}}
 .content h2{margin-top:1.5em}.content h2:first-child{margin-top:0}
 .sub-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1em;margin:1.2em 0}
 .sub{background:#fff;border:1px solid var(--line);border-left:5px solid var(--jade2);border-radius:12px;padding:1.1em 1.25em}
@@ -331,26 +346,34 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "How much does pest control cost in Downey, and is inspection free?",
+     "name": "How much does pest control cost in Downey?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Typical starting estimates run from about $75 for a general pest visit and from about $40 a month on a recurring plan. Inspections in Downey are free with no obligation, and your exact price is confirmed in writing before work begins."
+      "text": "Typical starting estimates run from about $75 for a general pest visit and from about $40 a month on a recurring plan. Your exact price is confirmed in writing before work begins."
      }
     },
     {
      "@type": "Question",
-     "name": "Are treatments safe for kids and pets, and do you offer eco or bilingual service?",
+     "name": "Is the inspection really free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. We use EPA-registered products targeted to cracks, crevices and harborages, and tell you when treated areas are dry and safe to use. Eco-conscious options and bilingual English and Spanish service are available. Before a visit, clear access to baseboards and under sinks and put pet bowls away."
+      "text": "Yes. Inspections in Downey are free with no obligation, and you get identification, options and a written price before deciding anything."
      }
     },
     {
      "@type": "Question",
-     "name": "How fast can you come out, including emergencies?",
+     "name": "Are treatments safe for kids and pets?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We are based in Downey, so same-day appointments are often available when you call early and next-day service is standard. We answer 24 hours a day, 7 days a week for urgent problems."
+      "text": "Yes. We use EPA-registered products targeted to cracks, crevices and harborages, and tell you when treated areas are dry and safe to use again."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How fast can you come out?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We are based in Downey, so same-day appointments are often available when you call early. We answer 24 hours a day, 7 days a week for urgent problems."
      }
     },
     {
@@ -358,15 +381,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
      "name": "What does your guarantee cover?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Jade is family owned, licensed and guaranteed. On recurring plans, covered pests that return between scheduled visits are re-treated at no extra charge. Terms for one-time and specialty work are explained in writing before we start."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which areas do you serve, and can you inspect before a home sale?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We serve all of Downey, from North Downey and Stonewood through Downtown and South Downey toward Imperial Highway, plus nearby Southeast Los Angeles communities on request. For home sales we provide the Wood Destroying Organism report most California buyers and lenders require."
+      "text": "On recurring plans, covered pests that return between scheduled visits are re-treated at no extra charge. Terms for one-time work are explained in writing before we start."
      }
     }
    ]
@@ -431,7 +446,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <h2>Complete Pest &amp; Termite Services for Downey Homes</h2>
 <p class="lead">One local company for every pest problem, from escrow termite inspections to kitchen ants. Pick a service for signs, methods and pricing.</p>
 <div class="grid cards"><article class="card">
-<img src="/images/card-pest-control.webp" alt="General Pest Control in Downey, CA: Monthly, quarterly and one-time pest plans for Downey homes." width="800" height="600" loading="lazy">
+<img src="/images/card-pest2.webp" alt="General Pest Control in Downey, CA: Monthly, quarterly and one-time pest plans for Downey homes." width="800" height="600" loading="lazy">
 <div class="pad"><h3><a href="/pest-control/">General Pest Control</a></h3><p>Monthly, quarterly and one-time pest plans for Downey homes.</p></div></article><article class="card">
 <img src="/images/card-termite.webp" alt="Termite Control in Downey, CA: Termite inspection, spot treatment, fumigation and escrow WDO reports." width="800" height="600" loading="lazy">
 <div class="pad"><h3><a href="/termite-control/">Termite Control</a></h3><p>Termite inspection, spot treatment, fumigation and escrow WDO reports.</p></div></article><article class="card">
@@ -439,9 +454,9 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <div class="pad"><h3><a href="/bed-bug-control/">Bed Bug Control</a></h3><p>Discreet bed bug inspection, chemical and heat treatment options.</p></div></article><article class="card">
 <img src="/images/card-rodent.webp" alt="Rodent Control in Downey, CA: Rat and mouse trapping, exclusion sealing and attic cleanup." width="800" height="600" loading="lazy">
 <div class="pad"><h3><a href="/rodent-control/">Rodent Control</a></h3><p>Rat and mouse trapping, exclusion sealing and attic cleanup.</p></div></article><article class="card">
-<img src="/images/card-ant.webp" alt="Ant Control in Downey, CA: Argentine, carpenter and fire ant colony control." width="800" height="600" loading="lazy">
+<img src="/images/card-ant2.webp" alt="Ant Control in Downey, CA: Argentine, carpenter and fire ant colony control." width="800" height="600" loading="lazy">
 <div class="pad"><h3><a href="/ant-control/">Ant Control</a></h3><p>Argentine, carpenter and fire ant colony control.</p></div></article><article class="card">
-<img src="/images/card-cockroach.webp" alt="Cockroach Control in Downey, CA: German and American cockroach treatment for homes and businesses." width="800" height="600" loading="lazy">
+<img src="/images/card-cockroach2.webp" alt="Cockroach Control in Downey, CA: German and American cockroach treatment for homes and businesses." width="800" height="600" loading="lazy">
 <div class="pad"><h3><a href="/cockroach-control/">Cockroach Control</a></h3><p>German and American cockroach treatment for homes and businesses.</p></div></article><article class="card">
 <img src="/images/card-spider.webp" alt="Spider Control in Downey, CA: Black widow treatment, web removal and perimeter protection." width="800" height="600" loading="lazy">
 <div class="pad"><h3><a href="/spider-control/">Spider Control</a></h3><p>Black widow treatment, web removal and perimeter protection.</p></div></article><article class="card">
@@ -451,7 +466,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <div class="pad"><h3><a href="/mosquito-control/">Mosquito Control</a></h3><p>Yard barrier treatment and mosquito breeding-site control.</p></div></article><article class="card">
 <img src="/images/card-flea.webp" alt="Flea Control in Downey, CA: Indoor and yard flea and tick treatment, pet coordinated." width="800" height="600" loading="lazy">
 <div class="pad"><h3><a href="/flea-control/">Flea Control</a></h3><p>Indoor and yard flea and tick treatment, pet coordinated.</p></div></article><article class="card">
-<img src="/images/card-other-pests.webp" alt="Other Pests in Downey, CA: Silverfish, earwigs, pantry pests and occasional invaders identified." width="800" height="600" loading="lazy">
+<img src="/images/card-other2.webp" alt="Other Pests in Downey, CA: Silverfish, earwigs, pantry pests and occasional invaders identified." width="800" height="600" loading="lazy">
 <div class="pad"><h3><a href="/other-pests/">Other Pests</a></h3><p>Silverfish, earwigs, pantry pests and occasional invaders identified.</p></div></article></div>
 </div></section>
 
@@ -459,26 +474,26 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p class="eyebrow">Who We Help</p>
 <h2>Pest Control for Downey Homes, Businesses and Rentals</h2>
 <p class="lead">Different buildings, different pest pressure. Pick your situation for how we handle it.</p>
-<div class="svc-grid"><article class="svc-card">
-<img src="/images/svc-cockroach.webp" alt="Restaurant Pest Control in Downey, CA" width="800" height="600" loading="lazy">
+<div class="svc-grid"><article class="svc-card uc-card">
+<span class="uc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2v20M7 2v6M4.5 2v4a2.5 2.5 0 0 0 5 0V2M17 2c-1.8 1.8-2.6 4.6-2.6 7.2 0 2 .9 2.8 2.6 2.8v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
 <div class="pad"><h3><a href="/restaurant-pest-control/">Restaurants</a></h3>
-<p>Kitchens give pests food, water and hiding places all day.</p></div></article><article class="svc-card">
-<img src="/images/svc-bed-bug.webp" alt="Apartment Pest Control in Downey, CA" width="800" height="600" loading="lazy">
+<p>Kitchens give pests food, water and hiding places all day.</p></div></article><article class="svc-card uc-card">
+<span class="uc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v17M15 9h3a1 1 0 0 1 1 1v11M3 21h18M8 7h2M8 11h2M8 15h2M11.5 7h.01M11.5 11h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
 <div class="pad"><h3><a href="/apartment-pest-control/">Apartments</a></h3>
-<p>In apartments, pests move through shared walls faster than any single tenant can stop them.</p></div></article><article class="svc-card">
-<img src="/images/svc-pest-control.webp" alt="Rental Property Pest Control in Downey, CA" width="800" height="600" loading="lazy">
+<p>In apartments, pests move through shared walls faster than any single tenant can stop them.</p></div></article><article class="svc-card uc-card">
+<span class="uc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="14" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m11.2 10.8 8.3-8.3M17 5l3 3M14.5 7.5l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
 <div class="pad"><h3><a href="/rental-property-pest-control/">Rental Properties</a></h3>
-<p>Rentals, Airbnbs and homes changing hands need pest problems solved between occupants, not discovered by the next one.</p></div></article><article class="svc-card">
-<img src="/images/svc-ant.webp" alt="School and Daycare Pest Control in Downey, CA" width="800" height="600" loading="lazy">
+<p>Rentals, Airbnbs and homes changing hands need pest problems solved between occupants, not discovered by the next one.</p></div></article><article class="svc-card uc-card">
+<span class="uc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6c-1.8-1.6-4.2-2.3-8-2.3v14c3.8 0 6.2.7 8 2.3 1.8-1.6 4.2-2.3 8-2.3v-14c-3.8 0-6.2.7-8 2.3ZM12 6v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
 <div class="pad"><h3><a href="/school-pest-control/">Schools and Daycares</a></h3>
-<p>Schools and daycares need pests controlled with the least exposure possible for children.</p></div></article><article class="svc-card">
-<img src="/images/svc-bed-bug.webp" alt="Hotel Pest Control in Downey, CA" width="800" height="600" loading="lazy">
+<p>Schools and daycares need pests controlled with the least exposure possible for children.</p></div></article><article class="svc-card uc-card">
+<span class="uc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 18v-7M3 14h18v4M3 16h18M6 11V8h5v3M21 14v-2a2 2 0 0 0-2-2h-6v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
 <div class="pad"><h3><a href="/hotel-pest-control/">Hotels</a></h3>
-<p>One bed bug review can follow a hotel for years.</p></div></article><article class="svc-card">
-<img src="/images/svc-rodent.webp" alt="Warehouse Pest Control in Downey, CA" width="800" height="600" loading="lazy">
+<p>One bed bug review can follow a hotel for years.</p></div></article><article class="svc-card uc-card">
+<span class="uc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2.5 9 4.7v9.6l-9 4.7-9-4.7V7.2ZM3 7.2l9 4.7 9-4.7M12 11.9v9.6M7.5 4.9l9 4.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
 <div class="pad"><h3><a href="/warehouse-pest-control/">Warehouses</a></h3>
-<p>Warehouses give rodents and stored-product pests shelter, food and quiet.</p></div></article><article class="svc-card">
-<img src="/images/svc-pest-control.webp" alt="Commercial Pest Control in Downey, CA" width="800" height="600" loading="lazy">
+<p>Warehouses give rodents and stored-product pests shelter, food and quiet.</p></div></article><article class="svc-card uc-card">
+<span class="uc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5 5.3 3h13.4L20 9.5M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0M5.5 12.5V21h13v-8.5M9.5 21v-5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
 <div class="pad"><h3><a href="/commercial-pest-control/">Commercial Properties</a></h3>
 <p>Offices, shops, restaurants, warehouses and managed properties along Downey&#x27;s boulevards need pest control that is documented, discreet and guaranteed.</p></div></article></div>
 </div></section>
@@ -613,7 +628,7 @@ svc.addEventListener('change',upd);size.addEventListener('change',upd);upd();
 <tr><td>Imperial Highway and South Downey</td><td>Pools and irrigation: ants, spiders, mosquitoes</td></tr>
 <tr><td>Columbia Memorial Space Center area</td><td>Postwar homes: termite inspection, sealing</td></tr>
 </tbody></table></div></div></section>
-<section class="section alt"><div class="wrap"><div class="content"><div class="faq"><h2>Pest Control Questions, Answered</h2><details><summary>How much does pest control cost in Downey, and is inspection free?</summary><p>Typical starting estimates run from about $75 for a general pest visit and from about $40 a month on a recurring plan. Inspections in Downey are free with no obligation, and your exact price is confirmed in writing before work begins.</p></details><details><summary>Are treatments safe for kids and pets, and do you offer eco or bilingual service?</summary><p>Yes. We use EPA-registered products targeted to cracks, crevices and harborages, and tell you when treated areas are dry and safe to use. Eco-conscious options and bilingual English and Spanish service are available. Before a visit, clear access to baseboards and under sinks and put pet bowls away.</p></details><details><summary>How fast can you come out, including emergencies?</summary><p>We are based in Downey, so same-day appointments are often available when you call early and next-day service is standard. We answer 24 hours a day, 7 days a week for urgent problems.</p></details><details><summary>What does your guarantee cover?</summary><p>Jade is family owned, licensed and guaranteed. On recurring plans, covered pests that return between scheduled visits are re-treated at no extra charge. Terms for one-time and specialty work are explained in writing before we start.</p></details><details><summary>Which areas do you serve, and can you inspect before a home sale?</summary><p>We serve all of Downey, from North Downey and Stonewood through Downtown and South Downey toward Imperial Highway, plus nearby Southeast Los Angeles communities on request. For home sales we provide the Wood Destroying Organism report most California buyers and lenders require.</p></details></div></div></div></section>
+<section class="section alt"><div class="wrap"><div class="content"><div class="faq"><h2>Pest Control Questions, Answered</h2><details><summary>How much does pest control cost in Downey?</summary><p>Typical starting estimates run from about $75 for a general pest visit and from about $40 a month on a recurring plan. Your exact price is confirmed in writing before work begins.</p></details><details><summary>Is the inspection really free?</summary><p>Yes. Inspections in Downey are free with no obligation, and you get identification, options and a written price before deciding anything.</p></details><details><summary>Are treatments safe for kids and pets?</summary><p>Yes. We use EPA-registered products targeted to cracks, crevices and harborages, and tell you when treated areas are dry and safe to use again.</p></details><details><summary>How fast can you come out?</summary><p>We are based in Downey, so same-day appointments are often available when you call early. We answer 24 hours a day, 7 days a week for urgent problems.</p></details><details><summary>What does your guarantee cover?</summary><p>On recurring plans, covered pests that return between scheduled visits are re-treated at no extra charge. Terms for one-time work are explained in writing before we start.</p></details></div></div></div></section>
 
 </main>
 <footer class="site"><div class="wrap">

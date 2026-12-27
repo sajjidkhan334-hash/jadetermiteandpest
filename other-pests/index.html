@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -648,6 +651,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p>Most occasional invaders are handled within general pest service, typically starting around $75 a visit or from about $40 a month on recurring plans that keep perimeter protection in place. Specialty problems like active powderpost beetles or widespread fabric pest infestation are quoted after inspection. You receive a written price before work begins, and identification is part of the free inspection.</p>
 <h2>Seasonal Pests Across Downey</h2>
 <p>We handle these pests across Downey, from river-trail neighborhoods near Wilderness Park and Rio San Gabriel Park, where vegetation pushes invaders indoors after rain, to older homes near Downtown with damp bathrooms and storage that attract silverfish and carpet beetles. Seasonal patterns matter here: fall brings crickets and stink bugs, rain brings earwigs and millipedes, and warm months bring pantry pest surges.</p>
+<h2>Professional Other Pests Service, Inspection and Treatment</h2><p>As a Downey pest control company, we handle other pests inspection, treatment and removal as one accountable service: identify the pest correctly, treat where it lives and travels, seal or correct what invited it, and follow up on schedule. Local, professional and affordable, with free inspection, eco-conscious options where they will do the job, and guaranteed re-service on recurring plans.</p>
 <div class="faq"><h2>Other Pest Questions, Answered</h2><details><summary>What is this bug in my bathroom?</summary><p>Silverfish, drain flies, earwigs and carpet beetles are the usual Downey bathroom finds, each with a different source. Save a specimen or photo and our free inspection identifies it, then targets the moisture or harborage sustaining it.</p></details><details><summary>Are silverfish damaging my home?</summary><p>Silverfish feed on paper, glue, fabrics and starchy materials and can damage books, documents and stored clothing over time. Moisture reduction plus harborage treatment protects your belongings and stops the population.</p></details><details><summary>How do pantry moths get into sealed food?</summary><p>They often arrive in already-infested goods from stores, then spread to other stored foods, pet food and bird seed. Source removal, thorough cleaning and crack treatment stop reinfestation; simply throwing out one bag rarely does.</p></details><details><summary>Is it carpet beetles or bed bugs?</summary><p>Carpet beetle larvae damage fabrics and shed skins in closets and along baseboards, and their hairs can irritate skin, mimicking bites. Bed bugs harbor in mattresses and bite at night. Inspection distinguishes them so you pay for the right treatment.</p></details><details><summary>Do earwigs and pillbugs need treatment?</summary><p>They are mostly nuisances that wander in after rain and watering. Perimeter treatment and reducing mulch and moisture against the house usually resolves them within general pest service.</p></details><details><summary>Can you treat pests not listed here?</summary><p>Very likely. Downey homes see a wide range of occasional invaders, and identification is part of our free inspection. Call us, describe what you are finding, and we will tell you honestly whether and how we can help.</p></details><details><summary>Is it a mole or a gopher damaging my Downey lawn?</summary><p>In Southern California, crescent-shaped mounds with a plugged hole usually mean pocket gophers, while shallow raised surface tunnels point to moles. The treatment is different for each, so identification comes first. Describe the damage when you call and we will tell you honestly what it sounds like and the right next step.</p></details><details><summary>How do I get rid of ground squirrels in my Downey yard?</summary><p>Ground squirrels burrow along walls, slopes and trail edges and can undermine patios and chew irrigation lines. Removal must follow California rules for wildlife, so the first step is confirming the animal and where the burrows are. Call us and we will confirm whether we can take it on or direct you to a specialist.</p></details><details><summary>Are the tiny flies in my kitchen drain flies or fruit flies?</summary><p>Drain flies breed in sink and shower drain slime, fruit flies around produce and recycling, and fungus gnats in houseplant soil. Identification finds the source, which is what actually ends them.</p></details><details><summary>Can you remove raccoons, skunks or bats?</summary><p>Wildlife removal needs licensed specialists and bats are protected, so we help identify the animal from signs, point you to the right help, and seal pest entry points once the animal is out.</p></details></div>
 <div class="cta-band"><div><h2>Free Other Pests Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>

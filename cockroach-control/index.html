@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -560,6 +563,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p>Cockroach treatment pricing depends on species, infestation level and whether follow-up visits or adjoining units are involved. Light American roach problems may fit within general pest service, typically starting around $75 a visit, while established German cockroach infestations are quoted as a program with follow-ups included. Inspection is free and your written quote comes before work begins.</p>
 <h2>Cockroaches in Downey Homes and Businesses</h2>
 <p>We treat cockroaches across Downey, from apartment communities near Stonewood Center and Downtown to single-family homes in North and South Downey where American roaches come up through drains after rain. Older plumbing, garage storage and warm kitchen appliances are the local pattern, and businesses along Firestone and Lakewood boulevards rely on scheduled service to stay inspection-ready.</p>
+<h2>Your Local Cockroach Control Exterminator in Downey</h2><p>When you search for cockroach control near you, what you actually need is a local pest control company that answers the phone, inspects for free, and explains treatment, removal and prevention in plain language. Jade is a professional, locally owned exterminator in Downey: licensed, guaranteed, bilingual, with eco-conscious options and affordable written pricing confirmed before work begins, never a surprise bill after.</p>
 <div class="faq"><h2>Cockroach Questions, Answered</h2><details><summary>How long does it take to get rid of German cockroaches?</summary><p>Most infestations need an initial treatment plus follow-ups over several weeks, timed to egg hatching. Light problems clear faster; heavy ones take longer. You should see steady decline between visits, and we adjust bait placement based on monitoring.</p></details><details><summary>Are cockroach treatments safe for children and pets?</summary><p>Gel baits are placed in cracks and harborages out of reach, and targeted treatments avoid food surfaces. We give re-entry guidance for your home, and once products are dry, normal kitchen use can resume.</p></details><details><summary>Why do I see big roaches after rain?</summary><p>American cockroaches live in drains, sewers and damp outdoor areas and get pushed inside by rain and plumbing changes. Sealing pipe gaps, treating garages and entry points, and addressing drain harborage stops the pattern.</p></details><details><summary>Do I need to empty my kitchen cabinets?</summary><p>For German cockroach treatment, clearing under-sink areas and heavily affected cabinets helps us treat harborages properly. We will tell you exactly what to move during inspection rather than asking you to empty everything.</p></details><details><summary>Can roaches spread between apartments?</summary><p>Yes, through wall voids, plumbing chases and shared corridors. That is why we recommend inspecting adjoining units in multi-unit buildings and treating in sequence, so the problem does not simply move next door and return.</p></details><details><summary>What should I stop doing before treatment?</summary><p>Stop foggers and repellent sprays, which scatter roaches and contaminate professional bait. Keep counters wiped, fix drips if you can, and leave droppings and egg cases for us to see during inspection; they show us where roaches live.</p></details><details><summary>Why do large roaches come up through my drains?</summary><p>American, Oriental and Turkestan roaches travel from sewers, drains and damp outdoor harborage, especially after rain. Drain treatment, covers, dry traps and sealing entry gaps stop the route.</p></details><details><summary>Why do roaches return after one spray?</summary><p>Egg cases protect the next generation, and German roaches breed fast indoors. Gel bait, growth regulators, vacuuming harborages and timed follow-up break the breeding cycle.</p></details><details><summary>How can I tell German from American cockroaches?</summary><p>German cockroaches are small and breed indoors in kitchens and bathrooms. American cockroaches are large and usually enter from garages, drains and damp outdoor areas. The treatment is different, so identification matters.</p></details></div>
 <div class="cta-band"><div><h2>Free Cockroach Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>

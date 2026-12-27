@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -600,6 +603,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p>Termite treatment in the Downey area typically starts around $500 for localized work, while whole-structure fumigation and extensive subterranean treatment cost more depending on home size, construction and infestation extent. Inspections for homeowners are free, and escrow reports are quoted up front. The final price is confirmed in writing after inspection; we never quote termite work blind over the phone because species and extent change everything.</p>
 <h2>Termites in Downey Neighborhoods</h2>
 <p>We inspect and treat termites across Downey, from North Downey homes near Stonewood Center to South Downey streets off Imperial Highway and older ranch homes near Furman Park and Apollo Park. Postwar framing, stucco exteriors, patio covers and wood fences touching the house are the local pattern we see again and again, and swarm season after warm rains brings calls from every part of town.</p>
+<h2>Professional Termite Control Service, Inspection and Treatment</h2><p>As a Downey pest control company, we handle termite control inspection, treatment and removal as one accountable service: identify the pest correctly, treat where it lives and travels, seal or correct what invited it, and follow up on schedule. Local, professional and affordable, with free inspection, eco-conscious options where they will do the job, and guaranteed re-service on recurring plans.</p>
 <div class="faq"><h2>Termite Questions Downey Homeowners Ask</h2><details><summary>How do I know if I have drywood or subterranean termites?</summary><p>Drywood termites leave hard, sand-like frass pellets and live inside dry wood above ground. Subterranean termites build mud tubes from soil and favor damp areas. A licensed inspection confirms the species, which determines the right treatment.</p></details><details><summary>How much does termite treatment cost in Downey?</summary><p>Localized treatment typically starts around $500 locally. Fumigation and extensive subterranean work cost more based on home size and infestation extent. Inspections are free for homeowners, and your written quote comes before any commitment.</p></details><details><summary>How long does fumigation take?</summary><p>Plan on being out of the home for about 48 hours, including treatment, aeration and clearance testing before re-entry. We provide a preparation checklist, sealed bags for food and medicine, and coordinate utility shut-offs with you.</p></details><details><summary>Can termites come back after treatment?</summary><p>Yes, new colonies can move in over time, especially drywood swarmers landing on eaves and fascia. That is why we recommend periodic re-inspection, prompt repair of leaks and damaged wood, and keeping soil and mulch away from siding.</p></details><details><summary>Do I need a termite inspection to sell my Downey home?</summary><p>Most buyers and lenders require a Wood Destroying Organism report in California. We perform escrow inspections, document findings clearly, and can complete required treatment so the transaction stays on schedule.</p></details><details><summary>Are termite treatments safe for my family and pets?</summary><p>Licensed application and strict re-entry rules keep treatments safe. Spot and soil treatments have short re-entry times once dry; fumigation requires vacating until clearance testing confirms the home is safe. We explain timing in writing for your specific job.</p></details><details><summary>How often should a Downey home have a termite inspection?</summary><p>Once a year is sensible for postwar homes with wood fences, patio covers and mature trees, and always before selling. Early findings are cheaper than fumigation or wood repair.</p></details><details><summary>What is the difference between Section 1 and Section 2 on a termite report?</summary><p>Section 1 is active infestation or damage needing correction. Section 2 is conditions likely to lead to infestation, such as moisture or wood touching soil. We explain and price each part separately.</p></details><details><summary>What is a WDO clearance letter, and when do I get one?</summary><p>A WDO clearance letter confirms that the termite and wood-destroying findings required for correction in your escrow report have been treated or repaired as documented. You receive it after the required work is completed and verified, so your agent and lender can close the file. The original WDO report records the findings; the clearance letter records that they were addressed.</p></details></div>
 <div class="cta-band"><div><h2>Free Termite Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>

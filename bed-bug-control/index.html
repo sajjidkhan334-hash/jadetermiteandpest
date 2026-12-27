@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -568,6 +571,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p>Bed bug treatment in the Downey area typically starts around $650, with chemical programs commonly ranging from about $725 to $925 and heat treatment from about $2,200 to $2,600 depending on home size and infestation extent. Apartments and single-room treatments can cost less. Your final quote follows inspection, because the number of rooms affected changes the price more than anything else.</p>
 <h2>Bed Bugs Across Downey</h2>
 <p>We treat bed bugs in single-family homes from North Downey to South Downey, and in apartments and rentals near Downtown, Stonewood Center and the Firestone and Florence corridors. Travel through Los Angeles-area hotels, visiting family, and secondhand furniture are the introduction routes we hear most, and early treatment keeps a one-room problem from becoming a whole-home one.</p>
+<h2>Your Local Bed Bug Control Exterminator in Downey</h2><p>When you search for bed bug control near you, what you actually need is a local pest control company that answers the phone, inspects for free, and explains treatment, removal and prevention in plain language. Jade is a professional, locally owned exterminator in Downey: licensed, guaranteed, bilingual, with eco-conscious options and affordable written pricing confirmed before work begins, never a surprise bill after.</p>
 <div class="faq"><h2>Bed Bug Questions, Answered Honestly</h2><details><summary>How much does bed bug treatment cost in Downey?</summary><p>Treatment typically starts around $650 locally. Chemical programs commonly run about $725 to $925, and heat treatment about $2,200 to $2,600, depending on size and extent. Inspection confirms the exact quote before work begins.</p></details><details><summary>Can I get rid of bed bugs myself?</summary><p>DIY foggers and sprays usually scatter bed bugs deeper into walls and neighboring rooms without killing eggs. Professional treatment targets harborages, includes follow-ups timed to hatching, and comes with preparation guidance that makes the difference.</p></details><details><summary>How long until I can sleep in my bed again?</summary><p>With chemical treatment, usually the same night once products are dry, following your technician&#x27;s guidance. Heat treatment is typically a single day, with re-entry once rooms cool and we clear the home. We confirm timing for your job in writing.</p></details><details><summary>Do I have to throw away my mattress?</summary><p>Usually not. Mattresses and box springs can often be treated and protected with encasements. Heavily infested or damaged items may be worth discarding, and we will show you what we find so you can decide with evidence.</p></details><details><summary>Will bed bugs spread to other rooms?</summary><p>They can, especially if infested bedding or furniture is moved, or if a heavy infestation pushes bugs to seek new hosts. Early treatment and careful preparation keep the problem contained to the rooms where it started.</p></details><details><summary>Are bed bug treatments safe for children and pets?</summary><p>Licensed technicians apply EPA-registered products to harborages, not sleeping surfaces, and heat treatment uses no chemical residue at all. We give clear re-entry timing and preparation steps so your family and pets stay safe.</p></details><details><summary>Do mattress encasements stop bed bugs?</summary><p>Encasements trap remaining bugs inside the mattress and remove hiding seams, making inspection easier. They protect after treatment but do not replace treatment of the room.</p></details><details><summary>Can you treat a vacation rental between guests?</summary><p>Yes, and we prioritize turnaround timing. Inspection maps the activity, treatment is discreet, and we tell you honestly if the unit should stay closed until follow-up is complete.</p></details><details><summary>Should I choose heat or chemical bed bug treatment?</summary><p>Heat suits widespread activity and fast turnaround in one visit. A chemical program suits contained infestations and uses follow-up visits timed to egg hatching. Inspection first decides which method fits your home and budget.</p></details></div>
 <div class="cta-band"><div><h2>Free Bed Bug Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>

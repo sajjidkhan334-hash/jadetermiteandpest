@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -430,30 +433,24 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <section class="section guides"><div class="wrap">
 <div class="content" style="margin:0 0 1.6em;max-width:none"><p>These guides come from real calls across Downey: escrow termite reports in North Downey, Argentine ant trails in South Downey kitchens, bed bug preparation in Downtown apartments, roof rats near the river trails, and daytime mosquito bites in yards from Orange Estates to the Stonewood area. Each guide explains the problem in plain language, what you can do yourself, what needs a licensed technician, and when to call. No scare tactics and no invented claims, just the same honest advice we give at the kitchen table.</p></div>
 <div class="guide-grid"><article class="guide-card">
-<a href="/blog/downey-termite-inspection-home-sale/" tabindex="-1" aria-hidden="true"><img src="/images/svc-termite.webp" alt="Downey Termite Inspection for Home Sales: Inspector checking wood framing during a Downey termite inspection for a home sale" width="640" height="360" loading="lazy"></a>
+<img src="/images/svc-termite.webp" alt="Downey Termite Inspection for Home Sales: Inspector checking wood framing during a Downey termite inspection for a home sale" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 5 min read</p>
-<h3><a href="/blog/downey-termite-inspection-home-sale/">Downey Termite Inspection for Home Sales</a></h3><p class="excerpt">The escrow clock is ticking and the buyer wants a termite report. Here is what actually happens, what the report means, and how to keep it from delaying your sale.</p>
-<a class="more" href="/blog/downey-termite-inspection-home-sale/">Read the guide &rarr;</a></div></article><article class="guide-card">
-<a href="/blog/how-to-prepare-for-termite-fumigation/" tabindex="-1" aria-hidden="true"><img src="/images/termite-special.webp" alt="How to Prepare for Termite Fumigation: Downey home prepared for termite fumigation treatment" width="640" height="360" loading="lazy"></a>
+<h3><a href="/blog/downey-termite-inspection-home-sale/">Downey Termite Inspection for Home Sales</a></h3><p class="excerpt">The escrow clock is ticking and the buyer wants a termite report. Here is what actually happens, what the report means, and how to keep it from delaying your sale.</p></div></article><article class="guide-card">
+<img src="/images/termite-special.webp" alt="How to Prepare for Termite Fumigation: Downey home prepared for termite fumigation treatment" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 4 min read</p>
-<h3><a href="/blog/how-to-prepare-for-termite-fumigation/">How to Prepare for Termite Fumigation</a></h3><p class="excerpt">Leaving your home under a tent sounds dramatic. With the right preparation it is straightforward, and this checklist covers every step before, during and after.</p>
-<a class="more" href="/blog/how-to-prepare-for-termite-fumigation/">Read the guide &rarr;</a></div></article><article class="guide-card">
-<a href="/blog/why-argentine-ants-keep-coming-back/" tabindex="-1" aria-hidden="true"><img src="/images/svc-ant.webp" alt="Why Argentine Ants Keep Coming Back: Argentine ant trail at a kitchen entry point in a Downey home" width="640" height="360" loading="lazy"></a>
+<h3><a href="/blog/how-to-prepare-for-termite-fumigation/">How to Prepare for Termite Fumigation</a></h3><p class="excerpt">Leaving your home under a tent sounds dramatic. With the right preparation it is straightforward, and this checklist covers every step before, during and after.</p></div></article><article class="guide-card">
+<img src="/images/svc-ant.webp" alt="Why Argentine Ants Keep Coming Back: Argentine ant trail at a kitchen entry point in a Downey home" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 4 min read</p>
-<h3><a href="/blog/why-argentine-ants-keep-coming-back/">Why Argentine Ants Keep Coming Back</a></h3><p class="excerpt">You spray the trail, the ants vanish for a week, then they are back in the kitchen. The problem is not your spray. It is the size of the colony behind the trail.</p>
-<a class="more" href="/blog/why-argentine-ants-keep-coming-back/">Read the guide &rarr;</a></div></article><article class="guide-card">
-<a href="/blog/bed-bug-treatment-preparation-checklist/" tabindex="-1" aria-hidden="true"><img src="/images/svc-bed-bug.webp" alt="Bed Bug Treatment Preparation Checklist: Bed bug inspection of mattress seams and headboard in a Downey bedroom" width="640" height="360" loading="lazy"></a>
+<h3><a href="/blog/why-argentine-ants-keep-coming-back/">Why Argentine Ants Keep Coming Back</a></h3><p class="excerpt">You spray the trail, the ants vanish for a week, then they are back in the kitchen. The problem is not your spray. It is the size of the colony behind the trail.</p></div></article><article class="guide-card">
+<img src="/images/svc-bed-bug.webp" alt="Bed Bug Treatment Preparation Checklist: Bed bug inspection of mattress seams and headboard in a Downey bedroom" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
-<h3><a href="/blog/bed-bug-treatment-preparation-checklist/">Bed Bug Treatment Preparation Checklist</a></h3><p class="excerpt">Bites at night, spots on the sheets, and a treatment booked. Preparation is the difference between solving bed bugs in weeks and chasing them for months.</p>
-<a class="more" href="/blog/bed-bug-treatment-preparation-checklist/">Read the guide &rarr;</a></div></article><article class="guide-card">
-<a href="/blog/signs-of-rats-in-your-attic-downey/" tabindex="-1" aria-hidden="true"><img src="/images/svc-rodent.webp" alt="Signs of Rats in Your Attic in Downey: Rodent entry points at the roofline of a Downey home being inspected" width="640" height="360" loading="lazy"></a>
+<h3><a href="/blog/bed-bug-treatment-preparation-checklist/">Bed Bug Treatment Preparation Checklist</a></h3><p class="excerpt">Bites at night, spots on the sheets, and a treatment booked. Preparation is the difference between solving bed bugs in weeks and chasing them for months.</p></div></article><article class="guide-card">
+<img src="/images/svc-rodent.webp" alt="Signs of Rats in Your Attic in Downey: Rodent entry points at the roofline of a Downey home being inspected" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
-<h3><a href="/blog/signs-of-rats-in-your-attic-downey/">Signs of Rats in Your Attic in Downey</a></h3><p class="excerpt">Scratching overhead at 2 a.m. is one of the most unsettling sounds in a home. In Downey it usually means roof rats, and the fix has a specific order.</p>
-<a class="more" href="/blog/signs-of-rats-in-your-attic-downey/">Read the guide &rarr;</a></div></article><article class="guide-card">
-<a href="/blog/why-mosquitoes-bite-during-the-day/" tabindex="-1" aria-hidden="true"><img src="/images/svc-mosquito.webp" alt="Why Mosquitoes Bite During the Day: Downey patio and yard being treated for daytime biting mosquitoes" width="640" height="360" loading="lazy"></a>
+<h3><a href="/blog/signs-of-rats-in-your-attic-downey/">Signs of Rats in Your Attic in Downey</a></h3><p class="excerpt">Scratching overhead at 2 a.m. is one of the most unsettling sounds in a home. In Downey it usually means roof rats, and the fix has a specific order.</p></div></article><article class="guide-card">
+<img src="/images/svc-mosquito.webp" alt="Why Mosquitoes Bite During the Day: Downey patio and yard being treated for daytime biting mosquitoes" width="640" height="360" loading="lazy">
 <div class="pad"><p class="gmeta">Dec 27, 2026 &middot; 3 min read</p>
-<h3><a href="/blog/why-mosquitoes-bite-during-the-day/">Why Mosquitoes Bite During the Day</a></h3><p class="excerpt">Mosquitoes used to be a dusk problem. Now Downey homeowners get bitten at noon, around the ankles, in their own backyards. There is a specific reason.</p>
-<a class="more" href="/blog/why-mosquitoes-bite-during-the-day/">Read the guide &rarr;</a></div></article></div>
+<h3><a href="/blog/why-mosquitoes-bite-during-the-day/">Why Mosquitoes Bite During the Day</a></h3><p class="excerpt">Mosquitoes used to be a dusk problem. Now Downey homeowners get bitten at noon, around the ankles, in their own backyards. There is a specific reason.</p></div></article></div>
 <div class="faq"><h2>Questions Before You Read</h2><details><summary>Which guide should I read first?</summary><p>Start with the problem you are seeing: frass pellets or a home sale means the termite guides, trails in the kitchen means Argentine ants, bites after travel means bed bug preparation, scratching overhead means attic rats, and daytime bites in the yard means mosquitoes. Each guide ends with when to call for a free inspection.</p></details><details><summary>Can I solve these problems myself?</summary><p>Sometimes, and the guides say honestly where DIY helps: sanitation, sealing, moisture correction and preparation. Where colonies, escrow reports, fumigation or exclusion work are involved, licensed treatment is the safer and usually cheaper path in the end.</p></details><details><summary>How much does treatment cost after reading a guide?</summary><p>Typical Downey starting estimates are published on our homepage, from about $75 for general pest service and around $500 for localized termite work. Your exact price is confirmed in writing after a free inspection, before any work begins.</p></details></div>
 <div class="cta-band"><div><h2>Not Sure What You Are Dealing With?</h2><p>Free inspection across Downey. Family owned, licensed and guaranteed, open 24 hours, 7 days a week.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>

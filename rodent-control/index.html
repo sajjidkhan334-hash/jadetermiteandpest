@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -576,6 +579,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p>Rodent pricing depends on species, infestation size, how many entry points need sealing, and whether attic cleanup is required, so honest pricing follows inspection rather than a phone guess. Trapping-only programs cost less up front; trapping plus full exclusion costs more once and prevents repeat infestations. Your written quote separates each part so you can see exactly what you are paying for.</p>
 <h2>Rodents in Downey Neighborhoods</h2>
 <p>We handle rodent problems across Downey, from homes backing the Rio Hondo and San Gabriel river trails to dense blocks near Downtown and Stonewood Center. Mature fruit trees, block-wall fences, patio covers and older garage doors are the local pattern, and activity rises when nights cool and rodents seek warm attics. Knowing how roof rats move through Downey neighborhoods shapes where we trap and what we seal first.</p>
+<h2>Affordable Local Rodent Control Help Near You</h2><p>Looking for an exterminator near you for rodent control in Downey? Jade is family owned and based right here, open 24 hours, 7 days a week, with same-day appointments often available. Every job starts with a free inspection and an honest written quote, so professional treatment, removal and prevention stay affordable and eco-conscious, with no contract you do not want.</p>
 <div class="faq"><h2>Rodent Questions, Answered</h2><details><summary>How do rats get into my attic?</summary><p>Roof rats climb fences, trees and utility lines, then enter through roofline gaps, damaged vent screens and openings around pipes. A half-inch gap is enough. Our inspection finds and seals those entry points after trapping the animals inside.</p></details><details><summary>Is rodent poison safe around my pets?</summary><p>Poison carries real risks to pets and wildlife and can leave dead rodents in walls. We favor trapping and exclusion, and if bait is ever appropriate, we use secured stations and explain placement and risks clearly first.</p></details><details><summary>How long does rodent control take?</summary><p>Trapping typically runs over several visits across two to four weeks, depending on population size. Exclusion sealing can often be completed in one visit. We confirm the schedule after inspection and adjust based on trap results.</p></details><details><summary>Can rodents damage my home?</summary><p>Yes. Rodents gnaw wiring, which is a fire risk, contaminate insulation with droppings and urine, and chew stored goods and structural wood. Early removal and sealing prevent the expensive secondary damage.</p></details><details><summary>Do you clean up droppings and contaminated insulation?</summary><p>Yes. After rodents are out and entry points sealed, we remove contaminated material, sanitize affected attic areas and advise on insulation replacement where needed, so odors and attractants do not invite the next infestation.</p></details><details><summary>Will rodents come back after exclusion?</summary><p>Properly sealed homes stay rodent-free far longer than poison-only treatments, and our exclusion work is guaranteed. Keeping fruit picked up, pet food sealed and branches trimmed off the roof helps maintain the result.</p></details><details><summary>Is it rats, mice or gophers damaging my property?</summary><p>Attic noise and droppings usually mean roof rats, small droppings in pantries mean house mice, and crescent soil mounds in the lawn mean pocket gophers. Each needs a different answer, so identification comes first.</p></details><details><summary>Are bait stations safe around children and pets?</summary><p>Tamper-resistant stations are placed where rodents travel and children and pets cannot reach the bait, and we explain every placement. Trapping and exclusion are used where they fit better.</p></details><details><summary>Why is rodent exclusion needed after trapping?</summary><p>Trapping removes current rodents, but open eave gaps, vent screens and garage seals invite replacements. Exclusion sealing closes those routes so the problem does not restart.</p></details></div>
 <div class="cta-band"><div><h2>Free Rodent Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>

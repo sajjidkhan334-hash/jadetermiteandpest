@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -560,6 +563,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p>Wasp nest removal pricing depends on nest location, height, species and whether the colony is inside a wall void or underground. Accessible paper wasp nests are the simplest jobs; wall-void yellow jacket colonies take more time and follow-up. We quote in writing after assessing the nest, and recurring general pest plans include exterior nest checks that prevent many emergency calls.</p>
 <h2>Wasps Around Downey Yards and Pools</h2>
 <p>We remove wasp nests across Downey, from patio covers in Orange Estates to block walls in South Downey and eaves near Furman Park and Apollo Park where trees and irrigation support large colonies. Late summer and fall bring the most aggressive yellow jacket activity around outdoor dining and trash areas, and spring is when small new nests are easiest to stop.</p>
+<h2>Affordable Local Wasp &amp; Hornet Control Help Near You</h2><p>Looking for an exterminator near you for wasp &amp; hornet control in Downey? Jade is family owned and based right here, open 24 hours, 7 days a week, with same-day appointments often available. Every job starts with a free inspection and an honest written quote, so professional treatment, removal and prevention stay affordable and eco-conscious, with no contract you do not want.</p>
 <div class="faq"><h2>Wasp and Hornet Questions, Answered</h2><details><summary>How fast can you remove a yellow jacket nest in Downey?</summary><p>Nests by doors, play areas and walkways get priority, and same-day service is often available when you call early. Tell us the location and whether anyone has a sting allergy so we can schedule appropriately.</p></details><details><summary>Should I seal the hole where wasps enter my wall?</summary><p>No. Sealing a wall-void nest traps live yellow jackets that may chew through drywall into your home. The nest must be treated at the entry point first, and the hole sealed only after activity has fully stopped.</p></details><details><summary>Are wasps going to rebuild in the same spot?</summary><p>They may try, because good sites stay attractive. We treat attachment points and advise on sealing gaps, and recurring exterior service catches new nests while they are small.</p></details><details><summary>What is the difference between wasps, hornets and bees?</summary><p>Paper wasps and yellow jackets are the common stinging pests in Downey; true hornets are uncommon here. Honey bees are pollinators handled by relocation, not extermination. We identify what you have before treating.</p></details><details><summary>Is nest removal safe for my kids and pets?</summary><p>We keep people and pets clear during treatment, use targeted products, and tell you when the area is safe to use again. Nest material is removed where accessible so children and pets do not encounter it.</p></details><details><summary>When is wasp season in Downey?</summary><p>Colonies start small in spring, grow through summer, and become largest and most defensive in late summer and fall. Treating nests early, or catching them on recurring service, prevents the dangerous late-season stage.</p></details><details><summary>Are carpenter bees damaging my patio cover?</summary><p>Carpenter bees drill nesting holes in fascia, patio covers and fence wood, and old holes invite reuse and woodpeckers. We advise on treatment, sealing holes and protecting wood, and separate them from honey bees.</p></details><details><summary>Should I seal a wasp nest entrance in my wall?</summary><p>No. Sealing a wall void nest can drive wasps indoors. The nest should be treated directly first, and the entrance sealed only after activity has ended.</p></details></div>
 <div class="cta-band"><div><h2>Free Wasp &amp; Hornet Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>

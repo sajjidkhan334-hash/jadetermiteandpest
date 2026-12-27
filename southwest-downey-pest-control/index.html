@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -511,38 +514,27 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 </div>
 <div class="svc-grid"><article class="svc-card">
 <h3><a href="/pest-control/">General Pest Control</a></h3>
-<p>Monthly, quarterly and one-time treatments that keep ants, roaches, spiders and more out of your Downey home year-round.</p>
-<a class="more" href="/pest-control/">See General Pest Control &rarr;</a></article><article class="svc-card">
+<p>Monthly, quarterly and one-time treatments that keep ants, roaches, spiders and more out of your Downey home year-round.</p></article><article class="svc-card">
 <h3><a href="/termite-control/">Termite Control</a></h3>
-<p>Inspections, drywood and subterranean treatment, fumigation and escrow reports for Downey&#x27;s postwar homes.</p>
-<a class="more" href="/termite-control/">See Termite Control &rarr;</a></article><article class="svc-card">
+<p>Inspections, drywood and subterranean treatment, fumigation and escrow reports for Downey&#x27;s postwar homes.</p></article><article class="svc-card">
 <h3><a href="/bed-bug-control/">Bed Bug Control</a></h3>
-<p>Discreet inspection, chemical and heat treatment options, and honest preparation guidance that actually works.</p>
-<a class="more" href="/bed-bug-control/">See Bed Bug Control &rarr;</a></article><article class="svc-card">
+<p>Discreet inspection, chemical and heat treatment options, and honest preparation guidance that actually works.</p></article><article class="svc-card">
 <h3><a href="/rodent-control/">Rodent Control</a></h3>
-<p>Rat and mouse trapping, entry-point sealing and attic cleanup that solves the problem, not just the symptoms.</p>
-<a class="more" href="/rodent-control/">See Rodent Control &rarr;</a></article><article class="svc-card">
+<p>Rat and mouse trapping, entry-point sealing and attic cleanup that solves the problem, not just the symptoms.</p></article><article class="svc-card">
 <h3><a href="/ant-control/">Ant Control</a></h3>
-<p>Argentine, carpenter, fire and sugar ant treatment that targets the colony, not just the trail you see.</p>
-<a class="more" href="/ant-control/">See Ant Control &rarr;</a></article><article class="svc-card">
+<p>Argentine, carpenter, fire and sugar ant treatment that targets the colony, not just the trail you see.</p></article><article class="svc-card">
 <h3><a href="/cockroach-control/">Cockroach Control</a></h3>
-<p>German and American cockroach treatment for homes, apartments and food businesses, done discreetly and completely.</p>
-<a class="more" href="/cockroach-control/">See Cockroach Control &rarr;</a></article><article class="svc-card">
+<p>German and American cockroach treatment for homes, apartments and food businesses, done discreetly and completely.</p></article><article class="svc-card">
 <h3><a href="/spider-control/">Spider Control</a></h3>
-<p>Black widow treatment, web removal and perimeter protection that also cuts off the insects spiders feed on.</p>
-<a class="more" href="/spider-control/">See Spider Control &rarr;</a></article><article class="svc-card">
+<p>Black widow treatment, web removal and perimeter protection that also cuts off the insects spiders feed on.</p></article><article class="svc-card">
 <h3><a href="/wasp-hornet-control/">Wasp &amp; Hornet Control</a></h3>
-<p>Fast, safe nest removal for yellow jackets, paper wasps and mud daubers around doors, eaves and play areas.</p>
-<a class="more" href="/wasp-hornet-control/">See Wasp &amp; Hornet Control &rarr;</a></article><article class="svc-card">
+<p>Fast, safe nest removal for yellow jackets, paper wasps and mud daubers around doors, eaves and play areas.</p></article><article class="svc-card">
 <h3><a href="/mosquito-control/">Mosquito Control</a></h3>
-<p>Yard barrier treatments and breeding-site control so Downey patios, pools and play areas are usable again.</p>
-<a class="more" href="/mosquito-control/">See Mosquito Control &rarr;</a></article><article class="svc-card">
+<p>Yard barrier treatments and breeding-site control so Downey patios, pools and play areas are usable again.</p></article><article class="svc-card">
 <h3><a href="/flea-control/">Flea Control</a></h3>
-<p>Indoor and yard flea treatment coordinated with your pet&#x27;s care, so the cycle actually breaks.</p>
-<a class="more" href="/flea-control/">See Flea Control &rarr;</a></article><article class="svc-card">
+<p>Indoor and yard flea treatment coordinated with your pet&#x27;s care, so the cycle actually breaks.</p></article><article class="svc-card">
 <h3><a href="/other-pests/">Other Pests</a></h3>
-<p>Silverfish, earwigs, pantry pests, beetles and the rest of Downey&#x27;s occasional invaders, identified and handled.</p>
-<a class="more" href="/other-pests/">See Other Pests &rarr;</a></article></div>
+<p>Silverfish, earwigs, pantry pests, beetles and the rest of Downey&#x27;s occasional invaders, identified and handled.</p></article></div>
 <div class="content" style="margin:2em 0 0;max-width:none">
 <div class="faq"><h2>Questions From Southwest Downey</h2><details><summary>Do you work with landlords and property managers?</summary><p>Yes. We run unit-by-unit plans for apartments and rentals, with tenant preparation notices and documented visits, so treatment is coordinated across the building.</p></details><details><summary>What attracts rodents to garages here?</summary><p>Stored pet food and bird seed, clutter for nesting, and gaps under garage doors. We trap, seal entry points and show you the storage changes that keep them out.</p></details><details><summary>Is quarterly service enough in dense housing?</summary><p>For most homes yes, with monthly service for heavy ant or roach pressure. We recommend frequency after inspecting, and covered pests between visits are re-treated free on recurring plans.</p></details></div>
 <div class="cta-band"><div><h2>Free Inspection in Southwest Downey</h2><p>Family owned, licensed and guaranteed local service, open 24 hours, 7 days a week.</p></div>

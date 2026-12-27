@@ -84,16 +84,19 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .trust-item b{display:block;color:var(--deep)}.trust-item span{font-size:.92rem;color:var(--mut)}
 /* cards */
 .grid{display:grid;gap:1.25em}.grid.cards{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(6,52,42,.12)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .pad{padding:1.15em 1.25em 1.3em;display:flex;flex-direction:column;flex:1}
 .card p{color:var(--mut);font-size:.97rem;flex:1}
-.card a.more{font-weight:700;text-decoration:none}.card a.more:hover{text-decoration:underline}
+.card h3 a{color:var(--deep);text-decoration:none}
+.card h3 a::after,.svc-card h3 a::after,.guide-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card:hover h3 a,.svc-card:hover h3 a,.guide-card:hover h3 a{color:var(--jade)}
+.card:focus-within,.svc-card:focus-within,.guide-card:focus-within{outline:3px solid var(--amber);outline-offset:2px}
 /* blog hub: compact guide cards */
 .section.guides{padding:44px 0 52px}
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.guide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.guide-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .guide-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .guide-card .pad{padding:.9em 1em 1em;display:flex;flex-direction:column;flex:1}
@@ -106,7 +109,7 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card a.more:hover{text-decoration:underline}
 /* compact clean service cards (title, short desc, link only) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
@@ -235,7 +238,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .section.guides{padding:34px 0 40px}
 .guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
-.guide-card>a{flex:none;width:118px}
+.guide-card>img{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
@@ -568,6 +571,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p>Ant control is usually handled within general pest service, with typical starting estimates around $75 for a visit and recurring plans from about $40 a month, which keep perimeter protection fresh through ant season. Carpenter ant nests inside structures or heavy fire ant yard infestations may be quoted as specialty work after inspection. Your price is confirmed in writing before treatment.</p>
 <h2>Ants Across Downey Yards and Kitchens</h2>
 <p>We treat ants in every part of Downey, from North Downey yards near Stonewood Center to South Downey homes off Imperial Highway and older blocks near Furman Park where mature trees drip honeydew that feeds colonies. Summer heat and Santa Ana conditions drive the biggest surges, and homes along the Rio Hondo side often see pressure after watering and rain push colonies to higher ground.</p>
+<h2>Your Local Ant Control Exterminator in Downey</h2><p>When you search for ant control near you, what you actually need is a local pest control company that answers the phone, inspects for free, and explains treatment, removal and prevention in plain language. Jade is a professional, locally owned exterminator in Downey: licensed, guaranteed, bilingual, with eco-conscious options and affordable written pricing confirmed before work begins, never a surprise bill after.</p>
 <div class="faq"><h2>Ant Questions, Answered</h2><details><summary>Why do ants suddenly invade my kitchen in summer?</summary><p>Heat and dry soil push Argentine ants indoors seeking water, especially around sinks, dishwashers and pet bowls. Once a trail finds moisture or food, pheromones recruit thousands more. Baiting plus perimeter treatment breaks the cycle at colony level.</p></details><details><summary>How long does ant treatment take to work?</summary><p>You will usually see trails taper within several days as bait spreads through the colony, with full control in one to three weeks depending on colony size. A temporary increase in activity near bait is normal and a good sign.</p></details><details><summary>Are ant treatments safe for kids and pets?</summary><p>Yes, with licensed application. Baits are placed in cracks and inaccessible spots, and perimeter products are applied outdoors and at entry points. We tell you re-entry timing, and once dry, normal activity can resume.</p></details><details><summary>What is the difference between carpenter ants and termites?</summary><p>Carpenter ants excavate wood for nesting but do not eat it, leaving clean galleries and sawdust-like shavings. Termites eat wood and leave mud tubes or frass pellets. Identification matters because treatments differ; our inspection confirms which you have.</p></details><details><summary>Will ants come back after treatment?</summary><p>Argentine ant supercolonies surround every Downey neighborhood, so ongoing perimeter protection on a recurring plan keeps pressure out far better than one-time treatment. Our guarantee covers re-treatment between scheduled visits if covered ants return.</p></details><details><summary>Should I spray the trail before you arrive?</summary><p>Please do not. Repellent sprays scatter colonies and contaminate bait placements, slowing control. Leave trails active so we can identify the species, find entry points and place bait where workers will carry it home.</p></details><details><summary>Why are tiny pale ants in my apartment kitchen?</summary><p>They may be pharaoh or ghost ants nesting in walls and outlets. Repellent spray splits pharaoh ant colonies and spreads them, so baiting and coordination between units is the right treatment.</p></details><details><summary>Do harvester ants in the yard need treatment?</summary><p>Nests near patios, paths and play areas deserve treatment because harvester ants sting. A distant nest in open ground can often be left alone. We identify the nest before treating.</p></details><details><summary>Why do Argentine ants keep coming back after spraying?</summary><p>Argentine ants live in large connected colonies. Repellent sprays can split trails without reaching the colony. Baiting plus entry and moisture correction controls the colony itself.</p></details></div>
 <div class="cta-band"><div><h2>Free Ant Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>

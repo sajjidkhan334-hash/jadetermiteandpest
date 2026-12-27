@@ -111,16 +111,16 @@ nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .guide-card p.excerpt{color:var(--mut);font-size:.92rem;line-height:1.55;margin:0 0 .8em;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .guide-card a.more{font-weight:700;font-size:.92rem;text-decoration:none}
 .guide-card a.more:hover{text-decoration:underline}
-/* compact clean service cards (title, short desc, link only) */
+/* clean service cards with service hero image (image, title, short desc only, whole card clickable) */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
-.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
 .svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
+.svc-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc-card .pad{padding:.95em 1.1em 1.05em;display:flex;flex-direction:column;flex:1}
 .svc-card h3{font-size:1.06rem;margin:0 0 .4em}
 .svc-card h3 a{color:var(--deep);text-decoration:none}
 .svc-card h3 a:hover{color:var(--jade);text-decoration:underline}
-.svc-card p{color:var(--mut);font-size:.93rem;line-height:1.55;margin:0 0 .75em;flex:1}
-.svc-card a.more{font-weight:700;font-size:.92rem;text-decoration:none}
-.svc-card a.more:hover{text-decoration:underline}
+.svc-card p{color:var(--mut);font-size:.93rem;line-height:1.55;margin:0;flex:1}
 .chips a{color:var(--deep);text-decoration:none}
 .chips a:hover{color:var(--jade);text-decoration:underline}
 .sub{scroll-margin-top:110px}
@@ -248,7 +248,13 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .guide-card .pad{padding:.75em .85em .85em}
 .guide-card h3{font-size:.99rem}
 .guide-card p.excerpt{font-size:.88rem;-webkit-line-clamp:2;margin-bottom:.55em}
-.guide-card .gmeta{margin-bottom:.35em}}
+.guide-card .gmeta{margin-bottom:.35em}
+.svc-card{flex-direction:row}
+.svc-card>img{flex:none;width:118px}
+.svc-card img{width:118px;height:100%;aspect-ratio:auto}
+.svc-card .pad{padding:.75em .85em .85em}
+.svc-card h3{font-size:.99rem}
+.svc-card p{font-size:.88rem}}
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -518,28 +524,39 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <p>All eleven services are available in South Downey and the Stonewood area, from free inspection to guaranteed recurring plans.</p>
 </div>
 <div class="svc-grid"><article class="svc-card">
-<h3><a href="/pest-control/">General Pest Control</a></h3>
-<p>Monthly, quarterly and one-time pest plans for Downey homes.</p></article><article class="svc-card">
-<h3><a href="/termite-control/">Termite Control</a></h3>
-<p>Termite inspection, spot treatment, fumigation and escrow WDO reports.</p></article><article class="svc-card">
-<h3><a href="/bed-bug-control/">Bed Bug Control</a></h3>
-<p>Discreet bed bug inspection, chemical and heat treatment options.</p></article><article class="svc-card">
-<h3><a href="/rodent-control/">Rodent Control</a></h3>
-<p>Rat and mouse trapping, exclusion sealing and attic cleanup.</p></article><article class="svc-card">
-<h3><a href="/ant-control/">Ant Control</a></h3>
-<p>Argentine, carpenter and fire ant colony control.</p></article><article class="svc-card">
-<h3><a href="/cockroach-control/">Cockroach Control</a></h3>
-<p>German and American cockroach treatment for homes and businesses.</p></article><article class="svc-card">
-<h3><a href="/spider-control/">Spider Control</a></h3>
-<p>Black widow treatment, web removal and perimeter protection.</p></article><article class="svc-card">
-<h3><a href="/wasp-hornet-control/">Wasp &amp; Hornet Control</a></h3>
-<p>Safe wasp, hornet and yellow jacket nest removal.</p></article><article class="svc-card">
-<h3><a href="/mosquito-control/">Mosquito Control</a></h3>
-<p>Yard barrier treatment and mosquito breeding-site control.</p></article><article class="svc-card">
-<h3><a href="/flea-control/">Flea Control</a></h3>
-<p>Indoor and yard flea and tick treatment, pet coordinated.</p></article><article class="svc-card">
-<h3><a href="/other-pests/">Other Pests</a></h3>
-<p>Silverfish, earwigs, pantry pests and occasional invaders identified.</p></article></div>
+<img src="/images/card-pest-control.webp" alt="General Pest Control in South Downey, CA: Monthly, quarterly and one-time pest plans for Downey homes." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/pest-control/">General Pest Control</a></h3>
+<p>Monthly, quarterly and one-time pest plans for Downey homes.</p></div></article><article class="svc-card">
+<img src="/images/card-termite.webp" alt="Termite Control in South Downey, CA: Termite inspection, spot treatment, fumigation and escrow WDO reports." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/termite-control/">Termite Control</a></h3>
+<p>Termite inspection, spot treatment, fumigation and escrow WDO reports.</p></div></article><article class="svc-card">
+<img src="/images/card-bed-bug.webp" alt="Bed Bug Control in South Downey, CA: Discreet bed bug inspection, chemical and heat treatment options." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/bed-bug-control/">Bed Bug Control</a></h3>
+<p>Discreet bed bug inspection, chemical and heat treatment options.</p></div></article><article class="svc-card">
+<img src="/images/card-rodent.webp" alt="Rodent Control in South Downey, CA: Rat and mouse trapping, exclusion sealing and attic cleanup." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/rodent-control/">Rodent Control</a></h3>
+<p>Rat and mouse trapping, exclusion sealing and attic cleanup.</p></div></article><article class="svc-card">
+<img src="/images/card-ant.webp" alt="Ant Control in South Downey, CA: Argentine, carpenter and fire ant colony control." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/ant-control/">Ant Control</a></h3>
+<p>Argentine, carpenter and fire ant colony control.</p></div></article><article class="svc-card">
+<img src="/images/card-cockroach.webp" alt="Cockroach Control in South Downey, CA: German and American cockroach treatment for homes and businesses." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/cockroach-control/">Cockroach Control</a></h3>
+<p>German and American cockroach treatment for homes and businesses.</p></div></article><article class="svc-card">
+<img src="/images/card-spider.webp" alt="Spider Control in South Downey, CA: Black widow treatment, web removal and perimeter protection." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/spider-control/">Spider Control</a></h3>
+<p>Black widow treatment, web removal and perimeter protection.</p></div></article><article class="svc-card">
+<img src="/images/card-wasp.webp" alt="Wasp &amp; Hornet Control in South Downey, CA: Safe wasp, hornet and yellow jacket nest removal." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/wasp-hornet-control/">Wasp &amp; Hornet Control</a></h3>
+<p>Safe wasp, hornet and yellow jacket nest removal.</p></div></article><article class="svc-card">
+<img src="/images/card-mosquito.webp" alt="Mosquito Control in South Downey, CA: Yard barrier treatment and mosquito breeding-site control." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/mosquito-control/">Mosquito Control</a></h3>
+<p>Yard barrier treatment and mosquito breeding-site control.</p></div></article><article class="svc-card">
+<img src="/images/card-flea.webp" alt="Flea Control in South Downey, CA: Indoor and yard flea and tick treatment, pet coordinated." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/flea-control/">Flea Control</a></h3>
+<p>Indoor and yard flea and tick treatment, pet coordinated.</p></div></article><article class="svc-card">
+<img src="/images/card-other-pests.webp" alt="Other Pests in South Downey, CA: Silverfish, earwigs, pantry pests and occasional invaders identified." width="800" height="600" loading="lazy">
+<div class="pad"><h3><a href="/other-pests/">Other Pests</a></h3>
+<p>Silverfish, earwigs, pantry pests and occasional invaders identified.</p></div></article></div>
 <div class="content" style="margin:2em 0 0;max-width:none">
 <div class="faq"><h2>Questions From South Downey</h2><details><summary>Why do ants keep coming back after I spray?</summary><p>Argentine ants live in huge connected colonies. Baiting reaches the colony itself, which is why trails thin over days and then stop.</p></details><details><summary>Do I need to treat my pet for fleas too?</summary><p>Yes, in coordination with your veterinarian. We treat the home and yard life stages while pet treatment stops new eggs being carried in.</p></details><details><summary>What is scratching in my attic at night?</summary><p>In South Downey it is usually roof rats. We inspect the roofline, trap the animals inside, seal entry points and advise on cleanup, in that order.</p></details></div>
 <div class="cta-band"><div><h2>Free Inspection in South Downey</h2><p>Licensed local service, open 24/7.</p></div>
@@ -563,7 +580,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <a class="" href="tel:+15625880871" data-phone-click>(562) 588-0871</a><br>Open 24 Hours, 7 Days a Week</address>
 <p class="fine" style="color:#9fc6b1;margin-top:1em">Licensed operator. Free Downey inspections.</p></div>
 </div><div class="footer-bar"><div class="wrap">
-<span>&copy; <span id="yr">2026</span> Jade Termite & Pest Control. All rights reserved.</span>
+<span>&copy; 2011-<span id="yr">2026</span> Jade Termite & Pest Control. All rights reserved.</span>
 <span>Serving Downey and nearby communities.</span></div><a class="sticky-call" href="tel:+15625880871" data-phone-click><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="currentColor"/></svg> Call (562) 588-0871</a></div></footer>
 <script>
 document.addEventListener('click',function(e){

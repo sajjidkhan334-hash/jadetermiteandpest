@@ -179,6 +179,16 @@ footer.site address{font-style:normal;line-height:1.7}
  .sticky-call{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--jade);color:#fff;text-decoration:none;font-weight:800;justify-content:center;gap:.5em;padding:.95em;font-size:1.05rem}
  .sticky-call svg{width:20px;height:20px}body{padding-bottom:54px}
 }
+.data-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:1.2em 0}
+.data-table caption{text-align:left;font-weight:700;color:var(--deep);padding:.9em 1.1em .2em}
+.data-table th,.data-table td{padding:.75em 1.1em;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+.data-table thead th{background:var(--deep);color:#fff;border-top:none}
+.data-table tbody tr:nth-child(even){background:var(--mint)}
+.table-scroll{overflow-x:auto}
+figure.svc-photo{margin:1.6em 0}figure.svc-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r)}
+figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
+.review{border-top:5px solid var(--jade2)}
+.content h2{margin-top:1.7em}.content h3{margin-top:1.25em}
 @media(max-width:560px){.grid.cards,.steps,.sub-grid{grid-template-columns:1fr}.section{padding:44px 0}}
 </style>
 <script type="application/ld+json">{
@@ -226,6 +236,12 @@ footer.site address{font-style:normal;line-height:1.7}
    },
    "priceRange": "$$",
    "foundingDate": "2011",
+   "description": "Family owned, licensed and guaranteed pest control and termite control in Downey, CA since 2011. Free inspections, bilingual English and Spanish service, eco-conscious options and emergency calls taken 24/7.",
+   "knowsLanguage": [
+    "en",
+    "es"
+   ],
+   "slogan": "Family owned, licensed and guaranteed in Downey since 2011",
    "sameAs": [
     "https://m.yelp.com/biz/jade-termite-and-pest-control-downey",
     "https://www.mapquest.com/us/california/jade-termite-pest-control-279614064",
@@ -298,6 +314,14 @@ footer.site address{font-style:normal;line-height:1.7}
       "@type": "Answer",
       "text": "Please do not. Repellent sprays scatter colonies and contaminate bait placements, slowing control. Leave trails active so we can identify the species, find entry points and place bait where workers will carry it home."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do Argentine ants keep coming back after spraying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Argentine ants live in large connected colonies. Repellent sprays can split trails without reaching the colony. Baiting plus entry and moisture correction controls the colony itself."
+     }
     }
    ]
   },
@@ -323,6 +347,23 @@ footer.site address{font-style:normal;line-height:1.7}
      "item": "https://jadetermiteandpest.com/ant-control/"
     }
    ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://jadetermiteandpest.com/ant-control/#webpage",
+   "url": "https://jadetermiteandpest.com/ant-control/",
+   "name": "Affordable Ant Control in Downey, CA | (562) 588-0871",
+   "description": "Ant control in Downey, CA for Argentine, carpenter, fire and sugar ants. Baiting and perimeter treatment by a licensed family-owned company. Call Jade.",
+   "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://jadetermiteandpest.com/",
+    "name": "Jade Termite & Pest Control"
+   },
+   "about": {
+    "@id": "https://jadetermiteandpest.com/#business"
+   },
+   "dateModified": "2026-12-27",
+   "primaryImageOfPage": "https://jadetermiteandpest.com/images/card-ant.webp"
   }
  ]
 }</script>
@@ -351,6 +392,7 @@ footer.site address{font-style:normal;line-height:1.7}
 
 <section class="section"><div class="wrap"><div class="content" style="margin:0 auto">
 <p>If you live in Downey, you have met the Argentine ant. These small brown ants form supercolonies across the Los Angeles basin and invade kitchens and bathrooms in long, determined trails, especially during hot, dry spells when they march indoors seeking water around sinks and pet bowls. Homes from Orange Estates to South Downey, with irrigated lawns, mature trees and block walls, give them perfect nesting and travel routes.</p><p>Jade Termite &amp; Pest Control treats ants by species, because the right method for Argentine ants will fail on carpenter ants and can make pharaoh ants worse. We identify what you have, find where colonies are nesting and entering, and combine baiting that workers carry back to the colony with perimeter treatment that cuts off trails. Family owned and licensed, we guarantee the work and explain the timeline honestly: colony-level control takes days to weeks, not minutes.</p>
+<figure class="svc-photo"><img src="/images/svc-ant.webp" alt="Ant trail being treated at a Downey home kitchen entry point" width="1200" height="675" loading="lazy"><figcaption>Ant Control in Downey, CA, by family owned, licensed and guaranteed Jade Termite &amp; Pest Control.</figcaption></figure>
 <div class="signs"><h2>Signs You Need Ant Control</h2><ul><li>Steady trails of small brown ants along counters, baseboards or bathroom plumbing</li><li>Ants swarming pet food, sugary spills or ripe fruit within minutes</li><li>Soil mounds along sidewalks, driveways, block walls or lawn edges</li><li>Large black ants or sawdust-like shavings near damp wood, decks or window frames</li><li>Activity that surges indoors during heat waves or after heavy watering</li></ul></div>
 <h2>Ant Control Services We Provide in Downey</h2>
 <p>Every property is different, so ant control is tailored after inspection. These are the specific services and situations we handle across Downey:</p>
@@ -359,11 +401,12 @@ footer.site address{font-style:normal;line-height:1.7}
 <h3>Baiting versus spraying: why trails come back</h3><p>Repellent sprays kill the ants you see and scatter the rest, which is why DIY ant control feels endless. Baiting works with ant biology: workers carry slow-acting bait back and share it through the colony, including queens. Combined with a non-repellent perimeter treatment and sealing entry points, baiting produces colony-level control that lasts, though it takes a little patience while trails taper over days to a couple of weeks.</p><h3>Moisture and food: the Downey ant equation</h3><p>In our dry summers, water is the magnet. Leaking hose bibs, air-conditioning condensate, overwatered planters against stucco and pet water bowls draw Argentine ants indoors as surely as sugar. Part of our service is pointing out these attractants, because fixing a drip line can do as much as any product we apply.</p>
 <h2>Preparing for Treatment</h2>
 <ul class="checklist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Wipe counters and seal sugary foods, pet food and ripe fruit during treatment.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fix obvious drips under sinks and at hose bibs if you can; tell us about ones you cannot.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Do not spray store-bought insecticide on trails after our visit; it interferes with baiting.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Keep children and pets away from bait placements; we place them in cracks and out-of-reach spots.</span></li></ul>
+<h2>Argentine Ants Need Colony Control</h2><p>Argentine ants form large connected colonies across Downey yards, so a spray that kills the trail you see can split the colony and make activity worse. We identify the ant species first, place bait where workers carry it back to the colony, treat entry points, and advise on irrigation, mulch and vegetation touching the house. Fire ants, carpenter ants and odorous house ants each need a different approach, which is why identification comes before treatment.</p>
 <h2>Ant Control Cost in Downey</h2>
 <p>Ant control is usually handled within general pest service, with typical starting estimates around $75 for a visit and recurring plans from about $40 a month, which keep perimeter protection fresh through ant season. Carpenter ant nests inside structures or heavy fire ant yard infestations may be quoted as specialty work after inspection. Your price is confirmed in writing before treatment.</p>
 <h2>Ant Control Across Downey Neighborhoods</h2>
 <p>We treat ants in every part of Downey, from North Downey yards near Stonewood Center to South Downey homes off Imperial Highway and older blocks near Furman Park where mature trees drip honeydew that feeds colonies. Summer heat and Santa Ana conditions drive the biggest surges, and homes along the Rio Hondo side often see pressure after watering and rain push colonies to higher ground.</p>
-<div class="faq"><h2>Ant Control Questions, Answered</h2><details><summary>Why do ants suddenly invade my kitchen in summer?</summary><p>Heat and dry soil push Argentine ants indoors seeking water, especially around sinks, dishwashers and pet bowls. Once a trail finds moisture or food, pheromones recruit thousands more. Baiting plus perimeter treatment breaks the cycle at colony level.</p></details><details><summary>How long does ant treatment take to work?</summary><p>You will usually see trails taper within several days as bait spreads through the colony, with full control in one to three weeks depending on colony size. A temporary increase in activity near bait is normal and a good sign.</p></details><details><summary>Are ant treatments safe for kids and pets?</summary><p>Yes, with licensed application. Baits are placed in cracks and inaccessible spots, and perimeter products are applied outdoors and at entry points. We tell you re-entry timing, and once dry, normal activity can resume.</p></details><details><summary>What is the difference between carpenter ants and termites?</summary><p>Carpenter ants excavate wood for nesting but do not eat it, leaving clean galleries and sawdust-like shavings. Termites eat wood and leave mud tubes or frass pellets. Identification matters because treatments differ; our inspection confirms which you have.</p></details><details><summary>Will ants come back after treatment?</summary><p>Argentine ant supercolonies surround every Downey neighborhood, so ongoing perimeter protection on a recurring plan keeps pressure out far better than one-time treatment. Our guarantee covers re-treatment between scheduled visits if covered ants return.</p></details><details><summary>Should I spray the trail before you arrive?</summary><p>Please do not. Repellent sprays scatter colonies and contaminate bait placements, slowing control. Leave trails active so we can identify the species, find entry points and place bait where workers will carry it home.</p></details></div>
+<div class="faq"><h2>Ant Control Questions, Answered</h2><details><summary>Why do ants suddenly invade my kitchen in summer?</summary><p>Heat and dry soil push Argentine ants indoors seeking water, especially around sinks, dishwashers and pet bowls. Once a trail finds moisture or food, pheromones recruit thousands more. Baiting plus perimeter treatment breaks the cycle at colony level.</p></details><details><summary>How long does ant treatment take to work?</summary><p>You will usually see trails taper within several days as bait spreads through the colony, with full control in one to three weeks depending on colony size. A temporary increase in activity near bait is normal and a good sign.</p></details><details><summary>Are ant treatments safe for kids and pets?</summary><p>Yes, with licensed application. Baits are placed in cracks and inaccessible spots, and perimeter products are applied outdoors and at entry points. We tell you re-entry timing, and once dry, normal activity can resume.</p></details><details><summary>What is the difference between carpenter ants and termites?</summary><p>Carpenter ants excavate wood for nesting but do not eat it, leaving clean galleries and sawdust-like shavings. Termites eat wood and leave mud tubes or frass pellets. Identification matters because treatments differ; our inspection confirms which you have.</p></details><details><summary>Will ants come back after treatment?</summary><p>Argentine ant supercolonies surround every Downey neighborhood, so ongoing perimeter protection on a recurring plan keeps pressure out far better than one-time treatment. Our guarantee covers re-treatment between scheduled visits if covered ants return.</p></details><details><summary>Should I spray the trail before you arrive?</summary><p>Please do not. Repellent sprays scatter colonies and contaminate bait placements, slowing control. Leave trails active so we can identify the species, find entry points and place bait where workers will carry it home.</p></details><details><summary>Why do Argentine ants keep coming back after spraying?</summary><p>Argentine ants live in large connected colonies. Repellent sprays can split trails without reaching the colony. Baiting plus entry and moisture correction controls the colony itself.</p></details></div>
 <div class="cta-band"><div><h2>Free Ant Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>
 <h2>Related Services</h2>

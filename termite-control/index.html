@@ -179,6 +179,16 @@ footer.site address{font-style:normal;line-height:1.7}
  .sticky-call{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--jade);color:#fff;text-decoration:none;font-weight:800;justify-content:center;gap:.5em;padding:.95em;font-size:1.05rem}
  .sticky-call svg{width:20px;height:20px}body{padding-bottom:54px}
 }
+.data-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:1.2em 0}
+.data-table caption{text-align:left;font-weight:700;color:var(--deep);padding:.9em 1.1em .2em}
+.data-table th,.data-table td{padding:.75em 1.1em;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+.data-table thead th{background:var(--deep);color:#fff;border-top:none}
+.data-table tbody tr:nth-child(even){background:var(--mint)}
+.table-scroll{overflow-x:auto}
+figure.svc-photo{margin:1.6em 0}figure.svc-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r)}
+figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
+.review{border-top:5px solid var(--jade2)}
+.content h2{margin-top:1.7em}.content h3{margin-top:1.25em}
 @media(max-width:560px){.grid.cards,.steps,.sub-grid{grid-template-columns:1fr}.section{padding:44px 0}}
 </style>
 <script type="application/ld+json">{
@@ -226,6 +236,12 @@ footer.site address{font-style:normal;line-height:1.7}
    },
    "priceRange": "$$",
    "foundingDate": "2011",
+   "description": "Family owned, licensed and guaranteed pest control and termite control in Downey, CA since 2011. Free inspections, bilingual English and Spanish service, eco-conscious options and emergency calls taken 24/7.",
+   "knowsLanguage": [
+    "en",
+    "es"
+   ],
+   "slogan": "Family owned, licensed and guaranteed in Downey since 2011",
    "sameAs": [
     "https://m.yelp.com/biz/jade-termite-and-pest-control-downey",
     "https://www.mapquest.com/us/california/jade-termite-pest-control-279614064",
@@ -298,6 +314,14 @@ footer.site address{font-style:normal;line-height:1.7}
       "@type": "Answer",
       "text": "Licensed application and strict re-entry rules keep treatments safe. Spot and soil treatments have short re-entry times once dry; fumigation requires vacating until clearance testing confirms the home is safe. We explain timing in writing for your specific job."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a WDO report in a Downey home sale?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Wood Destroying Organism report records visible findings such as termites, wood decay and conditions that invite them. Buyers and lenders commonly require it in California escrow, and we document findings and required treatment clearly."
+     }
     }
    ]
   },
@@ -323,6 +347,23 @@ footer.site address{font-style:normal;line-height:1.7}
      "item": "https://jadetermiteandpest.com/termite-control/"
     }
    ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://jadetermiteandpest.com/termite-control/#webpage",
+   "url": "https://jadetermiteandpest.com/termite-control/",
+   "name": "Same-Day Termite Treatment in Downey, CA | (562) 588-0871",
+   "description": "Licensed termite inspection and treatment in Downey, CA: drywood, subterranean, fumigation and escrow reports. Free inspection, guaranteed work. Call Jade.",
+   "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://jadetermiteandpest.com/",
+    "name": "Jade Termite & Pest Control"
+   },
+   "about": {
+    "@id": "https://jadetermiteandpest.com/#business"
+   },
+   "dateModified": "2026-12-27",
+   "primaryImageOfPage": "https://jadetermiteandpest.com/images/card-termite.webp"
   }
  ]
 }</script>
@@ -351,6 +392,7 @@ footer.site address{font-style:normal;line-height:1.7}
 
 <section class="section"><div class="wrap"><div class="content" style="margin:0 auto">
 <p>Termites are Downey&#x27;s most expensive pest. The city&#x27;s housing stock, much of it built in the 1950s and 1960s around neighborhoods like Orange Estates and the streets near Warren High School, offers aging wood framing, stucco that hides activity, and mature trees and fences that bridge soil to structure. By the time a homeowner notices bubbling paint or a hollow-sounding baseboard, a colony may have been feeding quietly for years.</p><p>Jade Termite &amp; Pest Control is a family-owned, licensed Downey company, and termite work is in our name for a reason. We inspect carefully, identify whether you have drywood termites, western subterranean termites, or both, and recommend the least invasive treatment that will actually solve the problem, from targeted spot treatment to whole-structure fumigation. Every recommendation comes with a written quote after a free inspection.</p>
+<figure class="svc-photo"><img src="/images/svc-termite.webp" alt="Close view of termite-damaged wood found during a Downey termite inspection" width="1200" height="675" loading="lazy"><figcaption>Termite Control in Downey, CA, by family owned, licensed and guaranteed Jade Termite &amp; Pest Control.</figcaption></figure>
 <div class="signs"><h2>Signs You Need Termite Control</h2><ul><li>Piles of tiny, sand-like pellets (frass) under pinholes in wood or on windowsills</li><li>Discarded wings near windows, doors and light fixtures after a swarm</li><li>Mud tubes running up foundation walls, piers or plumbing penetrations</li><li>Wood that sounds hollow when tapped, or baseboards that crumble at a touch</li><li>Bubbling or blistering paint, and doors or windows that suddenly stick</li></ul></div>
 <h2>Termite Control Services We Provide in Downey</h2>
 <p>Every property is different, so termite control is tailored after inspection. These are the specific services and situations we handle across Downey:</p>
@@ -359,11 +401,12 @@ footer.site address{font-style:normal;line-height:1.7}
 <h3>Why species identification decides everything</h3><p>Drywood and subterranean termites live completely different lives, so the wrong treatment wastes money. Drywood colonies are small and sealed inside dry wood above ground; subterranean colonies are large, soil-based and moisture-driven. Our inspection looks for frass pellets and kickout holes versus mud tubes and soil contact, because that single distinction determines whether you need spot treatment, fumigation, a soil barrier, bait, or a combination.</p><h3>California licensing, explained plainly</h3><p>Termite work in California is regulated by the Structural Pest Control Board. Fumigation and wood-destroying organism inspection and treatment fall under different license branches, which is why some companies can inspect but must subcontract tenting. Jade is licensed for the work we perform, and we will explain exactly who does what on your job before you sign anything.</p>
 <h2>Preparing for Treatment</h2>
 <ul class="checklist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Clear access to the attic hatch, garage walls, water heater and under-sink areas before inspection.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Move stored items away from foundation walls so mud tubes and damage are visible.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>For fumigation, plan to vacate for about 48 hours; we provide sealed bags for food and medicine and a full checklist.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tell us about leaks, past treatments and any areas where you have seen wings or pellets; history speeds up diagnosis.</span></li></ul>
+<h2>Drywood or Subterranean: The Treatment Is Different</h2><div class='table-scroll'><table class='data-table'><caption>Termite types in Downey homes</caption><thead><tr><th>Sign</th><th>Drywood termites</th><th>Subterranean termites</th></tr></thead><tbody><tr><td>Where they live</td><td>Inside dry wood, eaves, fascia and window frames</td><td>In soil, travelling through mud tubes to wood</td></tr><tr><td>What you see</td><td>Sand-like frass pellets and discarded wings</td><td>Mud tubes, damp wood and swarmers near soil</td></tr><tr><td>Usual answer</td><td>Spot treatment for local activity, fumigation when widespread</td><td>Soil barrier or bait stations, plus moisture correction</td></tr></tbody></table></div><h3>Escrow, WDO reports and fumigation preparation</h3><p>For a home sale, a Wood Destroying Organism report records visible termite and wood-destroying findings for buyers, sellers and lenders. If fumigation is needed, we give a written preparation checklist, sealed bags for food and medicine, utility coordination and clear re-entry timing after aeration and clearance testing. California termite and fumigation work is regulated by the Structural Pest Control Board, with different licence branches for fumigation, general pest control and wood-destroying organism work, and we explain who does each part before you sign.</p>
 <h2>Termite Control Cost in Downey</h2>
 <p>Termite treatment in the Downey area typically starts around $500 for localized work, while whole-structure fumigation and extensive subterranean treatment cost more depending on home size, construction and infestation extent. Inspections for homeowners are free, and escrow reports are quoted up front. The final price is confirmed in writing after inspection; we never quote termite work blind over the phone because species and extent change everything.</p>
 <h2>Termite Control Across Downey Neighborhoods</h2>
 <p>We inspect and treat termites across Downey, from North Downey homes near Stonewood Center to South Downey streets off Imperial Highway and older ranch homes near Furman Park and Apollo Park. Postwar framing, stucco exteriors, patio covers and wood fences touching the house are the local pattern we see again and again, and swarm season after warm rains brings calls from every part of town.</p>
-<div class="faq"><h2>Termite Control Questions, Answered</h2><details><summary>How do I know if I have drywood or subterranean termites?</summary><p>Drywood termites leave hard, sand-like frass pellets and live inside dry wood above ground. Subterranean termites build mud tubes from soil and favor damp areas. A licensed inspection confirms the species, which determines the right treatment.</p></details><details><summary>How much does termite treatment cost in Downey?</summary><p>Localized treatment typically starts around $500 locally. Fumigation and extensive subterranean work cost more based on home size and infestation extent. Inspections are free for homeowners, and your written quote comes before any commitment.</p></details><details><summary>How long does fumigation take?</summary><p>Plan on being out of the home for about 48 hours, including treatment, aeration and clearance testing before re-entry. We provide a preparation checklist, sealed bags for food and medicine, and coordinate utility shut-offs with you.</p></details><details><summary>Can termites come back after treatment?</summary><p>Yes, new colonies can move in over time, especially drywood swarmers landing on eaves and fascia. That is why we recommend periodic re-inspection, prompt repair of leaks and damaged wood, and keeping soil and mulch away from siding.</p></details><details><summary>Do I need a termite inspection to sell my Downey home?</summary><p>Most buyers and lenders require a Wood Destroying Organism report in California. We perform escrow inspections, document findings clearly, and can complete required treatment so the transaction stays on schedule.</p></details><details><summary>Are termite treatments safe for my family and pets?</summary><p>Licensed application and strict re-entry rules keep treatments safe. Spot and soil treatments have short re-entry times once dry; fumigation requires vacating until clearance testing confirms the home is safe. We explain timing in writing for your specific job.</p></details></div>
+<div class="faq"><h2>Termite Control Questions, Answered</h2><details><summary>How do I know if I have drywood or subterranean termites?</summary><p>Drywood termites leave hard, sand-like frass pellets and live inside dry wood above ground. Subterranean termites build mud tubes from soil and favor damp areas. A licensed inspection confirms the species, which determines the right treatment.</p></details><details><summary>How much does termite treatment cost in Downey?</summary><p>Localized treatment typically starts around $500 locally. Fumigation and extensive subterranean work cost more based on home size and infestation extent. Inspections are free for homeowners, and your written quote comes before any commitment.</p></details><details><summary>How long does fumigation take?</summary><p>Plan on being out of the home for about 48 hours, including treatment, aeration and clearance testing before re-entry. We provide a preparation checklist, sealed bags for food and medicine, and coordinate utility shut-offs with you.</p></details><details><summary>Can termites come back after treatment?</summary><p>Yes, new colonies can move in over time, especially drywood swarmers landing on eaves and fascia. That is why we recommend periodic re-inspection, prompt repair of leaks and damaged wood, and keeping soil and mulch away from siding.</p></details><details><summary>Do I need a termite inspection to sell my Downey home?</summary><p>Most buyers and lenders require a Wood Destroying Organism report in California. We perform escrow inspections, document findings clearly, and can complete required treatment so the transaction stays on schedule.</p></details><details><summary>Are termite treatments safe for my family and pets?</summary><p>Licensed application and strict re-entry rules keep treatments safe. Spot and soil treatments have short re-entry times once dry; fumigation requires vacating until clearance testing confirms the home is safe. We explain timing in writing for your specific job.</p></details><details><summary>What is a WDO report in a Downey home sale?</summary><p>A Wood Destroying Organism report records visible findings such as termites, wood decay and conditions that invite them. Buyers and lenders commonly require it in California escrow, and we document findings and required treatment clearly.</p></details></div>
 <div class="cta-band"><div><h2>Free Termite Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>
 <h2>Related Services</h2>

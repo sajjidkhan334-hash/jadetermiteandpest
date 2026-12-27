@@ -179,6 +179,16 @@ footer.site address{font-style:normal;line-height:1.7}
  .sticky-call{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--jade);color:#fff;text-decoration:none;font-weight:800;justify-content:center;gap:.5em;padding:.95em;font-size:1.05rem}
  .sticky-call svg{width:20px;height:20px}body{padding-bottom:54px}
 }
+.data-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:1.2em 0}
+.data-table caption{text-align:left;font-weight:700;color:var(--deep);padding:.9em 1.1em .2em}
+.data-table th,.data-table td{padding:.75em 1.1em;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+.data-table thead th{background:var(--deep);color:#fff;border-top:none}
+.data-table tbody tr:nth-child(even){background:var(--mint)}
+.table-scroll{overflow-x:auto}
+figure.svc-photo{margin:1.6em 0}figure.svc-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r)}
+figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
+.review{border-top:5px solid var(--jade2)}
+.content h2{margin-top:1.7em}.content h3{margin-top:1.25em}
 @media(max-width:560px){.grid.cards,.steps,.sub-grid{grid-template-columns:1fr}.section{padding:44px 0}}
 </style>
 <script type="application/ld+json">{
@@ -226,6 +236,12 @@ footer.site address{font-style:normal;line-height:1.7}
    },
    "priceRange": "$$",
    "foundingDate": "2011",
+   "description": "Family owned, licensed and guaranteed pest control and termite control in Downey, CA since 2011. Free inspections, bilingual English and Spanish service, eco-conscious options and emergency calls taken 24/7.",
+   "knowsLanguage": [
+    "en",
+    "es"
+   ],
+   "slogan": "Family owned, licensed and guaranteed in Downey since 2011",
    "sameAs": [
     "https://m.yelp.com/biz/jade-termite-and-pest-control-downey",
     "https://www.mapquest.com/us/california/jade-termite-pest-control-279614064",
@@ -298,6 +314,14 @@ footer.site address{font-style:normal;line-height:1.7}
       "@type": "Answer",
       "text": "Licensed technicians apply EPA-registered products to harborages, not sleeping surfaces, and heat treatment uses no chemical residue at all. We give clear re-entry timing and preparation steps so your family and pets stay safe."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I choose heat or chemical bed bug treatment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Heat suits widespread activity and fast turnaround in one visit. A chemical program suits contained infestations and uses follow-up visits timed to egg hatching. Inspection first decides which method fits your home and budget."
+     }
     }
    ]
   },
@@ -323,6 +347,23 @@ footer.site address{font-style:normal;line-height:1.7}
      "item": "https://jadetermiteandpest.com/bed-bug-control/"
     }
    ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://jadetermiteandpest.com/bed-bug-control/#webpage",
+   "url": "https://jadetermiteandpest.com/bed-bug-control/",
+   "name": "Bed Bug Treatment in Downey, CA | (562) 588-0871",
+   "description": "Bed bug inspection, chemical and heat treatment in Downey, CA. Discreet, licensed, guaranteed service with clear preparation guidance. Call Jade today.",
+   "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://jadetermiteandpest.com/",
+    "name": "Jade Termite & Pest Control"
+   },
+   "about": {
+    "@id": "https://jadetermiteandpest.com/#business"
+   },
+   "dateModified": "2026-12-27",
+   "primaryImageOfPage": "https://jadetermiteandpest.com/images/card-bed-bug.webp"
   }
  ]
 }</script>
@@ -351,6 +392,7 @@ footer.site address{font-style:normal;line-height:1.7}
 
 <section class="section"><div class="wrap"><div class="content" style="margin:0 auto">
 <p>Bed bugs do not care how clean your home is. They hitchhike into Downey houses and apartments in luggage, used furniture, work bags and clothing, then settle into mattress seams, box springs, headboards and baseboards close to where people sleep. A few bites become sleepless nights quickly, and because bed bugs hide so well, the infestation you see is rarely the whole infestation.</p><p>Jade Termite &amp; Pest Control treats bed bugs discreetly and methodically. We inspect to confirm bed bugs and map where they are harboring, explain chemical versus heat treatment honestly, including cost and preparation differences, and follow up until the problem is resolved. As a family-owned Downey company, we know this is stressful and personal, and we treat it that way.</p>
+<figure class="svc-photo"><img src="/images/svc-bed-bug.webp" alt="Bed bug inspection of mattress seams in a Downey bedroom" width="1200" height="675" loading="lazy"><figcaption>Bed Bug Control in Downey, CA, by family owned, licensed and guaranteed Jade Termite &amp; Pest Control.</figcaption></figure>
 <div class="signs"><h2>Signs You Need Bed Bug Control</h2><ul><li>Itchy red bites, often in lines or clusters, appearing after sleep</li><li>Rusty or dark spots on mattress seams, sheets and pillowcases</li><li>Shed skins and tiny white eggs along seams, tufts and headboard joints</li><li>Live reddish-brown, apple-seed-sized bugs in mattress piping or furniture crevices</li><li>A sweet, musty odor in heavily infested rooms</li></ul></div>
 <h2>Bed Bug Control Services We Provide in Downey</h2>
 <p>Every property is different, so bed bug control is tailored after inspection. These are the specific services and situations we handle across Downey:</p>
@@ -359,11 +401,12 @@ footer.site address{font-style:normal;line-height:1.7}
 <h3>Heat versus chemical: an honest comparison</h3><p>Heat kills every life stage in one visit and reaches bugs deep in furniture and walls, but it is the premium option and some items must be removed or protected. Chemical treatment costs less up front and suits many homes, but it requires multiple visits and disciplined preparation. Neither works if infested items are moved around the house untreated. We recommend based on infestation size, construction, your timeline and budget, not on which is easier for us.</p><h3>Why follow-up visits matter</h3><p>Bed bug eggs can survive treatments that kill adults, then hatch days later. Follow-up inspections and treatments are timed to intercept those hatchlings before they mature and reproduce. Skipping follow-ups is the most common reason bed bug problems drag on for months, so our plans build them in from the start.</p>
 <h2>Preparing for Treatment</h2>
 <ul class="checklist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Wash bedding and clothing in hot water and dry on high heat; bag clean items separately from infested ones.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reduce clutter around beds and sofas so harborages can be inspected and treated.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Do not move infested furniture to other rooms or the garage without guidance; it spreads bugs.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Vacuum mattresses and baseboards, then empty the vacuum outside immediately.</span></li></ul>
+<h2>Heat or Chemical Bed Bug Treatment</h2><div class='table-scroll'><table class='data-table'><caption>Bed bug method comparison</caption><thead><tr><th>Method</th><th>Best for</th><th>What to expect</th></tr></thead><tbody><tr><td>Chemical program</td><td>Early or contained infestations</td><td>Follow-up visits timed to egg hatching, preparation and laundry steps</td></tr><tr><td>Heat treatment</td><td>Widespread activity or fast turnaround</td><td>Single-visit treatment reaching all life stages, heat-sensitive items removed first</td></tr><tr><td>Inspection first</td><td>Bites with no bugs found</td><td>Seams, headboards, baseboards and luggage checked before money is spent</td></tr></tbody></table></div><p>Preparation decides success: bag and hot-wash bedding and clothing as directed, reduce clutter around beds, and do not move infested items through clean rooms. We explain re-entry timing in writing for your treatment.</p>
 <h2>Bed Bug Control Cost in Downey</h2>
 <p>Bed bug treatment in the Downey area typically starts around $650, with chemical programs commonly ranging from about $725 to $925 and heat treatment from about $2,200 to $2,600 depending on home size and infestation extent. Apartments and single-room treatments can cost less. Your final quote follows inspection, because the number of rooms affected changes the price more than anything else.</p>
 <h2>Bed Bug Control Across Downey Neighborhoods</h2>
 <p>We treat bed bugs in single-family homes from North Downey to South Downey, and in apartments and rentals near Downtown, Stonewood Center and the Firestone and Florence corridors. Travel through Los Angeles-area hotels, visiting family, and secondhand furniture are the introduction routes we hear most, and early treatment keeps a one-room problem from becoming a whole-home one.</p>
-<div class="faq"><h2>Bed Bug Control Questions, Answered</h2><details><summary>How much does bed bug treatment cost in Downey?</summary><p>Treatment typically starts around $650 locally. Chemical programs commonly run about $725 to $925, and heat treatment about $2,200 to $2,600, depending on size and extent. Inspection confirms the exact quote before work begins.</p></details><details><summary>Can I get rid of bed bugs myself?</summary><p>DIY foggers and sprays usually scatter bed bugs deeper into walls and neighboring rooms without killing eggs. Professional treatment targets harborages, includes follow-ups timed to hatching, and comes with preparation guidance that makes the difference.</p></details><details><summary>How long until I can sleep in my bed again?</summary><p>With chemical treatment, usually the same night once products are dry, following your technician&#x27;s guidance. Heat treatment is typically a single day, with re-entry once rooms cool and we clear the home. We confirm timing for your job in writing.</p></details><details><summary>Do I have to throw away my mattress?</summary><p>Usually not. Mattresses and box springs can often be treated and protected with encasements. Heavily infested or damaged items may be worth discarding, and we will show you what we find so you can decide with evidence.</p></details><details><summary>Will bed bugs spread to other rooms?</summary><p>They can, especially if infested bedding or furniture is moved, or if a heavy infestation pushes bugs to seek new hosts. Early treatment and careful preparation keep the problem contained to the rooms where it started.</p></details><details><summary>Are bed bug treatments safe for children and pets?</summary><p>Licensed technicians apply EPA-registered products to harborages, not sleeping surfaces, and heat treatment uses no chemical residue at all. We give clear re-entry timing and preparation steps so your family and pets stay safe.</p></details></div>
+<div class="faq"><h2>Bed Bug Control Questions, Answered</h2><details><summary>How much does bed bug treatment cost in Downey?</summary><p>Treatment typically starts around $650 locally. Chemical programs commonly run about $725 to $925, and heat treatment about $2,200 to $2,600, depending on size and extent. Inspection confirms the exact quote before work begins.</p></details><details><summary>Can I get rid of bed bugs myself?</summary><p>DIY foggers and sprays usually scatter bed bugs deeper into walls and neighboring rooms without killing eggs. Professional treatment targets harborages, includes follow-ups timed to hatching, and comes with preparation guidance that makes the difference.</p></details><details><summary>How long until I can sleep in my bed again?</summary><p>With chemical treatment, usually the same night once products are dry, following your technician&#x27;s guidance. Heat treatment is typically a single day, with re-entry once rooms cool and we clear the home. We confirm timing for your job in writing.</p></details><details><summary>Do I have to throw away my mattress?</summary><p>Usually not. Mattresses and box springs can often be treated and protected with encasements. Heavily infested or damaged items may be worth discarding, and we will show you what we find so you can decide with evidence.</p></details><details><summary>Will bed bugs spread to other rooms?</summary><p>They can, especially if infested bedding or furniture is moved, or if a heavy infestation pushes bugs to seek new hosts. Early treatment and careful preparation keep the problem contained to the rooms where it started.</p></details><details><summary>Are bed bug treatments safe for children and pets?</summary><p>Licensed technicians apply EPA-registered products to harborages, not sleeping surfaces, and heat treatment uses no chemical residue at all. We give clear re-entry timing and preparation steps so your family and pets stay safe.</p></details><details><summary>Should I choose heat or chemical bed bug treatment?</summary><p>Heat suits widespread activity and fast turnaround in one visit. A chemical program suits contained infestations and uses follow-up visits timed to egg hatching. Inspection first decides which method fits your home and budget.</p></details></div>
 <div class="cta-band"><div><h2>Free Bed Bug Control Inspection in Downey</h2><p>Family owned, licensed and guaranteed. Call Jade Termite &amp; Pest Control today.</p></div>
 <a class="btn amber" href="tel:+15625880871" data-phone-click>Call (562) 588-0871</a></div>
 <h2>Related Services</h2>

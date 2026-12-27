@@ -29,3 +29,4 @@
 - Service areas: https://jadetermiteandpest.com/service-areas/
 - About: https://jadetermiteandpest.com/about/
 - Contact: https://jadetermiteandpest.com/contact/
+- Guides: https://jadetermiteandpest.com/blog/

@@ -32,8 +32,9 @@
 /testimonials/ /#reviews 301
 /about-us/ /about/ 301
 /contact-us/ /contact/ 301
-/service-area/ /service-areas/ 301
-/areas-served/ /service-areas/ 301
+/service-areas/ / 301
+/service-area/ / 301
+/areas-served/ / 301
 /guides/ /blog/ 301
 /privacy-policy/ /privacy/ 301
 /terms-of-service/ /terms/ 301

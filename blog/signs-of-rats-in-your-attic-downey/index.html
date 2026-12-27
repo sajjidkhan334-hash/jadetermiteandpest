@@ -53,6 +53,19 @@ nav.main a:hover{color:var(--deep);background:var(--mint)}
 nav.main a.call-btn{display:inline-flex;align-items:center;gap:.5em;background:linear-gradient(180deg,#f2c14e,var(--amber));color:#3a2b00;font-weight:800;padding:.62em 1.25em;margin-left:.7em;box-shadow:0 6px 16px rgba(232,179,60,.35)}
 nav.main a.call-btn:hover{background:linear-gradient(180deg,#eab63c,#dda62a);color:#3a2b00}
 nav.main a.call-btn svg{width:17px;height:17px}
+.nav-drop{position:relative}
+.nav-drop>button{font:inherit;color:var(--ink);background:none;border:none;cursor:pointer;font-weight:600;font-size:.97rem;padding:.45em .8em;border-radius:999px}
+.nav-drop>button:hover,.nav-drop:focus-within>button{color:var(--deep);background:var(--mint)}
+.nav-drop .drop-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(6,52,42,.16);padding:.55em;min-width:238px;z-index:70}
+.nav-drop:hover .drop-menu,.nav-drop:focus-within .drop-menu{display:block}
+.nav-drop .drop-menu a{display:block;padding:.48em .75em;border-radius:9px;font-size:.94rem;white-space:nowrap}
+.nav-drop .drop-menu a:hover{background:var(--mint)}
+nav.mobile-nav details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.25em 0}
+nav.mobile-nav summary{cursor:pointer;font-weight:700;color:var(--deep);padding:.7em .9em;list-style:none}
+nav.mobile-nav summary::after{content:" +";color:var(--jade2)}
+nav.mobile-nav details[open] summary::after{content:" 3"}
+nav.mobile-nav .drop-menu{display:grid;grid-template-columns:1fr 1fr;gap:.1em .6em;padding:0 .4em .7em}
+nav.mobile-nav .drop-menu a{padding:.5em .6em;font-size:.95rem}
 .burger{display:none;margin-left:auto;background:var(--mint);border:1px solid #cfe4d6;border-radius:12px;padding:.5em .9em;font-weight:700;color:var(--deep);cursor:pointer;font-size:.95rem}
 /* hero: full-bleed background image layer + dark overlay, text on top */
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--deep);color:#eafaf1}
@@ -91,10 +104,18 @@ nav.main a.call-btn svg{width:17px;height:17px}
 .guide-card p.excerpt{color:var(--mut);font-size:.92rem;line-height:1.55;margin:0 0 .8em;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .guide-card a.more{font-weight:700;font-size:.92rem;text-decoration:none}
 .guide-card a.more:hover{text-decoration:underline}
-.micro-list{list-style:none;padding:0;margin:.7em 0 1em;display:flex;flex-wrap:wrap;gap:.35em}
-.micro-list li{margin:0}.micro-list a{display:inline-block;background:var(--mint);border:1px solid var(--line);border-radius:999px;padding:.18em .65em;font-size:.8rem;font-weight:600;text-decoration:none;color:var(--deep)}
-.micro-list a:hover{border-color:var(--jade);background:#fff}
-.card .micro-count{font-size:.85rem;font-weight:700;color:var(--jade2);margin:.4em 0 0;flex:none}
+/* compact clean service cards (title, short desc, link only) */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
+.svc-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--jade2);border-radius:14px;padding:1em 1.1em 1.05em;display:flex;flex-direction:column;transition:.15s}
+.svc-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(6,52,42,.12)}
+.svc-card h3{font-size:1.06rem;margin:0 0 .4em}
+.svc-card h3 a{color:var(--deep);text-decoration:none}
+.svc-card h3 a:hover{color:var(--jade);text-decoration:underline}
+.svc-card p{color:var(--mut);font-size:.93rem;line-height:1.55;margin:0 0 .75em;flex:1}
+.svc-card a.more{font-weight:700;font-size:.92rem;text-decoration:none}
+.svc-card a.more:hover{text-decoration:underline}
+.chips a{color:var(--deep);text-decoration:none}
+.chips a:hover{color:var(--jade);text-decoration:underline}
 .sub{scroll-margin-top:110px}
 /* split / termite special */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2.6em;align-items:center}
@@ -208,10 +229,10 @@ figure.svc-photo{margin:1.6em 0}figure.svc-photo img{width:100%;aspect-ratio:16/
 figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 .review{border-top:5px solid var(--jade2)}
 .content h2{margin-top:1.7em}.content h3{margin-top:1.25em}
-@media(max-width:900px){.guide-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.guide-grid,.svc-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.grid.cards,.steps,.sub-grid{grid-template-columns:1fr}.section{padding:44px 0}
 .section.guides{padding:34px 0 40px}
-.guide-grid{grid-template-columns:1fr;gap:.8em}
+.guide-grid,.svc-grid{grid-template-columns:1fr;gap:.8em}
 .guide-card{flex-direction:row}
 .guide-card>a{flex:none;width:118px}
 .guide-card img{width:118px;height:100%;aspect-ratio:auto}
@@ -385,9 +406,9 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <button class="burger" aria-label="Open menu">Menu</button>
 <div class="header-right">
 <div class="header-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>11259 Regentview Ave, Downey, CA</span><span class="dot"></span><span>Open 24 Hours, 7 Days a Week</span><span class="dot"></span><span class="trust">Family owned &amp; licensed since 2011</span></div>
-<nav class="main"><a href="/#services">Services</a><a href="/termite-control/">Termite</a><a href="/#pricing">Pricing</a><a href="/service-areas/">Service Areas</a><a href="/blog/">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="call-btn" href="tel:+15625880871" data-phone-click><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="currentColor"/></svg> Call (562) 588-0871</a></nav>
+<nav class="main"><a href="/#services">Services</a><a href="/termite-control/">Termite</a><a href="/#pricing">Pricing</a><span class="nav-drop"><button type="button" aria-haspopup="true">Areas &#9662;</button><span class="drop-menu"><a href="/north-downey-pest-control/">North Downey</a><a href="/northeast-downey-pest-control/">Northeast Downey</a><a href="/northwest-downey-pest-control/">Northwest Downey</a><a href="/downtown-downey-pest-control/">Downtown Downey</a><a href="/old-downey-pest-control/">Old Downey</a><a href="/south-downey-pest-control/">South Downey</a><a href="/southeast-downey-pest-control/">Southeast Downey</a><a href="/southwest-downey-pest-control/">Southwest Downey</a><a href="/west-downey-pest-control/">West Downey</a><a href="/the-island-downey-pest-control/">The Island, Downey</a><a href="/downey-landing-pest-control/">Downey Landing</a></span></span><a href="/blog/">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="call-btn" href="tel:+15625880871" data-phone-click><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="currentColor"/></svg> Call (562) 588-0871</a></nav>
 </div>
-<nav class="main mobile-nav"><a href="/#services">Services</a><a href="/termite-control/">Termite</a><a href="/#pricing">Pricing</a><a href="/service-areas/">Service Areas</a><a href="/blog/">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="call-btn" href="tel:+15625880871" data-phone-click><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="currentColor"/></svg> Call (562) 588-0871</a></nav>
+<nav class="main mobile-nav"><a href="/#services">Services</a><a href="/termite-control/">Termite</a><a href="/#pricing">Pricing</a><details><summary>Areas</summary><span class="drop-menu"><a href="/north-downey-pest-control/">North Downey</a><a href="/northeast-downey-pest-control/">Northeast Downey</a><a href="/northwest-downey-pest-control/">Northwest Downey</a><a href="/downtown-downey-pest-control/">Downtown Downey</a><a href="/old-downey-pest-control/">Old Downey</a><a href="/south-downey-pest-control/">South Downey</a><a href="/southeast-downey-pest-control/">Southeast Downey</a><a href="/southwest-downey-pest-control/">Southwest Downey</a><a href="/west-downey-pest-control/">West Downey</a><a href="/the-island-downey-pest-control/">The Island, Downey</a><a href="/downey-landing-pest-control/">Downey Landing</a></span></details><a href="/blog/">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="call-btn" href="tel:+15625880871" data-phone-click><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="currentColor"/></svg> Call (562) 588-0871</a></nav>
 </div></header>
 <main>
 
@@ -411,7 +432,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <ul class="related"><li><a href="/rodent-control/">Rodent Control in Downey</a></li>
 <li><a href="/blog/bed-bug-treatment-preparation-checklist/">Bed Bug Treatment Preparation Checklist</a></li>
 <li><a href="/blog/">All Downey Pest Control Guides</a></li>
-<li><a href="/service-areas/">Service Areas</a></li></ul>
+</ul>
 </div></div></section>
 
 </main>
@@ -421,7 +442,7 @@ figure.svc-photo figcaption{color:var(--mut);font-size:.92rem;margin-top:.55em}
 <div class="profiles" aria-label="Jade Termite and Pest Control profiles"><a href="https://m.yelp.com/biz/jade-termite-and-pest-control-downey" rel="noopener" target="_blank" aria-label="Jade Termite and Pest Control on Yelp" title="Yelp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3.2c.6-.3 1.4.1 1.5.8l.7 5.2c0 .6-.8 1-1.4.7L7.4 7.6c-.6-.3-.8-1.2-.3-1.7.5-.5 1.3-.4 1.8.2l1.6 2 .5-4.9Z" fill="currentColor"/><path d="m13.8 11.1 4.7-2.2c.6-.3 1.4.2 1.4.9 0 .5-.4 1-.9 1.1l-4.9 1.2c-.7.2-1.2-.7-.3-1Z" fill="currentColor"/><path d="m13.4 13.2 3.9 3.2c.5.4.4 1.3-.2 1.6-.5.3-1.1.1-1.4-.4l-2.9-4.1c-.4-.6.2-1.1.6-.3Z" fill="currentColor"/><path d="m11.2 13.8.4 5.1c0 .7-.7 1.2-1.3.9-.5-.2-.7-.8-.5-1.3l1-4.8c.1-.6.4-.5.4.1Z" fill="currentColor"/><path d="m9.6 12.3-4.8 1.9c-.6.3-1.4-.2-1.4-.9 0-.5.4-.9.9-1l5-.8c.7-.1 1 .6.3.8Z" fill="currentColor"/></svg></a><a href="https://www.mapquest.com/us/california/jade-termite-pest-control-279614064" rel="noopener" target="_blank" aria-label="Jade Termite and Pest Control on MapQuest" title="MapQuest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5S5 15.8 5 10a7 7 0 1 1 14 0c0 5.8-7 11.5-7 11.5Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.8 13.5v-6l3.2 3 3.2-3v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://www.bbb.org/us/ca/downey/profile/pest-control/jade-termite-pest-inc-1216-100016258" rel="noopener" target="_blank" aria-label="Jade Termite and Pest Control on BBB" title="BBB"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c1.8 2.2 3.4 3.9 3.4 6.1a3.4 3.4 0 1 1-6.8 0c0-1.2.5-2.2 1.2-3.2.4 1 1 1.7 1.8 2.1-.3-1.7-.2-3.4.4-5Z" fill="currentColor"/><path d="M7 15.5h10M8.2 18.5h7.6M9.4 21.2h5.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><a href="https://local.yahoo.com/info-31091008-jade-termite-pest-control-downey/" rel="noopener" target="_blank" aria-label="Jade Termite and Pest Control on Yahoo Local" title="Yahoo Local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h4.4l3.1 5 3-5h4.5l-5.2 7.6v7.4h-4.5v-7.4Z" fill="currentColor"/><circle cx="19.6" cy="18.6" r="2" fill="currentColor"/></svg></a><a href="https://www.yellowpages.com/downey-ca/bpp/jade-termite-pest-control-457796047" rel="noopener" target="_blank" aria-label="Jade Termite and Pest Control on Yellow Pages" title="Yellow Pages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h11.5A2.5 2.5 0 0 1 19 6v14.5H7.5A2.5 2.5 0 0 1 5 18Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 18a2.5 2.5 0 0 1 2.5-2.5H19M9 8.5h6M9 12h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a></div></div>
 <div><h3>Services</h3><ul><li><a href="/pest-control/">General Pest Control</a></li><li><a href="/termite-control/">Termite Control</a></li><li><a href="/bed-bug-control/">Bed Bug Control</a></li><li><a href="/rodent-control/">Rodent Control</a></li><li><a href="/ant-control/">Ant Control</a></li><li><a href="/cockroach-control/">Cockroach Control</a></li><li><a href="/spider-control/">Spider Control</a></li><li><a href="/wasp-hornet-control/">Wasp &amp; Hornet Control</a></li><li><a href="/mosquito-control/">Mosquito Control</a></li><li><a href="/flea-control/">Flea Control</a></li><li><a href="/other-pests/">Other Pests</a></li></ul></div>
 <div><h3>Company</h3><ul>
-<li><a href="/service-areas/">Service Areas</a></li><li><a href="/blog/">Pest Control Guides</a></li><li><a href="/about/">About Us</a></li>
+<li><a href="/blog/">Pest Control Guides</a></li><li><a href="/about/">About Us</a></li>
 <li><a href="/contact/">Contact</a></li><li><a href="/#pricing">Pricing &amp; Estimates</a></li>
 <li><a href="/#reviews">Customer Reviews</a></li>
 <li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Service</a></li></ul></div>

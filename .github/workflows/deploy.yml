@@ -1,0 +1,140 @@
+name: Deploy to Cloudflare Pages
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove workflow files from deploy output
+        run: rm -rf .github
+      - name: Generate pages.dev to .com redirect worker
+        run: |
+          python3 - <<'PYEOF'
+          import json, os
+          def parse_redirects(text):
+              rules = []
+              for line in text.splitlines():
+                  line = line.strip()
+                  if not line or line.startswith("#"):
+                      continue
+                  parts = line.split()
+                  if len(parts) < 2 or not parts[0].startswith("/"):
+                      continue  # domain-level lines are unsupported in _redirects
+                  status = 301
+                  if len(parts) >= 3:
+                      try:
+                          status = int(parts[2].rstrip("!"))
+                      except ValueError:
+                          status = 301
+                  rules.append([parts[0], parts[1], status])
+              return rules
+
+          def parse_headers(text):
+              rules, current = [], None
+              for raw in text.splitlines():
+                  if not raw.strip() or raw.strip().startswith("#"):
+                      continue
+                  if raw[0] in " \t":
+                      if current is not None and ":" in raw:
+                          name, value = raw.strip().split(":", 1)
+                          current[1].append([name.strip(), value.strip()])
+                  else:
+                      current = [raw.strip(), []]
+                      rules.append(current)
+              return [r for r in rules if r[1]]
+
+          WORKER_TEMPLATE = r'''
+          const PAGES_HOST = __PAGES_HOST__;
+          const COM_HOST = __COM_HOST__;
+          const REDIRECTS = __REDIRECTS__;
+          const HEADER_RULES = __HEADER_RULES__;
+
+          function compile(pattern) {
+            const names = [];
+            let re = "^";
+            for (let i = 0; i < pattern.length; i++) {
+              const c = pattern[i];
+              if (c === "*") { names.push("splat"); re += "(.*)"; }
+              else if (c === ":") {
+                let j = i + 1;
+                while (j < pattern.length && /[A-Za-z0-9_]/.test(pattern[j])) j++;
+                names.push(pattern.slice(i + 1, j));
+                re += "([^/]+)";
+                i = j - 1;
+              } else {
+                re += c.replace(/[.+?^${}()|[\]\\]/g, "\\$&");
+              }
+            }
+            return { regex: new RegExp(re + "$"), names };
+          }
+          const REDIRECT_COMPILED = REDIRECTS.map(([src, dest, status]) => ({ ...compile(src), dest, status }));
+          const HEADER_COMPILED = HEADER_RULES.map(([pattern, headers]) => ({ ...compile(pattern), headers }));
+
+          function substitute(dest, names, match) {
+            let out = dest;
+            names.forEach((name, idx) => { out = out.split(":" + name).join(match[idx + 1] || ""); });
+            return out;
+          }
+          function withQuery(target, search) {
+            if (!search) return target;
+            const hash = target.indexOf("#");
+            if (hash === -1) return target + search;
+            return target.slice(0, hash) + search + target.slice(hash);
+          }
+
+          export default {
+            async fetch(request, env) {
+              const url = new URL(request.url);
+              let dest = null, status = 301;
+              for (const rule of REDIRECT_COMPILED) {
+                const m = url.pathname.match(rule.regex);
+                if (m) { dest = substitute(rule.dest, rule.names, m); status = rule.status; break; }
+              }
+              if (url.hostname === PAGES_HOST) {
+                const target = dest
+                  ? (dest.startsWith("http") ? dest : "https://" + COM_HOST + dest)
+                  : "https://" + COM_HOST + url.pathname;
+                return Response.redirect(withQuery(target, url.search), 301);
+              }
+              if (dest && status !== 200) {
+                const target = dest.startsWith("http") ? dest : url.origin + dest;
+                return Response.redirect(withQuery(target, url.search), status);
+              }
+              const response = await env.ASSETS.fetch(request);
+              let extra = null;
+              for (const rule of HEADER_COMPILED) {
+                if (rule.regex.test(url.pathname)) {
+                  extra = extra || new Headers(response.headers);
+                  for (const [name, value] of rule.headers) extra.set(name, value);
+                }
+              }
+              if (!extra) return response;
+              return new Response(response.body, { status: response.status, statusText: response.statusText, headers: extra });
+            },
+          };
+          '''
+
+          def build_redirect_worker(pages_host, com_host):
+              redirects, headers = [], []
+              if os.path.exists("_redirects"):
+                  redirects = parse_redirects(open("_redirects", errors="ignore").read())
+              if os.path.exists("_headers"):
+                  headers = parse_headers(open("_headers", errors="ignore").read())
+              return (WORKER_TEMPLATE
+                      .replace("__PAGES_HOST__", json.dumps(pages_host))
+                      .replace("__COM_HOST__", json.dumps(com_host))
+                      .replace("__REDIRECTS__", json.dumps(redirects))
+                      .replace("__HEADER_RULES__", json.dumps(headers)))
+
+
+          open("_worker.js","w").write(build_redirect_worker("jadetermiteandpest.pages.dev","jadetermiteandpest.com"))
+          print("pages.dev redirect worker generated")
+          PYEOF
+      - name: Deploy with Wrangler
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy . --project-name=jadetermiteandpest --branch=main
